@@ -25,7 +25,7 @@
   <meta name="twitter:description" content="Automatize licenças, condicionantes, vistorias GPS e relatórios ESG da sua consultoria ambiental.">
   <meta name="twitter:image" content="https://uli81digital.com.br/ambiguarda/bg-login-ambiental.jpg">
 
-  <link rel="icon" href="/ambiguarda/logo-ambiguarda.png" type="image/png">
+  <link rel="icon" href="./logo-ambiguarda.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -60,7 +60,7 @@
       --bg-0: #030b08;
       --bg-1: #071711;
       --bg-2: #0b2219;
-      --card-dark: rgba(11, 34, 25, 0.72);
+      --card-dark: rgba(11, 34, 25, 0.74);
       --border-dark: rgba(52, 211, 153, 0.18);
       --border-glow: rgba(52, 211, 153, 0.48);
       --emerald: #10b981;
@@ -68,25 +68,32 @@
       --emerald-soft: #a7f3d0;
       --cyan: #2dd4bf;
       --text-light: #f0fdf4;
-      --text-muted-dark: rgba(209, 250, 229, 0.76);
+      --text-muted-dark: rgba(209, 250, 229, 0.78);
       --radius: 18px;
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; overflow-x: clip; }
     body {
       font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
       background: var(--bg-0);
       color: var(--text-light);
       line-height: 1.6;
-      overflow-x: hidden;
+      overflow-x: clip;
+      width: 100%;
     }
+    img { max-width: 100%; height: auto; display: block; }
 
     .container {
       width: 100%;
-      max-width: 1200px;
+      max-width: min(1240px, 100%);
       margin: 0 auto;
-      padding: 0 20px;
+      padding: 0 clamp(14px, 3vw, 28px);
+    }
+
+    /* Telas Ultrawide / TV 4K */
+    @media (min-width: 1600px) {
+      .container { max-width: 1380px; }
     }
 
     /* ==================== BARRA DE PROGRESSO NEON NO TOPO ==================== */
@@ -107,7 +114,7 @@
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(3, 11, 8, 0.84);
+      background: rgba(3, 11, 8, 0.88);
       backdrop-filter: blur(16px);
       border-bottom: 1px solid var(--border-dark);
     }
@@ -115,26 +122,41 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
-      height: 78px;
+      gap: 12px;
+      min-height: clamp(64px, 7vw, 78px);
+      padding: 8px 0;
     }
     .brand {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
       text-decoration: none;
       color: #ffffff;
+      min-width: 0;
     }
     .brand img {
-      height: 46px;
+      height: clamp(34px, 4vw, 46px);
       width: auto;
       object-fit: contain;
-      border-radius: 10px;
-      filter: drop-shadow(0 0 10px rgba(16, 185, 129, 0.32));
+      border-radius: 9px;
+      flex-shrink: 0;
+      filter: drop-shadow(0 0 10px rgba(16, 185, 129, 0.35));
     }
-    .brand-txt strong { display: block; font-size: 1.08rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; }
-    .brand-txt span { font-size: 0.72rem; color: var(--emerald-soft); font-weight: 600; }
-    .nav-links { display: flex; align-items: center; gap: 26px; }
+    .brand-txt { min-width: 0; }
+    .brand-txt strong {
+      display: block;
+      font-size: clamp(0.95rem, 1.3vw, 1.1rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+    .brand-txt span {
+      display: block;
+      font-size: 0.72rem;
+      color: var(--emerald-soft);
+      font-weight: 600;
+    }
+    .nav-links { display: flex; align-items: center; gap: 22px; }
     .nav-links a {
       color: var(--text-muted-dark);
       text-decoration: none;
@@ -143,7 +165,7 @@
       transition: color 0.2s;
     }
     .nav-links a:hover { color: var(--emerald-light); }
-    .nav-actions { display: flex; align-items: center; gap: 10px; }
+    .nav-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
 
     /* ==================== BOTÕES ==================== */
     .btn {
@@ -152,14 +174,15 @@
       justify-content: center;
       gap: 8px;
       font-weight: 700;
-      font-size: 0.9rem;
-      padding: 11px 20px;
+      font-size: clamp(0.82rem, 0.95vw, 0.92rem);
+      padding: 11px 18px;
       border-radius: 12px;
       text-decoration: none;
       cursor: pointer;
       border: 0;
-      transition: all 0.2s ease;
-      white-space: nowrap;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+      text-align: center;
+      line-height: 1.25;
     }
     .btn:hover { transform: translateY(-2px); }
     .btn-primary {
@@ -168,26 +191,26 @@
       font-weight: 800;
       box-shadow: 0 10px 28px rgba(16, 185, 129, 0.34);
     }
-    .btn-primary:hover { box-shadow: 0 14px 38px rgba(45, 212, 191, 0.5); color: #02140d; }
+    .btn-primary:hover { box-shadow: 0 14px 36px rgba(45, 212, 191, 0.5); color: #02140d; }
     .btn-glass {
       background: rgba(255, 255, 255, 0.06);
       color: #ffffff;
-      border: 1px solid rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.22);
       backdrop-filter: blur(8px);
     }
     .btn-glass:hover { background: rgba(52, 211, 153, 0.14); border-color: var(--emerald-light); color: #ffffff; }
-    .btn-lg { padding: 15px 28px; font-size: 1rem; border-radius: 14px; }
+    .btn-lg { padding: clamp(13px, 1.4vw, 16px) clamp(18px, 2.2vw, 28px); font-size: clamp(0.9rem, 1vw, 1rem); border-radius: 14px; }
 
     /* ==================== HERO FUTURISTA + CANVAS INTERATIVO ==================== */
     .hero {
       position: relative;
-      padding: 78px 0 88px;
+      padding: clamp(44px, 7vw, 88px) 0 clamp(52px, 7vw, 92px);
       background-color: var(--bg-0);
       background-image:
         radial-gradient(circle at 18% 20%, rgba(16, 185, 129, 0.22) 0%, transparent 45%),
         radial-gradient(circle at 82% 75%, rgba(45, 212, 191, 0.16) 0%, transparent 48%),
-        linear-gradient(180deg, rgba(3, 11, 8, 0.68) 0%, rgba(3, 11, 8, 0.80) 68%, var(--bg-0) 100%),
-        url('/ambiguarda/bg-login-ambiental.jpg');
+        linear-gradient(180deg, rgba(3, 11, 8, 0.68) 0%, rgba(3, 11, 8, 0.82) 68%, var(--bg-0) 100%),
+        url('./bg-login-ambiental.jpg');
       background-size: cover;
       background-position: center;
       overflow: hidden;
@@ -215,8 +238,8 @@
       position: relative;
       z-index: 2;
       display: grid;
-      grid-template-columns: 1.12fr 0.88fr;
-      gap: 44px;
+      grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+      gap: clamp(24px, 4vw, 48px);
       align-items: center;
     }
     .pill-live {
@@ -226,20 +249,22 @@
       background: rgba(16, 185, 129, 0.14);
       border: 1px solid rgba(52, 211, 153, 0.42);
       color: var(--emerald-soft);
-      font-size: 0.78rem;
+      font-size: clamp(0.68rem, 0.8vw, 0.78rem);
       font-weight: 700;
-      letter-spacing: 0.05em;
+      letter-spacing: 0.04em;
       text-transform: uppercase;
       padding: 6px 14px;
       border-radius: 999px;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
       backdrop-filter: blur(8px);
+      max-width: 100%;
     }
     .dot-pulse {
       width: 8px;
       height: 8px;
       border-radius: 50%;
       background: var(--emerald-light);
+      flex-shrink: 0;
       box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.8);
       animation: pulse 2s infinite;
     }
@@ -249,11 +274,12 @@
       100% { box-shadow: 0 0 0 0 rgba(52, 211, 153, 0); }
     }
     .hero h1 {
-      font-size: clamp(2.15rem, 4.3vw, 3.55rem);
+      font-size: clamp(1.85rem, 4.1vw, 3.5rem);
       font-weight: 800;
-      line-height: 1.08;
+      line-height: 1.1;
       letter-spacing: -0.03em;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
+      overflow-wrap: break-word;
     }
     .hero h1 span {
       background: linear-gradient(90deg, #34d399, #5eead4, #a7f3d0);
@@ -261,29 +287,30 @@
       -webkit-text-fill-color: transparent;
     }
     .hero-sub {
-      font-size: clamp(1rem, 1.15vw, 1.14rem);
+      font-size: clamp(0.95rem, 1.15vw, 1.14rem);
       color: var(--text-muted-dark);
-      margin-bottom: 28px;
+      margin-bottom: 24px;
       max-width: 600px;
     }
-    .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 22px; }
+    .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; }
     .hero-trust {
       display: flex;
       flex-wrap: wrap;
-      gap: 16px;
-      font-size: 0.82rem;
+      gap: 10px 16px;
+      font-size: clamp(0.76rem, 0.85vw, 0.84rem);
       color: var(--emerald-soft);
     }
 
     /* Painel visual futurista no Hero */
     .hero-console {
-      background: rgba(6, 22, 16, 0.78);
+      background: rgba(6, 22, 16, 0.8);
       border: 1px solid var(--border-glow);
       border-radius: 22px;
-      padding: 22px;
+      padding: clamp(16px, 2vw, 24px);
       backdrop-filter: blur(16px);
       box-shadow: 0 30px 70px rgba(0, 0, 0, 0.55), 0 0 42px rgba(16, 185, 129, 0.16);
       animation: flutuarSuave 6s ease-in-out infinite;
+      min-width: 0;
     }
     @keyframes flutuarSuave {
       0%, 100% { transform: translateY(0); }
@@ -293,36 +320,38 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 8px;
       border-bottom: 1px solid var(--border-dark);
       padding-bottom: 12px;
-      margin-bottom: 16px;
-      font-size: 0.78rem;
+      margin-bottom: 14px;
+      font-size: 0.75rem;
       color: var(--emerald-soft);
       font-weight: 700;
     }
-    .console-dots { display: flex; gap: 6px; }
+    .console-dots { display: flex; gap: 6px; flex-shrink: 0; }
     .console-dots span { width: 9px; height: 9px; border-radius: 50%; background: rgba(52, 211, 153, 0.45); }
     .console-dots span:first-child { background: #34d399; }
     .console-kpi-row {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 10px;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
     .console-kpi {
       background: rgba(255, 255, 255, 0.04);
       border: 1px solid rgba(255, 255, 255, 0.08);
       border-radius: 12px;
-      padding: 12px 14px;
+      padding: 12px;
+      min-width: 0;
     }
     .console-kpi small { display: block; font-size: 0.72rem; color: var(--text-muted-dark); }
-    .console-kpi strong { font-size: 1.25rem; color: #ffffff; font-weight: 800; }
+    .console-kpi strong { display: block; font-size: clamp(1.08rem, 1.4vw, 1.28rem); color: #ffffff; font-weight: 800; }
     .console-kpi .tag-ok { color: #34d399; font-size: 0.72rem; font-weight: 700; }
     .console-alert {
       background: rgba(16, 185, 129, 0.12);
       border: 1px solid rgba(52, 211, 153, 0.35);
       border-radius: 12px;
-      padding: 12px 14px;
+      padding: 12px;
       font-size: 0.8rem;
       display: flex;
       align-items: flex-start;
@@ -336,28 +365,28 @@
       border-top: 1px solid var(--border-dark);
       border-bottom: 1px solid var(--border-dark);
       background: var(--bg-1);
-      padding: 26px 0;
+      padding: clamp(20px, 3vw, 28px) 0;
     }
     .strip-grid {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(4, minmax(0, 1fr));
       gap: 16px;
       text-align: center;
     }
-    .strip-item strong { display: block; font-size: 1.28rem; font-weight: 800; color: var(--emerald-light); }
-    .strip-item span { font-size: 0.8rem; color: var(--text-muted-dark); }
+    .strip-item strong { display: block; font-size: clamp(1.05rem, 1.5vw, 1.3rem); font-weight: 800; color: var(--emerald-light); }
+    .strip-item span { font-size: clamp(0.74rem, 0.85vw, 0.82rem); color: var(--text-muted-dark); }
 
     /* ==================== SEÇÕES + SCROLL REVEAL ==================== */
-    section { padding: 84px 0; }
+    section { padding: clamp(50px, 6.5vw, 86px) 0; }
     .sec-alt { background: var(--bg-1); }
     .sec-head {
       text-align: center;
       max-width: 760px;
-      margin: 0 auto 48px;
+      margin: 0 auto clamp(28px, 4vw, 48px);
     }
     .sec-tag {
       display: inline-block;
-      font-size: 0.75rem;
+      font-size: 0.74rem;
       font-weight: 800;
       letter-spacing: 0.09em;
       text-transform: uppercase;
@@ -366,36 +395,35 @@
       border: 1px solid rgba(52, 211, 153, 0.3);
       padding: 5px 14px;
       border-radius: 999px;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
     .sec-head h2 {
-      font-size: clamp(1.75rem, 3.2vw, 2.55rem);
+      font-size: clamp(1.5rem, 3vw, 2.55rem);
       font-weight: 800;
       letter-spacing: -0.03em;
       line-height: 1.15;
       margin-bottom: 12px;
     }
-    .sec-head p { color: var(--text-muted-dark); font-size: 1rem; }
+    .sec-head p { color: var(--text-muted-dark); font-size: clamp(0.92rem, 1.05vw, 1.02rem); }
 
     .reveal {
       opacity: 0;
-      transform: translateY(22px);
-      transition: opacity 0.65s ease, transform 0.65s ease;
+      transform: translateY(20px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
     }
-    .reveal.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
 
-    /* ==================== EFEITO SPOTLIGHT (LUZ QUE SEGUE O MOUSE NOS CARDS) ==================== */
+    /* ==================== EFEITO SPOTLIGHT (SEM CORTAR SELOS!) ==================== */
     .spotlight-card {
       position: relative;
-      overflow: hidden;
+      /* overflow: visible garante que o selo MAIS ESCOLHIDO nunca seja cortado */
+      overflow: visible;
     }
     .spotlight-card::after {
       content: '';
       position: absolute;
       inset: 0;
+      border-radius: inherit;
       background: radial-gradient(
         420px circle at var(--mx, 50%) var(--my, 50%),
         rgba(52, 211, 153, 0.16),
@@ -413,15 +441,15 @@
       justify-content: center;
       flex-wrap: wrap;
       gap: 8px;
-      margin-bottom: 28px;
+      margin-bottom: 24px;
     }
     .tab-btn {
       background: rgba(255, 255, 255, 0.04);
       border: 1px solid var(--border-dark);
       color: var(--text-muted-dark);
       font-weight: 700;
-      font-size: 0.86rem;
-      padding: 11px 18px;
+      font-size: clamp(0.78rem, 0.9vw, 0.86rem);
+      padding: 10px 15px;
       border-radius: 12px;
       cursor: pointer;
       transition: all 0.2s;
@@ -438,44 +466,47 @@
       display: none;
       background: var(--card-dark);
       border: 1px solid var(--border-glow);
-      border-radius: 24px;
-      padding: 34px;
+      border-radius: 22px;
+      padding: clamp(18px, 3vw, 36px);
       backdrop-filter: blur(14px);
-      grid-template-columns: 0.95fr 1.05fr;
-      gap: 32px;
+      grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+      gap: clamp(20px, 3vw, 34px);
       align-items: center;
       animation: fadeIn 0.3s ease;
     }
     .showcase-panel.active { display: grid; }
     @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
 
-    .showcase-info h3 { font-size: 1.5rem; font-weight: 800; margin-bottom: 12px; }
-    .showcase-info p { color: var(--text-muted-dark); font-size: 0.95rem; margin-bottom: 18px; }
+    .showcase-info h3 { font-size: clamp(1.2rem, 1.8vw, 1.5rem); font-weight: 800; margin-bottom: 12px; line-height: 1.25; }
+    .showcase-info p { color: var(--text-muted-dark); font-size: 0.94rem; margin-bottom: 16px; }
     .showcase-bullets { list-style: none; display: grid; gap: 10px; margin-bottom: 22px; font-size: 0.9rem; }
     .showcase-bullets li { display: flex; gap: 10px; align-items: flex-start; }
-    .showcase-bullets li span:first-child { color: var(--emerald-light); font-weight: 800; }
+    .showcase-bullets li span:first-child { color: var(--emerald-light); font-weight: 800; flex-shrink: 0; }
 
     .ui-mockup {
       background: #04100b;
       border: 1px solid rgba(52, 211, 153, 0.28);
-      border-radius: 18px;
-      padding: 20px;
+      border-radius: 16px;
+      padding: clamp(14px, 2vw, 20px);
       box-shadow: inset 0 0 30px rgba(16, 185, 129, 0.06);
+      min-width: 0;
     }
     .mock-head {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      font-size: 0.78rem;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-size: 0.75rem;
       color: var(--emerald-soft);
       font-weight: 700;
       margin-bottom: 14px;
       padding-bottom: 10px;
       border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     }
-    .mock-kanban { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
-    .mock-col { background: rgba(255, 255, 255, 0.03); border-radius: 10px; padding: 10px; }
-    .mock-col-title { font-size: 0.7rem; text-transform: uppercase; color: var(--emerald-soft); font-weight: 800; margin-bottom: 8px; }
+    .mock-kanban { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    .mock-col { background: rgba(255, 255, 255, 0.03); border-radius: 10px; padding: 10px; min-width: 0; }
+    .mock-col-title { font-size: 0.68rem; text-transform: uppercase; color: var(--emerald-soft); font-weight: 800; margin-bottom: 8px; }
     .mock-card {
       background: rgba(16, 185, 129, 0.1);
       border: 1px solid rgba(52, 211, 153, 0.25);
@@ -517,17 +548,76 @@
       border-radius: 999px;
     }
 
+    /* ==================== CALCULADORA INTERATIVA DE ECONOMIA ==================== */
+    .calc-box {
+      background: linear-gradient(135deg, rgba(11, 34, 25, 0.9) 0%, rgba(6, 22, 16, 0.92) 100%);
+      border: 1px solid var(--border-glow);
+      border-radius: 24px;
+      padding: clamp(20px, 3.2vw, 38px);
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: clamp(22px, 3vw, 38px);
+      align-items: center;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.4);
+    }
+    .calc-slider-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+    .calc-slider-head label { font-weight: 700; font-size: 0.96rem; }
+    .calc-qtd-badge {
+      background: rgba(16, 185, 129, 0.2);
+      border: 1px solid var(--emerald-light);
+      color: var(--emerald-soft);
+      font-weight: 800;
+      font-size: 1.05rem;
+      padding: 4px 14px;
+      border-radius: 999px;
+    }
+    .calc-range {
+      width: 100%;
+      accent-color: #10b981;
+      height: 8px;
+      cursor: pointer;
+      margin-bottom: 8px;
+    }
+    .calc-scale {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.74rem;
+      color: var(--text-muted-dark);
+      margin-bottom: 20px;
+    }
+    .calc-results {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .calc-stat {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-dark);
+      border-radius: 14px;
+      padding: 16px;
+    }
+    .calc-stat small { display: block; font-size: 0.76rem; color: var(--text-muted-dark); margin-bottom: 4px; }
+    .calc-stat strong { display: block; font-size: clamp(1.35rem, 2.2vw, 1.85rem); font-weight: 800; color: var(--emerald-light); line-height: 1.1; }
+    .calc-stat span { font-size: 0.74rem; color: var(--emerald-soft); }
+
     /* ==================== GRID DE TODOS OS MÓDULOS ==================== */
     .mod-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: clamp(14px, 2vw, 22px);
     }
     .mod-card {
       background: var(--card-dark);
       border: 1px solid var(--border-dark);
       border-radius: var(--radius);
-      padding: 26px;
+      padding: clamp(20px, 2.2vw, 26px);
       transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
     }
     .mod-card:hover {
@@ -545,9 +635,9 @@
       align-items: center;
       justify-content: center;
       font-size: 1.35rem;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
-    .mod-card h3 { font-size: 1.06rem; font-weight: 800; margin-bottom: 8px; }
+    .mod-card h3 { font-size: 1.05rem; font-weight: 800; margin-bottom: 8px; }
     .mod-card p { font-size: 0.89rem; color: var(--text-muted-dark); }
 
     /* ==================== PLANOS + CAIXA DE NEGOCIAÇÃO ==================== */
@@ -556,15 +646,15 @@
       justify-content: center;
       flex-wrap: wrap;
       gap: 8px;
-      margin-bottom: 36px;
+      margin-bottom: 42px;
     }
     .cycle-btn {
-      padding: 10px 20px;
+      padding: 10px 18px;
       border-radius: 999px;
       border: 1px solid var(--border-dark);
       background: rgba(255, 255, 255, 0.04);
       font-weight: 700;
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       color: var(--text-muted-dark);
       cursor: pointer;
       transition: all 0.2s;
@@ -585,16 +675,17 @@
     }
     .pricing-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 22px;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
       align-items: stretch;
-      margin-bottom: 30px;
+      margin-bottom: 32px;
+      padding-top: 10px;
     }
     .plan-card {
       background: var(--card-dark);
       border: 1px solid var(--border-dark);
       border-radius: 22px;
-      padding: 32px 26px;
+      padding: clamp(24px, 2.5vw, 32px) clamp(20px, 2.2vw, 26px);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -603,13 +694,14 @@
     }
     .plan-card:hover { transform: translateY(-4px); border-color: var(--emerald-light); }
     .plan-card.popular {
-      background: linear-gradient(180deg, rgba(16, 185, 129, 0.16) 0%, rgba(11, 34, 25, 0.88) 100%);
+      background: linear-gradient(180deg, rgba(16, 185, 129, 0.16) 0%, rgba(11, 34, 25, 0.9) 100%);
       border: 2px solid var(--emerald-light);
       box-shadow: 0 24px 60px rgba(16, 185, 129, 0.2);
+      padding-top: clamp(32px, 3vw, 38px);
     }
     .popular-badge {
       position: absolute;
-      top: -13px;
+      top: -15px;
       left: 50%;
       transform: translateX(-50%);
       background: linear-gradient(90deg, #10b981, #2dd4bf);
@@ -618,28 +710,30 @@
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.06em;
-      padding: 4px 14px;
+      padding: 6px 16px;
       border-radius: 999px;
-      z-index: 2;
+      white-space: nowrap;
+      box-shadow: 0 6px 18px rgba(16, 185, 129, 0.35);
+      z-index: 3;
     }
     .plan-name { font-size: 1.25rem; font-weight: 800; margin-bottom: 6px; }
     .plan-desc { font-size: 0.86rem; color: var(--text-muted-dark); margin-bottom: 18px; }
     .plan-price { display: flex; align-items: baseline; gap: 4px; margin-bottom: 4px; }
     .plan-price .currency { font-size: 1rem; font-weight: 700; color: var(--emerald-soft); }
-    .plan-price .amount { font-size: 2.65rem; font-weight: 800; letter-spacing: -0.03em; color: #ffffff; }
+    .plan-price .amount { font-size: clamp(2.2rem, 3vw, 2.7rem); font-weight: 800; letter-spacing: -0.03em; color: #ffffff; }
     .plan-price .period { font-size: 0.86rem; color: var(--text-muted-dark); }
-    .plan-daily { font-size: 0.8rem; color: var(--emerald-light); font-weight: 700; margin-bottom: 4px; }
+    .plan-daily { font-size: 0.82rem; color: var(--emerald-light); font-weight: 700; margin-bottom: 4px; }
     .plan-cycle-note { font-size: 0.76rem; color: var(--text-muted-dark); margin-bottom: 20px; }
     .plan-features { list-style: none; display: grid; gap: 10px; font-size: 0.88rem; margin-bottom: 26px; }
     .plan-features li { display: flex; gap: 8px; align-items: flex-start; color: #ecfdf5; }
-    .plan-features li span:first-child { color: var(--emerald-light); font-weight: 800; }
+    .plan-features li span:first-child { color: var(--emerald-light); font-weight: 800; flex-shrink: 0; }
 
     /* CAIXA VIP: NEGOCIAÇÃO DIRETA / PARCEIRO FUNDADOR */
     .founder-box {
       background: linear-gradient(135deg, rgba(16, 185, 129, 0.16) 0%, rgba(45, 212, 191, 0.08) 100%);
       border: 1px solid var(--border-glow);
       border-radius: 22px;
-      padding: 28px 32px;
+      padding: clamp(22px, 2.8vw, 32px);
       display: flex;
       flex-wrap: wrap;
       align-items: center;
@@ -653,13 +747,13 @@
       color: var(--emerald-soft);
       font-size: 0.74rem;
       font-weight: 800;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.05em;
       text-transform: uppercase;
       padding: 4px 12px;
       border-radius: 999px;
       margin-bottom: 8px;
     }
-    .founder-box h3 { font-size: 1.3rem; font-weight: 800; margin-bottom: 6px; }
+    .founder-box h3 { font-size: clamp(1.15rem, 1.8vw, 1.35rem); font-weight: 800; margin-bottom: 6px; }
     .founder-box p { font-size: 0.92rem; color: var(--text-muted-dark); }
 
     /* ==================== FAQ ==================== */
@@ -668,11 +762,11 @@
       background: var(--card-dark);
       border: 1px solid var(--border-dark);
       border-radius: 14px;
-      padding: 18px 22px;
+      padding: clamp(15px, 2vw, 20px) clamp(16px, 2vw, 22px);
     }
     details.faq-item summary {
       font-weight: 700;
-      font-size: 0.98rem;
+      font-size: clamp(0.92rem, 1.05vw, 1rem);
       cursor: pointer;
       list-style: none;
       display: flex;
@@ -680,45 +774,45 @@
       align-items: center;
       gap: 12px;
     }
-    details.faq-item summary::after { content: '+'; font-size: 1.35rem; color: var(--emerald-light); }
+    details.faq-item summary::after { content: '+'; font-size: 1.35rem; color: var(--emerald-light); flex-shrink: 0; }
     details.faq-item[open] summary::after { content: '−'; }
-    details.faq-item p { margin-top: 12px; font-size: 0.92rem; color: var(--text-muted-dark); }
+    details.faq-item p { margin-top: 12px; font-size: 0.91rem; color: var(--text-muted-dark); }
 
     /* ==================== CTA FINAL & FOOTER ==================== */
     .cta-final {
       background: radial-gradient(circle at 50% 0%, rgba(16, 185, 129, 0.24), transparent 60%), var(--bg-0);
       border-top: 1px solid var(--border-dark);
       text-align: center;
-      padding: 80px 20px;
+      padding: clamp(56px, 7vw, 84px) 0;
     }
-    .cta-final h2 { font-size: clamp(1.85rem, 3.4vw, 2.75rem); font-weight: 800; margin-bottom: 12px; }
-    .cta-final p { color: var(--text-muted-dark); max-width: 640px; margin: 0 auto 28px; }
+    .cta-final h2 { font-size: clamp(1.65rem, 3.2vw, 2.75rem); font-weight: 800; margin-bottom: 12px; }
+    .cta-final p { color: var(--text-muted-dark); max-width: 640px; margin: 0 auto 26px; }
     .cta-final-btns { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
 
     footer {
       background: #020806;
       border-top: 1px solid rgba(255, 255, 255, 0.06);
       color: var(--text-muted-dark);
-      padding: 36px 0;
+      padding: 32px 0 84px;
       font-size: 0.84rem;
     }
-    .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; }
+    .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }
     footer a { color: var(--emerald-light); text-decoration: none; font-weight: 600; }
 
     /* Botão flutuante WhatsApp */
     .wa-float {
       position: fixed;
-      right: 20px;
-      bottom: 20px;
+      right: 16px;
+      bottom: 16px;
       z-index: 99;
       background: #25d366;
       color: #02140d;
       font-weight: 800;
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       padding: 12px 18px;
       border-radius: 999px;
       text-decoration: none;
-      box-shadow: 0 12px 30px rgba(37, 211, 102, 0.4);
+      box-shadow: 0 12px 30px rgba(37, 211, 102, 0.42);
       display: inline-flex;
       align-items: center;
       gap: 8px;
@@ -730,22 +824,45 @@
       .reveal { opacity: 1; transform: none; transition: none; }
     }
 
-    /* ==================== RESPONSIVO ==================== */
+    /* ==================== RESPONSIVO TABLET (<= 980px) ==================== */
     @media (max-width: 980px) {
       .nav-links { display: none; }
-      .hero-grid, .showcase-panel, .mod-grid, .pricing-grid { grid-template-columns: 1fr; }
-      .strip-grid { grid-template-columns: repeat(2, 1fr); }
+      .hero-grid, .showcase-panel, .calc-box, .mod-grid, .pricing-grid {
+        grid-template-columns: 1fr;
+      }
+      .pricing-grid { gap: 34px; }
+      .strip-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .mock-kanban { grid-template-columns: 1fr; }
-      .hero { padding: 52px 0 60px; }
-      section { padding: 58px 0; }
-      .showcase-panel { padding: 24px 18px; }
     }
-    @media (max-width: 520px) {
+
+    /* ==================== RESPONSIVO CELULAR (<= 600px) ==================== */
+    @media (max-width: 600px) {
       .nav-actions .btn-glass { display: none; }
+      .nav-actions .btn-primary { padding: 9px 13px; font-size: 0.78rem; }
       .brand-txt span { display: none; }
+      .hero-ctas .btn,
+      .founder-box .btn,
+      .cta-final-btns .btn,
+      .showcase-info .btn,
+      .calc-box .btn {
+        width: 100%;
+      }
+      .tab-btn {
+        flex: 1 1 calc(50% - 8px);
+        text-align: center;
+        padding: 9px 10px;
+      }
+      .calc-results { grid-template-columns: 1fr; }
       .wa-float span { display: none; }
-      .wa-float { padding: 14px; }
-      .founder-box { padding: 22px 18px; }
+      .wa-float { width: 52px; height: 52px; padding: 0; justify-content: center; font-size: 1.35rem; }
+    }
+
+    /* ==================== CELULARES MUITO ESTREITOS (<= 400px) ==================== */
+    @media (max-width: 400px) {
+      .console-kpi-row { grid-template-columns: 1fr; }
+      .tab-btn { flex: 1 1 100%; }
+      .billing-toggle { gap: 6px; }
+      .cycle-btn { padding: 8px 12px; font-size: 0.8rem; }
     }
   </style>
 </head>
@@ -756,7 +873,7 @@
   <header class="navbar">
     <div class="container nav-inner">
       <a href="#inicio" class="brand">
-        <img src="/ambiguarda/logo-ambiguarda.png" alt="Logo Uli81AmbiGuarda">
+        <img src="./logo-ambiguarda.png" alt="Logo Uli81AmbiGuarda">
         <div class="brand-txt">
           <strong>Uli81AmbiGuarda</strong>
           <span>Engenharia Ambiental 360°</span>
@@ -764,13 +881,14 @@
       </a>
       <nav class="nav-links" aria-label="Navegação principal">
         <a href="#por-dentro">Ver por Dentro</a>
+        <a href="#calculadora">Calculadora</a>
         <a href="#recursos">Módulos</a>
         <a href="#planos">Planos</a>
         <a href="#faq">Dúvidas</a>
       </nav>
       <div class="nav-actions">
-        <a href="https://ambiguarda.uli81digital.com.br" class="btn btn-glass">Entrar no Sistema</a>
-        <a href="https://wa.me/5554991573831?text=Ol%C3%A1!%20Quero%20ativar%20meus%207%20dias%20gr%C3%A1tis%20no%20Uli81AmbiGuarda." target="_blank" rel="noopener noreferrer" class="btn btn-primary">Testar 7 Dias Grátis</a>
+        <a href="https://ambiguarda.uli81digital.com.br" class="btn btn-glass">Entrar</a>
+        <a href="https://wa.me/5554991573831?text=Ol%C3%A1!%20Quero%20ativar%20meus%207%20dias%20gr%C3%A1tis%20no%20Uli81AmbiGuarda." target="_blank" rel="noopener noreferrer" class="btn btn-primary">Testar 7 Dias</a>
       </div>
     </div>
   </header>
@@ -782,7 +900,7 @@
 
       <div class="container hero-grid">
         <div>
-          <span class="pill-live"><span class="dot-pulse"></span> Atualizado: Lei 15.190/2025 &amp; SBCE 2027</span>
+          <span class="pill-live"><span class="dot-pulse"></span> Lei 15.190/2025 &amp; SBCE 2027</span>
           <h1>O centro de comando que blinda sua consultoria contra <span>prazos perdidos e multas.</span></h1>
           <p class="hero-sub">
             Abandone planilhas fragmentadas. Gerencie licenças, condicionantes lidas por IA, vistorias GPS offline, ofícios de pendência, inventário GEE e alertas no <strong>seu próprio WhatsApp</strong> em uma plataforma com a marca do seu escritório.
@@ -791,15 +909,15 @@
             <a href="https://wa.me/5554991573831?text=Ol%C3%A1!%20Quero%20testar%20o%20Uli81AmbiGuarda%20por%207%20dias%20gr%C3%A1tis%20e%20conhecer%20a%20condi%C3%A7%C3%A3o%20especial%20de%20lan%C3%A7amento." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
               Testar 7 Dias Grátis (Sem Cartão) →
             </a>
-            <a href="#por-dentro" class="btn btn-glass btn-lg">
-              Ver Sistema por Dentro
+            <a href="https://ambiguarda.uli81digital.com.br" class="btn btn-glass btn-lg">
+              Já sou cliente — Entrar
             </a>
           </div>
           <div class="hero-trust">
             <span>✓ Implantação assistida</span>
             <span>✓ Sem fidelidade</span>
             <span>✓ Backup .ZIP (LGPD)</span>
-            <span>✓ Condição especial para quem está começando</span>
+            <span>✓ Condição especial para iniciantes</span>
           </div>
         </div>
 
@@ -867,18 +985,18 @@
         <div class="sec-head reveal">
           <span class="sec-tag">Tour Interativo</span>
           <h2>Veja na prática o que faz o Uli81AmbiGuarda economizar horas toda semana</h2>
-          <p>Clique nos módulos abaixo para ver como a plataforma resolve as maiores dores da consultoria ambiental.</p>
+          <p>Toque nos módulos abaixo para ver como a plataforma resolve as maiores dores da consultoria ambiental.</p>
         </div>
 
         <div class="showcase-tabs reveal" role="tablist">
           <button type="button" class="tab-btn active" data-tab="kanban">📋 Kanban &amp; IA PDF</button>
           <button type="button" class="tab-btn" data-tab="whatsapp">🔔 WhatsApp Próprio</button>
-          <button type="button" class="tab-btn" data-tab="coleta">✨ Link Mágico sem Senha</button>
-          <button type="button" class="tab-btn" data-tab="esg">🌍 Score ESG &amp; SBCE 2027</button>
-          <button type="button" class="tab-btn" data-tab="vistoria">📍 Vistoria GPS &amp; PDF</button>
+          <button type="button" class="tab-btn" data-tab="coleta">✨ Link Mágico</button>
+          <button type="button" class="tab-btn" data-tab="esg">🌍 ESG &amp; SBCE 2027</button>
+          <button type="button" class="tab-btn" data-tab="vistoria">📍 Vistoria GPS</button>
         </div>
 
-        <!-- TAB 1: KANBAN & IA -->
+        <!-- TAB 1 -->
         <div class="showcase-panel active reveal" id="tab-kanban">
           <div class="showcase-info">
             <h3>Kanban de Licenças (Lei 15.190/2025) + Leitor de PDF com IA</h3>
@@ -910,7 +1028,7 @@
           </div>
         </div>
 
-        <!-- TAB 2: WHATSAPP PRÓPRIO -->
+        <!-- TAB 2 -->
         <div class="showcase-panel" id="tab-whatsapp">
           <div class="showcase-info">
             <h3>Guardião de Prazos saindo do SEU WhatsApp e E-mail</h3>
@@ -933,7 +1051,7 @@
           </div>
         </div>
 
-        <!-- TAB 3: LINK MÁGICO -->
+        <!-- TAB 3 -->
         <div class="showcase-panel" id="tab-coleta">
           <div class="showcase-info">
             <h3>Ofícios de Pendência &amp; Link Mágico de Coleta sem Senha</h3>
@@ -962,7 +1080,7 @@
           </div>
         </div>
 
-        <!-- TAB 4: SCORE ESG & SBCE 2027 -->
+        <!-- TAB 4 -->
         <div class="showcase-panel" id="tab-esg">
           <div class="showcase-info">
             <h3>Score de Conformidade (0–100%), Relatório PDF &amp; Farol SBCE 2027</h3>
@@ -976,9 +1094,9 @@
           </div>
           <div class="ui-mockup">
             <div class="mock-head"><span>SCORE ESG &amp; FAROL SBCE 2027</span><span>CVM 193</span></div>
-            <div style="display:flex; justify-content:space-between; align-items:center;">
-              <strong style="font-size:0.9rem;">Índice de Conformidade Ambiental</strong>
-              <strong style="font-size:1.35rem; color:#34d399;">94 / 100</strong>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <strong style="font-size:0.88rem;">Índice de Conformidade Ambiental</strong>
+              <strong style="font-size:1.3rem; color:#34d399;">94 / 100</strong>
             </div>
             <div class="mock-progress-bar"><div class="mock-progress-fill" style="width:94%;"></div></div>
             <div class="console-alert">
@@ -988,7 +1106,7 @@
           </div>
         </div>
 
-        <!-- TAB 5: VISTORIA GPS -->
+        <!-- TAB 5 -->
         <div class="showcase-panel" id="tab-vistoria">
           <div class="showcase-info">
             <h3>Vistorias GPS Offline em Campo + Laudo Técnico A4 PDF</h3>
@@ -1015,8 +1133,56 @@
       </div>
     </section>
 
+    <!-- CALCULADORA INTERATIVA DE ECONOMIA DE TEMPO -->
+    <section id="calculadora" class="sec-alt">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="sec-tag">Simulador de Retorno</span>
+          <h2>Quanto tempo a sua consultoria perde hoje em planilhas e cobranças manuais?</h2>
+          <p>Arraste o controle abaixo para a quantidade de clientes que você atende e veja o impacto real do Uli81AmbiGuarda.</p>
+        </div>
+
+        <div class="calc-box spotlight-card reveal">
+          <div>
+            <div class="calc-slider-head">
+              <label for="calcClientes">Clientes ativos na sua consultoria:</label>
+              <span class="calc-qtd-badge" id="calcQtdLabel">25 clientes</span>
+            </div>
+            <input type="range" id="calcClientes" class="calc-range" min="5" max="150" step="5" value="25">
+            <div class="calc-scale">
+              <span>5 clientes</span>
+              <span>50</span>
+              <span>100</span>
+              <span>150+ clientes</span>
+            </div>
+            <p style="font-size: 0.88rem; color: var(--text-muted-dark);">
+              Cálculo conservador considerando em média <strong>1,5 hora/mês economizada por cliente</strong> entre digitação de condicionantes (IA), cobranças no WhatsApp (Link Mágico), montagem de laudos GPS e relatórios ESG.
+            </p>
+          </div>
+
+          <div>
+            <div class="calc-results">
+              <div class="calc-stat">
+                <small>Tempo economizado / mês</small>
+                <strong id="calcHorasMes">37,5 h</strong>
+                <span>livres para vender ou atender mais</span>
+              </div>
+              <div class="calc-stat">
+                <small>Dias úteis recuperados / ano</small>
+                <strong id="calcDiasAno">56 dias</strong>
+                <span>quase 2 meses inteiros de trabalho</span>
+              </div>
+            </div>
+            <a id="calcCtaBtn" href="https://wa.me/5554991573831?text=Ol%C3%A1!%20Simulei%20na%20calculadora%20do%20Uli81AmbiGuarda%20para%2025%20clientes%20e%20quero%20testar%207%20dias%20gr%C3%A1tis." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg" style="width:100%;">
+              Recuperar esse tempo nos 7 dias grátis →
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- TODOS OS MÓDULOS -->
-    <section id="recursos" class="sec-alt">
+    <section id="recursos">
       <div class="container">
         <div class="sec-head reveal">
           <span class="sec-tag">Ecossistema Completo</span>
@@ -1059,7 +1225,7 @@
     </section>
 
     <!-- PLANOS & CONDIÇÃO ESPECIAL -->
-    <section id="planos">
+    <section id="planos" class="sec-alt">
       <div class="container">
         <div class="sec-head reveal">
           <span class="sec-tag">Investimento Inteligente</span>
@@ -1168,7 +1334,7 @@
     </section>
 
     <!-- FAQ -->
-    <section id="faq" class="sec-alt">
+    <section id="faq">
       <div class="container">
         <div class="sec-head reveal">
           <span class="sec-tag">Transparência Total</span>
@@ -1251,13 +1417,13 @@
           canvas.height = h * dpr;
           ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-          const qtd = w < 768 ? 34 : 68;
+          const qtd = w < 600 ? 28 : (w < 1024 ? 46 : 70);
           pontos = Array.from({ length: qtd }, () => ({
             x: Math.random() * w,
             y: Math.random() * h,
-            vx: (Math.random() - 0.5) * 0.55,
-            vy: (Math.random() - 0.5) * 0.55,
-            r: Math.random() * 1.9 + 1.1,
+            vx: (Math.random() - 0.5) * 0.52,
+            vy: (Math.random() - 0.5) * 0.52,
+            r: Math.random() * 1.8 + 1.1,
           }));
         }
 
@@ -1279,24 +1445,22 @@
         function animar() {
           if (ativo) {
             ctx.clearRect(0, 0, w, h);
-            const distMax = w < 768 ? 115 : 140;
+            const distMax = w < 600 ? 105 : 140;
 
             for (let i = 0; i < pontos.length; i++) {
               const p = pontos[i];
               p.x += p.vx;
               p.y += p.vy;
-
               if (p.x < 0 || p.x > w) p.vx *= -1;
               if (p.y < 0 || p.y > h) p.vy *= -1;
 
-              // Atração suave + linha luminosa com o mouse
               if (mouse.x !== null && mouse.y !== null) {
                 const dxm = mouse.x - p.x;
                 const dym = mouse.y - p.y;
                 const dm = Math.hypot(dxm, dym);
                 if (dm < mouse.raio && dm > 1) {
-                  p.x += (dxm / dm) * 0.25;
-                  p.y += (dym / dm) * 0.25;
+                  p.x += (dxm / dm) * 0.24;
+                  p.y += (dym / dm) * 0.24;
                   ctx.beginPath();
                   ctx.strokeStyle = `rgba(45, 212, 191, ${(1 - dm / mouse.raio) * 0.55})`;
                   ctx.lineWidth = 1.1;
@@ -1306,7 +1470,6 @@
                 }
               }
 
-              // Conexões entre pontos próximos
               for (let j = i + 1; j < pontos.length; j++) {
                 const p2 = pontos[j];
                 const d = Math.hypot(p.x - p2.x, p.y - p2.y);
@@ -1320,7 +1483,6 @@
                 }
               }
 
-              // Ponto luminoso
               ctx.beginPath();
               ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
               ctx.fillStyle = 'rgba(110, 231, 183, 0.82)';
@@ -1335,7 +1497,7 @@
         animar();
       }
 
-      // 2. EFEITO SPOTLIGHT (BRILHO QUE ACOMPANHA O MOUSE NOS CARDS)
+      // 2. SPOTLIGHT NOS CARDS
       document.querySelectorAll('.spotlight-card').forEach((card) => {
         card.addEventListener('mousemove', (e) => {
           const rect = card.getBoundingClientRect();
@@ -1344,11 +1506,12 @@
         });
       });
 
-      // 3. SCROLL REVEAL SUAVE + BARRA DE PROGRESSO NO TOPO
+      // 3. SCROLL REVEAL + BARRA DE PROGRESSO
       const barra = document.getElementById('scrollProgress');
       window.addEventListener('scroll', () => {
         const doc = document.documentElement;
-        const pct = (doc.scrollTop / (doc.scrollHeight - doc.clientHeight)) * 100;
+        const max = doc.scrollHeight - doc.clientHeight;
+        const pct = max > 0 ? (doc.scrollTop / max) * 100 : 0;
         if (barra) barra.style.width = Math.min(100, Math.max(0, pct)) + '%';
       }, { passive: true });
 
@@ -1359,10 +1522,10 @@
             obsReveal.unobserve(entry.target);
           }
         });
-      }, { threshold: 0.12 });
+      }, { threshold: 0.08 });
       document.querySelectorAll('.reveal').forEach((el) => obsReveal.observe(el));
 
-      // 4. ABAS INTERATIVAS "POR DENTRO DO SISTEMA"
+      // 4. TOUR INTERATIVO
       const tabBtns = document.querySelectorAll('.tab-btn');
       const tabPanels = document.querySelectorAll('.showcase-panel');
       tabBtns.forEach((btn) => {
@@ -1375,7 +1538,34 @@
         });
       });
 
-      // 5. SELETOR MENSAL / SEMESTRAL / ANUAL
+      // 5. CALCULADORA INTERATIVA DE ECONOMIA DE TEMPO
+      const slider = document.getElementById('calcClientes');
+      const qtdLabel = document.getElementById('calcQtdLabel');
+      const horasMesEl = document.getElementById('calcHorasMes');
+      const diasAnoEl = document.getElementById('calcDiasAno');
+      const calcCtaBtn = document.getElementById('calcCtaBtn');
+
+      function atualizarCalc() {
+        if (!slider) return;
+        const n = Number(slider.value) || 25;
+        const horasMes = n * 1.5;
+        const diasAno = Math.round((horasMes * 12) / 8);
+
+        qtdLabel.textContent = n >= 150 ? '150+ clientes' : `${n} clientes`;
+        horasMesEl.textContent = horasMes.toLocaleString('pt-BR', { maximumFractionDigits: 1 }) + ' h';
+        diasAnoEl.textContent = `${diasAno} dias`;
+
+        const msg = encodeURIComponent(
+          `Olá! Simulei na calculadora do Uli81AmbiGuarda para ${n} clientes (${horasMes}h/mês de economia) e quero testar 7 dias grátis.`
+        );
+        calcCtaBtn.href = `https://wa.me/5554991573831?text=${msg}`;
+      }
+      if (slider) {
+        slider.addEventListener('input', atualizarCalc);
+        atualizarCalc();
+      }
+
+      // 6. SELETOR DE PLANOS (MENSAL / SEMESTRAL / ANUAL)
       const cycleBtns = document.querySelectorAll('.cycle-btn');
       const amounts = document.querySelectorAll('.plan-price .amount');
       const dailies = document.querySelectorAll('.plan-daily');
