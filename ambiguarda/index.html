@@ -1,0 +1,995 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uli81AmbiGuarda — Software de Gestão Ambiental 360° para Consultorias (2026/2027)</title>
+  <meta name="description" content="Sistema SaaS completo para consultorias e engenheiros ambientais: controle de licenças (Lei 15.190/2025), condicionantes, IA para PDF, vistorias GPS offline, Score ESG, SBCE 2027 e alertas no seu WhatsApp. Teste 7 dias grátis.">
+  <meta name="keywords" content="software gestão ambiental, sistema para consultoria ambiental, controle de condicionantes, licenciamento ambiental, Lei 15.190/2025, SBCE 2027, inventário GEE, vistoria ambiental GPS, MTR CDF SINIR, SaaS ambiental">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="ULI81 Digital">
+  <link rel="canonical" href="https://uli81digital.com.br/ambiguarda">
+
+  <!-- Open Graph (WhatsApp, LinkedIn, Facebook) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="https://uli81digital.com.br/ambiguarda">
+  <meta property="og:site_name" content="Uli81AmbiGuarda — ULI81 Digital">
+  <meta property="og:title" content="Uli81AmbiGuarda — Gestão Ambiental de Alta Precisão, Zero Prazos Perdidos">
+  <meta property="og:description" content="Licenças (LP, LI, LO, LAU, LAC, LOC, LAE), IA Leitor de PDF, Vistorias GPS Offline, Score ESG, SBCE 2027 e Guardião de Prazos no seu próprio WhatsApp. Teste 7 dias grátis.">
+  <meta property="og:image" content="https://ambiguarda.uli81digital.com.br/img/bg-login-ambiental.jpg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Uli81AmbiGuarda — Software de Gestão Ambiental 360°">
+  <meta name="twitter:description" content="Automatize licenças, condicionantes, vistorias GPS e relatórios ESG da sua consultoria ambiental.">
+  <meta name="twitter:image" content="https://ambiguarda.uli81digital.com.br/img/bg-login-ambiental.jpg">
+
+  <link rel="icon" href="https://ambiguarda.uli81digital.com.br/img/favicon-32x32.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Dados Estruturados JSON-LD (Google Rich Results) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Uli81AmbiGuarda",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web, Android, iOS (PWA)",
+    "url": "https://uli81digital.com.br/ambiguarda",
+    "description": "Plataforma SaaS de gestão ambiental 360° para consultorias e engenheiros ambientais. Controle de licenças (Lei 15.190/2025), condicionantes, IA leitor de PDF, vistorias GPS offline, Score ESG e Farol SBCE 2027.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "ULI81 Digital",
+      "url": "https://uli81digital.com.br"
+    },
+    "offers": {
+      "@type": "AggregateOffer",
+      "priceCurrency": "BRL",
+      "lowPrice": "158",
+      "highPrice": "897",
+      "offerCount": "3"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "O Uli81AmbiGuarda já atende a Nova Lei do Licenciamento (Lei 15.190/2025) e o SBCE 2027?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sim. O Kanban de Licenças já suporta todas as 7 modalidades oficiais (LP, LI, LO, LAU, LAC, LOC e LAE) com alertas normativos, e o Inventário GEE possui o Farol SBCE 2027 (Lei 15.042/2024) para monitoramento das faixas de 10.000 e 25.000 tCO2e/ano."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Posso enviar os alertas de vencimento pelo meu próprio WhatsApp e e-mail?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sim. Cada consultoria conecta o próprio WhatsApp via QR Code e configura o próprio servidor de e-mail (Gmail, Outlook/365, Zoho, Locaweb ou personalizado) com senha criptografada."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "As vistorias em campo funcionam sem internet na zona rural?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sim. O aplicativo PWA permite capturar coordenadas GPS, checklist e plano 5W2H mesmo sem sinal de internet, gerando laudo técnico A4 em PDF com a marca da sua consultoria."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Se minha assinatura atrasar ou o teste de 7 dias terminar, eu perco meus dados?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nunca. Seus dados permanecem 100% preservados em nuvem isolada com backup diário e portabilidade total em arquivo .ZIP (JSON, CSV Excel e anexos) conforme a LGPD."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-dark: #04120c;
+      --bg-dark-2: #071e15;
+      --emerald: #10b981;
+      --emerald-light: #34d399;
+      --emerald-dark: #059669;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --surface: #f8faf9;
+      --border: #dce5e0;
+      --radius: 16px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      color: var(--text-main);
+      background: #ffffff;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* ==================== NAVBAR ==================== */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(4, 18, 12, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(52, 211, 153, 0.16);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      height: 74px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: #ffffff;
+    }
+    .brand img {
+      height: 40px;
+      width: auto;
+      object-fit: contain;
+    }
+    .brand-txt strong {
+      display: block;
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+    }
+    .brand-txt span {
+      font-size: 0.72rem;
+      color: #a7f3d0;
+      font-weight: 600;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+    .nav-links a {
+      color: rgba(236, 253, 245, 0.85);
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 600;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--emerald-light); }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* ==================== BOTÕES ==================== */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 11px 20px;
+      border-radius: 10px;
+      text-decoration: none;
+      cursor: pointer;
+      border: 0;
+      transition: transform 0.15s ease, box-shadow 0.2s ease, background 0.2s ease;
+      white-space: nowrap;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--emerald-dark), var(--emerald));
+      color: #ffffff;
+      box-shadow: 0 10px 24px rgba(16, 185, 129, 0.28);
+    }
+    .btn-primary:hover { box-shadow: 0 14px 30px rgba(16, 185, 129, 0.4); }
+    .btn-outline-light {
+      background: rgba(255, 255, 255, 0.08);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+    }
+    .btn-outline-light:hover { background: rgba(255, 255, 255, 0.16); }
+    .btn-outline-dark {
+      background: #ffffff;
+      color: var(--text-main);
+      border: 1px solid var(--border);
+    }
+    .btn-outline-dark:hover { border-color: var(--emerald); color: var(--emerald-dark); }
+    .btn-lg { padding: 15px 28px; font-size: 1rem; border-radius: 12px; }
+
+    /* ==================== HERO ==================== */
+    .hero {
+      position: relative;
+      background-color: var(--bg-dark);
+      background-image:
+        linear-gradient(180deg, rgba(4, 18, 12, 0.78) 0%, rgba(4, 24, 17, 0.72) 55%, rgba(4, 18, 12, 0.96) 100%),
+        url('https://ambiguarda.uli81digital.com.br/img/bg-login-ambiental.jpg');
+      background-size: cover;
+      background-position: center;
+      color: #ffffff;
+      padding: 76px 0 84px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 44px;
+      align-items: center;
+    }
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(16, 185, 129, 0.16);
+      border: 1px solid rgba(52, 211, 153, 0.4);
+      color: #a7f3d0;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-size: clamp(2.1rem, 4.2vw, 3.4rem);
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      margin-bottom: 18px;
+    }
+    .hero h1 span {
+      background: linear-gradient(90deg, #34d399, #a7f3d0);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero-sub {
+      font-size: clamp(1rem, 1.2vw, 1.15rem);
+      color: rgba(236, 253, 245, 0.88);
+      margin-bottom: 28px;
+      max-width: 600px;
+    }
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 26px;
+    }
+    .hero-selos {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.82rem;
+      color: rgba(209, 250, 229, 0.86);
+    }
+    .hero-selos span { display: inline-flex; align-items: center; gap: 6px; }
+    .hero-card {
+      background: rgba(4, 18, 12, 0.68);
+      border: 1px solid rgba(52, 211, 153, 0.28);
+      border-radius: 22px;
+      padding: 28px;
+      backdrop-filter: blur(14px);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.4);
+    }
+    .hero-card-title {
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #6ee7b7;
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+    .hero-metric-list {
+      display: grid;
+      gap: 12px;
+    }
+    .hero-metric {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      padding: 13px 16px;
+    }
+    .hero-metric strong { display: block; font-size: 0.94rem; color: #ffffff; }
+    .hero-metric small { font-size: 0.8rem; color: rgba(236, 253, 245, 0.76); }
+
+    /* ==================== SEÇÕES ==================== */
+    section { padding: 76px 0; }
+    .bg-soft { background: var(--surface); }
+    .sec-head {
+      text-align: center;
+      max-width: 740px;
+      margin: 0 auto 48px;
+    }
+    .sec-tag {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--emerald-dark);
+      background: rgba(16, 185, 129, 0.12);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .sec-head h2 {
+      font-size: clamp(1.7rem, 3vw, 2.4rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin-bottom: 12px;
+    }
+    .sec-head p { color: var(--text-muted); font-size: 1rem; }
+
+    /* ==================== COMPARATIVO DOR VS SOLUÇÃO ==================== */
+    .compare-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+    .compare-box {
+      border-radius: var(--radius);
+      padding: 28px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+    }
+    .compare-box.good {
+      background: linear-gradient(180deg, #ecfdf5 0%, #ffffff 100%);
+      border-color: rgba(16, 185, 129, 0.45);
+    }
+    .compare-box h3 { font-size: 1.15rem; margin-bottom: 16px; }
+    .compare-list { list-style: none; display: grid; gap: 11px; font-size: 0.93rem; }
+    .compare-list li { display: flex; gap: 10px; align-items: flex-start; }
+
+    /* ==================== GRID DE MÓDULOS ==================== */
+    .mod-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .mod-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+    }
+    .mod-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--emerald);
+      box-shadow: 0 14px 32px rgba(4, 18, 12, 0.08);
+    }
+    .mod-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: rgba(16, 185, 129, 0.12);
+      color: var(--emerald-dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.35rem;
+      margin-bottom: 14px;
+    }
+    .mod-card h3 { font-size: 1.04rem; font-weight: 800; margin-bottom: 8px; }
+    .mod-card p { font-size: 0.89rem; color: var(--text-muted); }
+
+    /* ==================== COMO FUNCIONA ==================== */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+    .step-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      position: relative;
+    }
+    .step-num {
+      width: 36px;
+      height: 36px;
+      border-radius: 999px;
+      background: var(--bg-dark);
+      color: var(--emerald-light);
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+    }
+    .step-card h3 { font-size: 1.05rem; margin-bottom: 8px; }
+    .step-card p { font-size: 0.9rem; color: var(--text-muted); }
+
+    /* ==================== PLANOS & PREÇOS ==================== */
+    .billing-toggle {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 36px;
+    }
+    .cycle-btn {
+      padding: 10px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      font-weight: 700;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .cycle-btn.active {
+      background: var(--bg-dark);
+      color: #ffffff;
+      border-color: var(--bg-dark);
+    }
+    .discount-pill {
+      background: #10b981;
+      color: #04120c;
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 999px;
+      margin-left: 5px;
+    }
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      align-items: stretch;
+    }
+    .plan-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 30px 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+    }
+    .plan-card.popular {
+      border: 2px solid var(--emerald);
+      box-shadow: 0 20px 48px rgba(16, 185, 129, 0.16);
+    }
+    .popular-badge {
+      position: absolute;
+      top: -13px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--emerald);
+      color: #04120c;
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 4px 14px;
+      border-radius: 999px;
+    }
+    .plan-name { font-size: 1.2rem; font-weight: 800; margin-bottom: 6px; }
+    .plan-desc { font-size: 0.86rem; color: var(--text-muted); margin-bottom: 18px; }
+    .plan-price {
+      display: flex;
+      align-items: baseline;
+      gap: 4px;
+      margin-bottom: 6px;
+    }
+    .plan-price .currency { font-size: 1rem; font-weight: 700; color: var(--text-muted); }
+    .plan-price .amount { font-size: 2.5rem; font-weight: 800; letter-spacing: -0.03em; color: var(--bg-dark); }
+    .plan-price .period { font-size: 0.86rem; color: var(--text-muted); }
+    .plan-cycle-note { font-size: 0.78rem; color: var(--emerald-dark); font-weight: 700; min-height: 20px; margin-bottom: 18px; }
+    .plan-features { list-style: none; display: grid; gap: 10px; font-size: 0.88rem; margin-bottom: 24px; }
+    .plan-features li { display: flex; gap: 8px; align-items: flex-start; }
+
+    /* ==================== FAQ ==================== */
+    .faq-list {
+      max-width: 820px;
+      margin: 0 auto;
+      display: grid;
+      gap: 12px;
+    }
+    details.faq-item {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 22px;
+    }
+    details.faq-item summary {
+      font-weight: 700;
+      font-size: 0.98rem;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    details.faq-item summary::after { content: '+'; font-size: 1.3rem; color: var(--emerald-dark); }
+    details.faq-item[open] summary::after { content: '−'; }
+    details.faq-item p { margin-top: 12px; font-size: 0.92rem; color: var(--text-muted); }
+
+    /* ==================== CTA FINAL & FOOTER ==================== */
+    .cta-final {
+      background: linear-gradient(135deg, var(--bg-dark) 0%, #064e3b 100%);
+      color: #ffffff;
+      text-align: center;
+      padding: 72px 20px;
+    }
+    .cta-final h2 { font-size: clamp(1.8rem, 3.2vw, 2.6rem); font-weight: 800; margin-bottom: 12px; }
+    .cta-final p { color: rgba(236, 253, 245, 0.84); max-width: 620px; margin: 0 auto 28px; }
+    .cta-final-btns { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
+
+    footer {
+      background: #030d09;
+      color: rgba(209, 250, 229, 0.72);
+      padding: 36px 0;
+      font-size: 0.84rem;
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    footer a { color: var(--emerald-light); text-decoration: none; font-weight: 600; }
+
+    /* Botão flutuante WhatsApp */
+    .wa-float {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 99;
+      background: #25d366;
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 0.88rem;
+      padding: 12px 18px;
+      border-radius: 999px;
+      text-decoration: none;
+      box-shadow: 0 12px 28px rgba(37, 211, 102, 0.38);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .wa-float:hover { background: #1ebe5d; color: #ffffff; }
+
+    /* ==================== RESPONSIVO ==================== */
+    @media (max-width: 960px) {
+      .nav-links { display: none; }
+      .hero-grid, .compare-grid, .mod-grid, .steps-grid, .pricing-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero { padding: 48px 0 56px; }
+      section { padding: 54px 0; }
+    }
+    @media (max-width: 520px) {
+      .nav-actions .btn-outline-light { display: none; }
+      .brand-txt span { display: none; }
+      .wa-float span { display: none; }
+      .wa-float { padding: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- TOPO -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#inicio" class="brand">
+        <img src="https://ambiguarda.uli81digital.com.br/img/logo-ambiguarda.png" alt="Logo Uli81AmbiGuarda">
+        <div class="brand-txt">
+          <strong>Uli81AmbiGuarda</strong>
+          <span>por ULI81 Digital</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#recursos">Recursos</a>
+        <a href="#como-funciona">Como Funciona</a>
+        <a href="#planos">Planos</a>
+        <a href="#faq">Dúvidas</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="https://ambiguarda.uli81digital.com.br" class="btn btn-outline-light">Entrar no Sistema</a>
+        <a href="https://wa.me/5554991573831?text=Ol%C3%A1!%20Quero%20ativar%20meu%20teste%20gr%C3%A1tis%20de%207%20dias%20no%20Uli81AmbiGuarda." target="_blank" rel="noopener noreferrer" class="btn btn-primary">Testar 7 Dias Grátis</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main id="inicio">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="kicker">● Atualizado para Lei 15.190/2025 &amp; SBCE 2027</span>
+          <h1>O software de gestão ambiental que elimina <span>prazos perdidos e planilhas soltas.</span></h1>
+          <p class="hero-sub">
+            Centralize licenças, condicionantes, vistorias GPS offline, ofícios de pendência, inventário GEE e o portal exclusivo dos seus clientes em uma plataforma profissional com a marca da sua consultoria.
+          </p>
+          <div class="hero-ctas">
+            <a href="https://wa.me/5554991573831?text=Ol%C3%A1!%20Quero%20conhecer%20o%20Uli81AmbiGuarda%20e%20iniciar%20os%207%20dias%20gr%C3%A1tis." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
+              Quero Testar 7 Dias Grátis →
+            </a>
+            <a href="https://ambiguarda.uli81digital.com.br" class="btn btn-outline-light btn-lg">
+              Já sou cliente — Acessar
+            </a>
+          </div>
+          <div class="hero-selos">
+            <span>✓ Implantação assistida</span>
+            <span>✓ Sem fidelidade</span>
+            <span>✓ Backup diário &amp; LGPD</span>
+            <span>✓ Funciona no PC e Celular (PWA)</span>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Destaques técnicos da plataforma">
+          <div class="hero-card-title">Pronto para as normas de 2026 e 2027</div>
+          <div class="hero-metric-list">
+            <div class="hero-metric">
+              <strong>7 Modalidades Oficiais (Lei 15.190/2025)</strong>
+              <small>LP, LI, LO, LAU, LAC, LOC e LAE no Kanban + Leitor de PDF com IA.</small>
+            </div>
+            <div class="hero-metric">
+              <strong>Farol SBCE 2027 &amp; Score ESG (0–100%)</strong>
+              <small>Alertas automáticos de 10k / 25k tCO₂e e Relatório Mensal PDF (CVM 193).</small>
+            </div>
+            <div class="hero-metric">
+              <strong>Guardião no Seu Próprio WhatsApp</strong>
+              <small>Alertas em 90, 60, 30 e 15 dias saindo do número e e-mail da sua consultoria.</small>
+            </div>
+            <div class="hero-metric">
+              <strong>Link Mágico de Coleta sem Senha</strong>
+              <small>Peça documentos pelo WhatsApp e receba o PDF ou foto direto no painel.</small>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- DOR VS SOLUÇÃO -->
+    <section class="bg-soft">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-tag">Por que migrar agora</span>
+          <h2>Uma condicionante esquecida custa mais do que anos de sistema.</h2>
+          <p>Veja a diferença entre gerenciar clientes em planilhas fragmentadas e operar com o Uli81AmbiGuarda.</p>
+        </div>
+        <div class="compare-grid">
+          <div class="compare-box">
+            <h3>❌ Sem sistema especializado</h3>
+            <ul class="compare-list">
+              <li><span>•</span><span>Prazos de renovação e condicionantes espalhados em planilhas e pastas soltas.</span></li>
+              <li><span>•</span><span>Horas perdidas digitando condicionantes manualmente de PDFs enormes.</span></li>
+              <li><span>•</span><span>Cliente demorando semanas para enviar um documento ou perdendo fotos no WhatsApp.</span></li>
+              <li><span>•</span><span>Laudos de vistoria montados manualmente no Word depois de voltar do campo.</span></li>
+              <li><span>•</span><span>Dificuldade para provar valor mensalmente na hora de renovar honorários.</span></li>
+            </ul>
+          </div>
+          <div class="compare-box good">
+            <h3>✅ Com o Uli81AmbiGuarda 360°</h3>
+            <ul class="compare-list">
+              <li><span>✓</span><span><strong>Guardião 24h</strong> avisa automaticamente em 90, 60, 30 e 15 dias pelo seu WhatsApp e e-mail.</span></li>
+              <li><span>✓</span><span><strong>IA Ambiental</strong> lê o PDF da licença e importa as condicionantes em segundos.</span></li>
+              <li><span>✓</span><span><strong>Link Mágico de Coleta</strong> permite ao cliente enviar PDF ou foto pelo celular sem senha.</span></li>
+              <li><span>✓</span><span><strong>Vistoria GPS Offline</strong> gera Laudo Técnico A4 PDF com fotos carimbadas e sua logo.</span></li>
+              <li><span>✓</span><span><strong>Relatório Executivo ESG em 1 clique</strong> com Score 0–100% que valoriza seu serviço.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MÓDULOS COMPLETOS -->
+    <section id="recursos">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-tag">Plataforma 360°</span>
+          <h2>Tudo o que uma consultoria ambiental moderna precisa em um só lugar</h2>
+          <p>Cada módulo foi desenhado para a rotina real de engenheiros, biólogos, gestores ambientais e escritórios de licenciamento.</p>
+        </div>
+
+        <div class="mod-grid">
+          <article class="mod-card">
+            <div class="mod-icon">📋</div>
+            <h3>Kanban de Licenças &amp; IA para PDF</h3>
+            <p>Acompanhe processos por arraste (LP, LI, LO, LAU, LAC, LOC, LAE, LPI, LOR) e use a IA para extrair dados e condicionantes direto do PDF da licença.</p>
+          </article>
+
+          <article class="mod-card">
+            <div class="mod-icon">🔔</div>
+            <h3>Guardião de Prazos &amp; WhatsApp Próprio</h3>
+            <p>Conecte o WhatsApp da sua consultoria via QR Code e seu e-mail SMTP. Dispare alertas automáticos ou avise clientes em 1 clique direto do painel.</p>
+          </article>
+
+          <article class="mod-card">
+            <div class="mod-icon">📍</div>
+            <h3>Vistorias GPS Offline &amp; Laudo PDF</h3>
+            <p>Capture coordenadas GPS, checklist e plano 5W2H mesmo sem sinal na zona rural. Gere Laudo Técnico A4 PDF com fotos carimbadas e sua marca.</p>
+          </article>
+
+          <article class="mod-card">
+            <div class="mod-icon">📩</div>
+            <h3>Ofícios de Pendência &amp; Link Mágico</h3>
+            <p>Controle exigências de FEPAM, IBAMA e Prefeituras com contagem regressiva e gere links exclusivos para clientes enviarem documentos pelo WhatsApp sem senha.</p>
+          </article>
+
+          <article class="mod-card">
+            <div class="mod-icon">🌍</div>
+            <h3>Score ESG &amp; Farol SBCE 2027</h3>
+            <p>Calcule o Score de Conformidade (0–100%), gere Relatórios Executivos em PDF (CVM 193) e monitore emissões GEE frente às faixas de 10k e 25k tCO₂e.</p>
+          </article>
+
+          <article class="mod-card">
+            <div class="mod-icon">♻️</div>
+            <h3>Resíduos, Hídrico &amp; Mineração ANM</h3>
+            <p>Módulos dedicados para rastreabilidade MTR/CDF (SINIR), controle de outorgas e hidrômetros (ETA) e acompanhamento de títulos minerários e RAL.</p>
+          </article>
+
+          <article class="mod-card">
+            <div class="mod-icon">🔐</div>
+            <h3>Portal Exclusivo do Cliente Final</h3>
+            <p>Ofereça transparência total: cada empresa atendida acessa um portal próprio para acompanhar licenças, prazos e documentos aprovados.</p>
+          </article>
+
+          <article class="mod-card">
+            <div class="mod-icon">💼</div>
+            <h3>Financeiro &amp; Contratos Recorrentes</h3>
+            <p>Controle honorários mensais, contas a pagar e a receber do escritório com geração automática da próxima parcela recorrente ao dar baixa.</p>
+          </article>
+
+          <article class="mod-card">
+            <div class="mod-icon">💾</div>
+            <h3>Portabilidade LGPD &amp; Backup Local</h3>
+            <p>Seus dados são 100% seus: baixe Dossiês por cliente ou o Backup Completo (.ZIP com JSON, CSV Excel e anexos) escolhendo a pasta no seu PC.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMO FUNCIONA -->
+    <section id="como-funciona" class="bg-soft">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-tag">Implantação Rápida</span>
+          <h2>Comece a usar em menos de 10 minutos</h2>
+          <p>Sem instalações complexas no computador e com suporte humano direto pelo WhatsApp.</p>
+        </div>
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <h3>Ative seus 7 dias grátis</h3>
+            <p>Chame nossa equipe no WhatsApp, receba seu ambiente isolado na hora e teste até com dados de exemplo prontos em 1 clique.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <h3>Coloque sua marca e seus canais</h3>
+            <p>Suba a logo da sua consultoria, conecte seu WhatsApp por QR Code e importe os PDFs das primeiras licenças com a IA.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <h3>Entregue valor que fideliza clientes</h3>
+            <p>Deixe o Guardião monitorar os vencimentos e surpreenda seus clientes com Relatórios Mensais ESG e Portal exclusivo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLANOS -->
+    <section id="planos">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-tag">Planos Transparentes</span>
+          <h2>Escolha o plano ideal para o tamanho da sua consultoria</h2>
+          <p>Todos os planos incluem ambiente isolado em nuvem, atualizações legais contínuas e 7 dias de teste grátis.</p>
+        </div>
+
+        <div class="billing-toggle" role="group" aria-label="Ciclo de cobrança">
+          <button type="button" class="cycle-btn active" data-cycle="mensal">Mensal</button>
+          <button type="button" class="cycle-btn" data-cycle="semestral">Semestral <span class="discount-pill">-10%</span></button>
+          <button type="button" class="cycle-btn" data-cycle="anual">Anual <span class="discount-pill">-20%</span></button>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- PLANO ESSENCIAL -->
+          <div class="plan-card">
+            <div>
+              <div class="plan-name">Essencial</div>
+              <div class="plan-desc">Ideal para consultores autônomos e escritórios em início de estruturação.</div>
+              <div class="plan-price">
+                <span class="currency">R$</span>
+                <span class="amount" data-mensal="197" data-semestral="177" data-anual="158">197</span>
+                <span class="period">/mês</span>
+              </div>
+              <div class="plan-cycle-note" data-note-plan="Essencial">Cobrança mensal via Pix, Boleto ou Cartão</div>
+              <ul class="plan-features">
+                <li><span>✓</span><span>Kanban de Licenças (Lei 15.190/2025) + Condicionantes</span></li>
+                <li><span>✓</span><span>Vistorias GPS Offline &amp; Laudo Técnico PDF</span></li>
+                <li><span>✓</span><span>Guardião de Prazos + Calendário (.ics)</span></li>
+                <li><span>✓</span><span>Ofícios de Pendência &amp; Link Mágico de Coleta</span></li>
+                <li><span>✓</span><span>Backup .ZIP (LGPD) e Suporte WhatsApp</span></li>
+              </ul>
+            </div>
+            <a href="https://wa.me/5554991573831?text=Ol%C3%A1!%20Tenho%20interesse%20no%20plano%20Essencial%20do%20Uli81AmbiGuarda." target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark btn-plan-cta" data-plan="Essencial">
+              Começar 7 Dias Grátis
+            </a>
+          </div>
+
+          <!-- PLANO PROFISSIONAL -->
+          <div class="plan-card popular">
+            <span class="popular-badge">Mais Escolhido</span>
+            <div>
+              <div class="plan-name">Profissional</div>
+              <div class="plan-desc">Para consultorias em crescimento que querem automação e entrega ESG.</div>
+              <div class="plan-price">
+                <span class="currency">R$</span>
+                <span class="amount" data-mensal="497" data-semestral="447" data-anual="398">497</span>
+                <span class="period">/mês</span>
+              </div>
+              <div class="plan-cycle-note" data-note-plan="Profissional">Cobrança mensal via Pix, Boleto ou Cartão</div>
+              <ul class="plan-features">
+                <li><span>✓</span><span><strong>Tudo do Essencial</strong> + Múltiplos usuários</span></li>
+                <li><span>✓</span><span><strong>IA Ambiental</strong> (leitura de PDF de licenças)</span></li>
+                <li><span>✓</span><span><strong>WhatsApp QR Code &amp; E-mail SMTP próprios</strong></span></li>
+                <li><span>✓</span><span>Score ESG (0–100%), Relatório PDF &amp; Farol SBCE 2027</span></li>
+                <li><span>✓</span><span>Resíduos (MTR/CDF), Hídrico, Mineração ANM e Portal do Cliente</span></li>
+              </ul>
+            </div>
+            <a href="https://wa.me/5554991573831?text=Ol%C3%A1!%20Tenho%20interesse%20no%20plano%20Profissional%20do%20Uli81AmbiGuarda." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-plan-cta" data-plan="Profissional">
+              Testar Profissional 7 Dias →
+            </a>
+          </div>
+
+          <!-- PLANO ENTERPRISE -->
+          <div class="plan-card">
+            <div>
+              <div class="plan-name">Enterprise</div>
+              <div class="plan-desc">Para grandes consultorias, equipes de campo e operações de alto volume.</div>
+              <div class="plan-price">
+                <span class="currency">R$</span>
+                <span class="amount" data-mensal="897" data-semestral="807" data-anual="718">897</span>
+                <span class="period">/mês</span>
+              </div>
+              <div class="plan-cycle-note" data-note-plan="Enterprise">Cobrança mensal via Pix, Boleto ou Cartão</div>
+              <ul class="plan-features">
+                <li><span>✓</span><span><strong>Tudo do Profissional</strong> com limites ampliados</span></li>
+                <li><span>✓</span><span>Gestão Financeira do Escritório &amp; Contratos Recorrentes</span></li>
+                <li><span>✓</span><span>White-Label completo (sua logo em laudos e relatórios)</span></li>
+                <li><span>✓</span><span>Onboarding prioritário e suporte dedicado</span></li>
+                <li><span>✓</span><span>Exportação de Dossiês Completos por Cliente (.ZIP)</span></li>
+              </ul>
+            </div>
+            <a href="https://wa.me/5554991573831?text=Ol%C3%A1!%20Tenho%20interesse%20no%20plano%20Enterprise%20do%20Uli81AmbiGuarda." target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark btn-plan-cta" data-plan="Enterprise">
+              Falar com Especialista
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="bg-soft">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-tag">Perguntas Frequentes</span>
+          <h2>Tire suas dúvidas antes de começar</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>O sistema já está atualizado com a Lei 15.190/2025 e o SBCE 2027?</summary>
+            <p>Sim. O Kanban de Licenças já contempla todas as 7 modalidades oficiais (LP, LI, LO, LAU, LAC, LOC e LAE) com avisos normativos, e o módulo de Inventário GEE conta com o Farol SBCE 2027 (Lei 15.042/2024) para monitorar enquadramento nas faixas de 10.000 e 25.000 tCO₂e/ano.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Os alertas para meus clientes saem do meu WhatsApp ou de um número genérico?</summary>
+            <p>Saem do <strong>seu próprio WhatsApp e do seu próprio e-mail</strong>. Dentro do painel você lê um QR Code com o celular da consultoria e configura seu SMTP (Gmail, Outlook/365, Zoho, Locaweb ou personalizado) com criptografia.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Se o teste de 7 dias acabar ou uma fatura atrasar, eu perco meus dados?</summary>
+            <p>Nunca. Seus clientes, licenças, fotos e documentos ficam 100% preservados em nuvem isolada com backup diário. Você também pode baixar tudo em formato .ZIP (JSON, CSV Excel e anexos) a qualquer momento.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Preciso instalar algum programa pesado no computador?</summary>
+            <p>Não. O Uli81AmbiGuarda roda direto no navegador em qualquer computador Windows/Mac e pode ser instalado como aplicativo (PWA) em celulares Android e iPhone para uso em campo.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="cta-final">
+      <div class="container">
+        <h2>Pronto para profissionalizar sua consultoria ambiental?</h2>
+        <p>Solicite agora seu acesso de demonstração gratuita por 7 dias e veja na prática como o Uli81AmbiGuarda economiza horas toda semana.</p>
+        <div class="cta-final-btns">
+          <a href="https://wa.me/5554991573831?text=Ol%C3%A1!%20Quero%20ativar%20os%207%20dias%20gr%C3%A1tis%20no%20Uli81AmbiGuarda." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
+            Ativar 7 Dias Grátis no WhatsApp →
+          </a>
+          <a href="https://ambiguarda.uli81digital.com.br" class="btn btn-outline-light btn-lg">
+            Acessar Minha Conta
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong>Uli81AmbiGuarda</strong> &bull; Desenvolvido por <a href="https://uli81digital.com.br">ULI81 Digital</a> (Erechim/RS — Atendimento em todo o Brasil)
+      </div>
+      <div>
+        Suporte &amp; Comercial: <a href="https://wa.me/5554991573831" target="_blank" rel="noopener noreferrer">(54) 99157-3831</a>
+        &nbsp;&bull;&nbsp;
+        <a href="https://ambiguarda.uli81digital.com.br">Login do Sistema</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLUTUANTE -->
+  <a href="https://wa.me/5554991573831?text=Ol%C3%A1!%20Vim%20pela%20p%C3%A1gina%20do%20Uli81AmbiGuarda%20e%20quero%20saber%20mais." target="_blank" rel="noopener noreferrer" class="wa-float" aria-label="Falar no WhatsApp">
+    💬 <span>Falar no WhatsApp</span>
+  </a>
+
+  <script>
+    (function () {
+      const botoes = document.querySelectorAll('.cycle-btn');
+      const valores = document.querySelectorAll('.plan-price .amount');
+      const notas = document.querySelectorAll('.plan-cycle-note');
+      const ctas = document.querySelectorAll('.btn-plan-cta');
+
+      const textosNota = {
+        mensal: 'Cobrança mensal via Pix, Boleto ou Cartão',
+        semestral: '10% OFF no ciclo semestral (cobrado a cada 6 meses)',
+        anual: '20% OFF no ciclo anual (maior economia do ano)',
+      };
+
+      botoes.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const ciclo = btn.dataset.cycle;
+          botoes.forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+
+          valores.forEach((el) => {
+            el.textContent = el.dataset[ciclo] || el.dataset.mensal;
+          });
+          notas.forEach((n) => {
+            n.textContent = textosNota[ciclo] || textosNota.mensal;
+          });
+          ctas.forEach((link) => {
+            const plano = link.dataset.plan;
+            const msg = encodeURIComponent(
+              `Olá! Quero testar 7 dias grátis e conhecer o plano ${plano} (${ciclo}) do Uli81AmbiGuarda.`
+            );
+            link.href = `https://wa.me/5554991573831?text=${msg}`;
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
