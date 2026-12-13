@@ -8,24 +8,24 @@
   <meta name="keywords" content="software gestão ambiental, sistema para consultoria ambiental, controle de condicionantes ambientais, licenciamento ambiental, Lei 15.190/2025, SBCE 2027, inventário GEE, vistoria ambiental GPS, MTR CDF SINIR, laudo ambiental PDF">
   <meta name="robots" content="index, follow">
   <meta name="author" content="ULI81 Digital">
-  <link rel="canonical" href="https://uli81digital.com.br/ambiguarda">
+  <link rel="canonical" href="https://uli81digital.com.br/ambiguarda/">
 
   <!-- Open Graph (WhatsApp, LinkedIn, Instagram/Facebook) -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
-  <meta property="og:url" content="https://uli81digital.com.br/ambiguarda">
+  <meta property="og:url" content="https://uli81digital.com.br/ambiguarda/">
   <meta property="og:site_name" content="Uli81AmbiGuarda — ULI81 Digital">
   <meta property="og:title" content="Uli81AmbiGuarda — Inteligência em Gestão Ambiental 360°">
   <meta property="og:description" content="Zero prazos perdidos: Lei 15.190/2025, IA para PDF, Vistorias GPS Offline, Score ESG, SBCE 2027 e Guardião no seu próprio WhatsApp. Teste 7 dias grátis.">
-  <meta property="og:image" content="https://ambiguarda.uli81digital.com.br/img/bg-login-ambiental.jpg">
+  <meta property="og:image" content="https://uli81digital.com.br/ambiguarda/bg-login-ambiental.jpg">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Uli81AmbiGuarda — Software de Gestão Ambiental 360°">
   <meta name="twitter:description" content="Automatize licenças, condicionantes, vistorias GPS e relatórios ESG da sua consultoria ambiental.">
-  <meta name="twitter:image" content="https://ambiguarda.uli81digital.com.br/img/bg-login-ambiental.jpg">
+  <meta name="twitter:image" content="https://uli81digital.com.br/ambiguarda/bg-login-ambiental.jpg">
 
-  <link rel="icon" href="https://ambiguarda.uli81digital.com.br/img/favicon-32x32.png" type="image/png">
+  <link rel="icon" href="/ambiguarda/logo-ambiguarda.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -38,7 +38,7 @@
     "name": "Uli81AmbiGuarda",
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "Web, Android, iOS (PWA)",
-    "url": "https://uli81digital.com.br/ambiguarda",
+    "url": "https://uli81digital.com.br/ambiguarda/",
     "description": "Plataforma SaaS de gestão ambiental 360° para consultorias e engenheiros ambientais. Controle de licenças (Lei 15.190/2025), condicionantes, IA leitor de PDF, vistorias GPS offline, Score ESG e Farol SBCE 2027.",
     "publisher": {
       "@type": "Organization",
@@ -62,15 +62,13 @@
       --bg-2: #0b2219;
       --card-dark: rgba(11, 34, 25, 0.72);
       --border-dark: rgba(52, 211, 153, 0.18);
-      --border-glow: rgba(52, 211, 153, 0.45);
+      --border-glow: rgba(52, 211, 153, 0.48);
       --emerald: #10b981;
       --emerald-light: #34d399;
       --emerald-soft: #a7f3d0;
       --cyan: #2dd4bf;
       --text-light: #f0fdf4;
-      --text-muted-dark: rgba(209, 250, 229, 0.74);
-      --text-main: #0f172a;
-      --text-muted: #475569;
+      --text-muted-dark: rgba(209, 250, 229, 0.76);
       --radius: 18px;
     }
 
@@ -91,12 +89,25 @@
       padding: 0 20px;
     }
 
+    /* ==================== BARRA DE PROGRESSO NEON NO TOPO ==================== */
+    .scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 0%;
+      z-index: 200;
+      background: linear-gradient(90deg, #059669, #34d399, #2dd4bf);
+      box-shadow: 0 0 12px rgba(52, 211, 153, 0.85);
+      transition: width 0.08s linear;
+    }
+
     /* ==================== NAVBAR GLASS ==================== */
     .navbar {
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(3, 11, 8, 0.82);
+      background: rgba(3, 11, 8, 0.84);
       backdrop-filter: blur(16px);
       border-bottom: 1px solid var(--border-dark);
     }
@@ -105,7 +116,7 @@
       align-items: center;
       justify-content: space-between;
       gap: 16px;
-      height: 76px;
+      height: 78px;
     }
     .brand {
       display: flex;
@@ -114,8 +125,14 @@
       text-decoration: none;
       color: #ffffff;
     }
-    .brand img { height: 42px; width: auto; object-fit: contain; }
-    .brand-txt strong { display: block; font-size: 1.06rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; }
+    .brand img {
+      height: 46px;
+      width: auto;
+      object-fit: contain;
+      border-radius: 10px;
+      filter: drop-shadow(0 0 10px rgba(16, 185, 129, 0.32));
+    }
+    .brand-txt strong { display: block; font-size: 1.08rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; }
     .brand-txt span { font-size: 0.72rem; color: var(--emerald-soft); font-weight: 600; }
     .nav-links { display: flex; align-items: center; gap: 26px; }
     .nav-links a {
@@ -146,12 +163,12 @@
     }
     .btn:hover { transform: translateY(-2px); }
     .btn-primary {
-      background: linear-gradient(135deg, #059669 0%, #10b981 60%, #2dd4bf 100%);
+      background: linear-gradient(135deg, #059669 0%, #10b981 55%, #2dd4bf 100%);
       color: #02140d;
       font-weight: 800;
       box-shadow: 0 10px 28px rgba(16, 185, 129, 0.34);
     }
-    .btn-primary:hover { box-shadow: 0 14px 36px rgba(16, 185, 129, 0.5); color: #02140d; }
+    .btn-primary:hover { box-shadow: 0 14px 38px rgba(45, 212, 191, 0.5); color: #02140d; }
     .btn-glass {
       background: rgba(255, 255, 255, 0.06);
       color: #ffffff;
@@ -161,16 +178,16 @@
     .btn-glass:hover { background: rgba(52, 211, 153, 0.14); border-color: var(--emerald-light); color: #ffffff; }
     .btn-lg { padding: 15px 28px; font-size: 1rem; border-radius: 14px; }
 
-    /* ==================== HERO FUTURISTA ==================== */
+    /* ==================== HERO FUTURISTA + CANVAS INTERATIVO ==================== */
     .hero {
       position: relative;
-      padding: 78px 0 84px;
+      padding: 78px 0 88px;
       background-color: var(--bg-0);
       background-image:
         radial-gradient(circle at 18% 20%, rgba(16, 185, 129, 0.22) 0%, transparent 45%),
         radial-gradient(circle at 82% 75%, rgba(45, 212, 191, 0.16) 0%, transparent 48%),
-        linear-gradient(180deg, rgba(3, 11, 8, 0.72) 0%, rgba(3, 11, 8, 0.84) 65%, var(--bg-0) 100%),
-        url('https://ambiguarda.uli81digital.com.br/img/bg-login-ambiental.jpg');
+        linear-gradient(180deg, rgba(3, 11, 8, 0.68) 0%, rgba(3, 11, 8, 0.80) 68%, var(--bg-0) 100%),
+        url('/ambiguarda/bg-login-ambiental.jpg');
       background-size: cover;
       background-position: center;
       overflow: hidden;
@@ -180,9 +197,18 @@
       position: absolute;
       inset: 0;
       background-image:
-        linear-gradient(rgba(52, 211, 153, 0.05) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(52, 211, 153, 0.05) 1px, transparent 1px);
-      background-size: 52px 52px;
+        linear-gradient(rgba(52, 211, 153, 0.045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(52, 211, 153, 0.045) 1px, transparent 1px);
+      background-size: 54px 54px;
+      pointer-events: none;
+      z-index: 0;
+    }
+    #redeFuturista {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
       pointer-events: none;
     }
     .hero-grid {
@@ -198,7 +224,7 @@
       align-items: center;
       gap: 8px;
       background: rgba(16, 185, 129, 0.14);
-      border: 1px solid rgba(52, 211, 153, 0.4);
+      border: 1px solid rgba(52, 211, 153, 0.42);
       color: var(--emerald-soft);
       font-size: 0.78rem;
       font-weight: 700;
@@ -207,6 +233,7 @@
       padding: 6px 14px;
       border-radius: 999px;
       margin-bottom: 18px;
+      backdrop-filter: blur(8px);
     }
     .dot-pulse {
       width: 8px;
@@ -255,7 +282,12 @@
       border-radius: 22px;
       padding: 22px;
       backdrop-filter: blur(16px);
-      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.55), 0 0 40px rgba(16, 185, 129, 0.14);
+      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.55), 0 0 42px rgba(16, 185, 129, 0.16);
+      animation: flutuarSuave 6s ease-in-out infinite;
+    }
+    @keyframes flutuarSuave {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-6px); }
     }
     .console-top {
       display: flex;
@@ -304,7 +336,7 @@
       border-top: 1px solid var(--border-dark);
       border-bottom: 1px solid var(--border-dark);
       background: var(--bg-1);
-      padding: 24px 0;
+      padding: 26px 0;
     }
     .strip-grid {
       display: grid;
@@ -312,10 +344,10 @@
       gap: 16px;
       text-align: center;
     }
-    .strip-item strong { display: block; font-size: 1.25rem; font-weight: 800; color: var(--emerald-light); }
+    .strip-item strong { display: block; font-size: 1.28rem; font-weight: 800; color: var(--emerald-light); }
     .strip-item span { font-size: 0.8rem; color: var(--text-muted-dark); }
 
-    /* ==================== SEÇÕES ==================== */
+    /* ==================== SEÇÕES + SCROLL REVEAL ==================== */
     section { padding: 84px 0; }
     .sec-alt { background: var(--bg-1); }
     .sec-head {
@@ -345,7 +377,37 @@
     }
     .sec-head p { color: var(--text-muted-dark); font-size: 1rem; }
 
-    /* ==================== VITRINE INTERATIVA (FAZ OS OLHOS BRILHAREM) ==================== */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ==================== EFEITO SPOTLIGHT (LUZ QUE SEGUE O MOUSE NOS CARDS) ==================== */
+    .spotlight-card {
+      position: relative;
+      overflow: hidden;
+    }
+    .spotlight-card::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(
+        420px circle at var(--mx, 50%) var(--my, 50%),
+        rgba(52, 211, 153, 0.16),
+        transparent 55%
+      );
+      opacity: 0;
+      transition: opacity 0.25s ease;
+      pointer-events: none;
+    }
+    .spotlight-card:hover::after { opacity: 1; }
+
+    /* ==================== VITRINE INTERATIVA ==================== */
     .showcase-tabs {
       display: flex;
       justify-content: center;
@@ -366,10 +428,10 @@
     }
     .tab-btn:hover { border-color: var(--emerald-light); color: #ffffff; }
     .tab-btn.active {
-      background: linear-gradient(135deg, rgba(16, 185, 129, 0.24), rgba(45, 212, 191, 0.14));
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.26), rgba(45, 212, 191, 0.14));
       border-color: var(--emerald-light);
       color: #ffffff;
-      box-shadow: 0 8px 24px rgba(16, 185, 129, 0.2);
+      box-shadow: 0 8px 24px rgba(16, 185, 129, 0.22);
     }
 
     .showcase-panel {
@@ -393,7 +455,6 @@
     .showcase-bullets li { display: flex; gap: 10px; align-items: flex-start; }
     .showcase-bullets li span:first-child { color: var(--emerald-light); font-weight: 800; }
 
-    /* Simulação visual da interface */
     .ui-mockup {
       background: #04100b;
       border: 1px solid rgba(52, 211, 153, 0.28);
@@ -413,11 +474,7 @@
       border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     }
     .mock-kanban { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
-    .mock-col {
-      background: rgba(255, 255, 255, 0.03);
-      border-radius: 10px;
-      padding: 10px;
-    }
+    .mock-col { background: rgba(255, 255, 255, 0.03); border-radius: 10px; padding: 10px; }
     .mock-col-title { font-size: 0.7rem; text-transform: uppercase; color: var(--emerald-soft); font-weight: 800; margin-bottom: 8px; }
     .mock-card {
       background: rgba(16, 185, 129, 0.1);
@@ -471,7 +528,7 @@
       border: 1px solid var(--border-dark);
       border-radius: var(--radius);
       padding: 26px;
-      transition: all 0.22s ease;
+      transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
     }
     .mod-card:hover {
       transform: translateY(-4px);
@@ -542,7 +599,9 @@
       flex-direction: column;
       justify-content: space-between;
       position: relative;
+      transition: transform 0.22s ease, border-color 0.22s ease;
     }
+    .plan-card:hover { transform: translateY(-4px); border-color: var(--emerald-light); }
     .plan-card.popular {
       background: linear-gradient(180deg, rgba(16, 185, 129, 0.16) 0%, rgba(11, 34, 25, 0.88) 100%);
       border: 2px solid var(--emerald-light);
@@ -561,6 +620,7 @@
       letter-spacing: 0.06em;
       padding: 4px 14px;
       border-radius: 999px;
+      z-index: 2;
     }
     .plan-name { font-size: 1.25rem; font-weight: 800; margin-bottom: 6px; }
     .plan-desc { font-size: 0.86rem; color: var(--text-muted-dark); margin-bottom: 18px; }
@@ -665,6 +725,11 @@
     }
     .wa-float:hover { background: #34e076; color: #02140d; }
 
+    @media (prefers-reduced-motion: reduce) {
+      .hero-console { animation: none; }
+      .reveal { opacity: 1; transform: none; transition: none; }
+    }
+
     /* ==================== RESPONSIVO ==================== */
     @media (max-width: 980px) {
       .nav-links { display: none; }
@@ -685,11 +750,13 @@
   </style>
 </head>
 <body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
   <!-- TOPO -->
   <header class="navbar">
     <div class="container nav-inner">
       <a href="#inicio" class="brand">
-        <img src="https://ambiguarda.uli81digital.com.br/img/logo-ambiguarda.png" alt="Logo Uli81AmbiGuarda">
+        <img src="/ambiguarda/logo-ambiguarda.png" alt="Logo Uli81AmbiGuarda">
         <div class="brand-txt">
           <strong>Uli81AmbiGuarda</strong>
           <span>Engenharia Ambiental 360°</span>
@@ -709,8 +776,10 @@
   </header>
 
   <main id="inicio">
-    <!-- HERO -->
-    <section class="hero">
+    <!-- HERO COM REDE INTERATIVA DE PARTÍCULAS NO MOUSE -->
+    <section class="hero" id="heroSec">
+      <canvas id="redeFuturista" aria-hidden="true"></canvas>
+
       <div class="container hero-grid">
         <div>
           <span class="pill-live"><span class="dot-pulse"></span> Atualizado: Lei 15.190/2025 &amp; SBCE 2027</span>
@@ -795,13 +864,13 @@
     <!-- VITRINE INTERATIVA: POR DENTRO DO SISTEMA -->
     <section id="por-dentro">
       <div class="container">
-        <div class="sec-head">
+        <div class="sec-head reveal">
           <span class="sec-tag">Tour Interativo</span>
           <h2>Veja na prática o que faz o Uli81AmbiGuarda economizar horas toda semana</h2>
           <p>Clique nos módulos abaixo para ver como a plataforma resolve as maiores dores da consultoria ambiental.</p>
         </div>
 
-        <div class="showcase-tabs" role="tablist">
+        <div class="showcase-tabs reveal" role="tablist">
           <button type="button" class="tab-btn active" data-tab="kanban">📋 Kanban &amp; IA PDF</button>
           <button type="button" class="tab-btn" data-tab="whatsapp">🔔 WhatsApp Próprio</button>
           <button type="button" class="tab-btn" data-tab="coleta">✨ Link Mágico sem Senha</button>
@@ -810,7 +879,7 @@
         </div>
 
         <!-- TAB 1: KANBAN & IA -->
-        <div class="showcase-panel active" id="tab-kanban">
+        <div class="showcase-panel active reveal" id="tab-kanban">
           <div class="showcase-info">
             <h3>Kanban de Licenças (Lei 15.190/2025) + Leitor de PDF com IA</h3>
             <p>Chega de perder 40 minutos digitando condicionantes de uma licença na mão. Suba o PDF e deixe a Inteligência Artificial ler tudo para você.</p>
@@ -949,38 +1018,38 @@
     <!-- TODOS OS MÓDULOS -->
     <section id="recursos" class="sec-alt">
       <div class="container">
-        <div class="sec-head">
+        <div class="sec-head reveal">
           <span class="sec-tag">Ecossistema Completo</span>
           <h2>Mais de 15 módulos integrados para substituir 5 ferramentas diferentes</h2>
           <p>Do cadastro automático por CNPJ até a entrega de relatórios e backup completo no seu computador.</p>
         </div>
         <div class="mod-grid">
-          <article class="mod-card">
+          <article class="mod-card spotlight-card reveal">
             <div class="mod-icon">♻️</div>
             <h3>Resíduos Sólidos (MTR / CDF)</h3>
             <p>Rastreabilidade completa de resíduos gerados, controle de MTRs (SINIR/FEPAM) e baixa organizada com certificados CDF.</p>
           </article>
-          <article class="mod-card">
+          <article class="mod-card spotlight-card reveal">
             <div class="mod-icon">💧</div>
             <h3>Recursos Hídricos &amp; ETA</h3>
             <p>Controle de outorgas de poços e captações, lançamento de hidrômetros com cálculo automático de volume em m³ e alertas de limite.</p>
           </article>
-          <article class="mod-card">
+          <article class="mod-card spotlight-card reveal">
             <div class="mod-icon">⛏️</div>
             <h3>Mineração (ANM &amp; RAL)</h3>
             <p>Gestão de processos minerários, títulos ANM, prazos de Relatório Anual de Lavra (RAL) e licenças vinculadas.</p>
           </article>
-          <article class="mod-card">
+          <article class="mod-card spotlight-card reveal">
             <div class="mod-icon">🔐</div>
             <h3>Portal Exclusivo do Cliente</h3>
             <p>Entregue login exclusivo para seus clientes acompanharem licenças, prazos e documentos aprovados com transparência total.</p>
           </article>
-          <article class="mod-card">
+          <article class="mod-card spotlight-card reveal">
             <div class="mod-icon">💼</div>
             <h3>Financeiro &amp; Recorrência</h3>
             <p>Controle honorários mensais, contas a pagar e receber do escritório com geração automática da próxima parcela recorrente.</p>
           </article>
-          <article class="mod-card">
+          <article class="mod-card spotlight-card reveal">
             <div class="mod-icon">💾</div>
             <h3>Backup .ZIP &amp; Pasta no PC (LGPD)</h3>
             <p>Os dados são 100% seus: baixe Dossiês por cliente ou Backup Total (JSON + CSV Excel + arquivos) direto na pasta do seu computador.</p>
@@ -992,13 +1061,13 @@
     <!-- PLANOS & CONDIÇÃO ESPECIAL -->
     <section id="planos">
       <div class="container">
-        <div class="sec-head">
+        <div class="sec-head reveal">
           <span class="sec-tag">Investimento Inteligente</span>
           <h2>Mais barato que um café por dia. Muito mais barato que uma multa.</h2>
           <p>Comece com <strong>7 dias grátis sem compromisso</strong>. Escolha o ciclo e veja a economia imediata:</p>
         </div>
 
-        <div class="billing-toggle" role="group" aria-label="Ciclo de cobrança">
+        <div class="billing-toggle reveal" role="group" aria-label="Ciclo de cobrança">
           <button type="button" class="cycle-btn" data-cycle="mensal">Mensal</button>
           <button type="button" class="cycle-btn" data-cycle="semestral">Semestral <span class="discount-pill">-10%</span></button>
           <button type="button" class="cycle-btn active" data-cycle="anual">Anual <span class="discount-pill">-20% OFF</span></button>
@@ -1006,7 +1075,7 @@
 
         <div class="pricing-grid">
           <!-- ESSENCIAL -->
-          <div class="plan-card">
+          <div class="plan-card spotlight-card reveal">
             <div>
               <div class="plan-name">Essencial</div>
               <div class="plan-desc">Para consultores autônomos e escritórios estruturando a operação.</div>
@@ -1031,7 +1100,7 @@
           </div>
 
           <!-- PROFISSIONAL -->
-          <div class="plan-card popular">
+          <div class="plan-card popular spotlight-card reveal">
             <span class="popular-badge">Mais Escolhido</span>
             <div>
               <div class="plan-name">Profissional</div>
@@ -1057,7 +1126,7 @@
           </div>
 
           <!-- ENTERPRISE -->
-          <div class="plan-card">
+          <div class="plan-card spotlight-card reveal">
             <div>
               <div class="plan-name">Enterprise</div>
               <div class="plan-desc">Para grandes consultorias, equipes de campo e alta escala.</div>
@@ -1083,7 +1152,7 @@
         </div>
 
         <!-- CAIXA VIP: CONDIÇÃO PARCEIRO FUNDADOR / NEGOCIAÇÃO DIRETA -->
-        <div class="founder-box">
+        <div class="founder-box spotlight-card reveal">
           <div class="founder-box-txt">
             <span class="founder-badge">🤝 Condição Especial de Lançamento • Parceiro Fundador</span>
             <h3>Está começando sua consultoria agora ou quer negociar um plano sob medida?</h3>
@@ -1101,11 +1170,11 @@
     <!-- FAQ -->
     <section id="faq" class="sec-alt">
       <div class="container">
-        <div class="sec-head">
+        <div class="sec-head reveal">
           <span class="sec-tag">Transparência Total</span>
           <h2>Perguntas frequentes antes de começar</h2>
         </div>
-        <div class="faq-list">
+        <div class="faq-list reveal">
           <details class="faq-item" open>
             <summary>Se o teste de 7 dias terminar ou uma mensalidade atrasar, eu perco meus dados?</summary>
             <p><strong>Nunca.</strong> Seus clientes, licenças, fotos e documentos ficam 100% preservados em nuvem isolada com backup diário. Além disso, você pode baixar o Backup Completo (.ZIP com JSON, CSV Excel e anexos) direto para uma pasta no seu computador quando quiser.</p>
@@ -1128,7 +1197,7 @@
 
     <!-- CTA FINAL -->
     <section class="cta-final">
-      <div class="container">
+      <div class="container reveal">
         <h2>Eleve o padrão da sua consultoria ambiental hoje.</h2>
         <p>Ative seus 7 dias grátis agora mesmo, teste com seus próprios processos (ou com 1 clique nos dados de exemplo) e sinta a diferença na rotina.</p>
         <div class="cta-final-btns">
@@ -1164,7 +1233,136 @@
 
   <script>
     (function () {
-      // 1. Abas interativas "Por dentro do Sistema"
+      // 1. REDE FUTURISTA INTERATIVA DE PONTOS CONECTADOS AO MOUSE
+      const canvas = document.getElementById('redeFuturista');
+      const hero = document.getElementById('heroSec');
+      const reduzirMovimento = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      if (canvas && hero && !reduzirMovimento) {
+        const ctx = canvas.getContext('2d');
+        let w = 0, h = 0, pontos = [], ativo = true;
+        const mouse = { x: null, y: null, raio: 165 };
+
+        function ajustarCanvas() {
+          const dpr = Math.min(window.devicePixelRatio || 1, 2);
+          w = hero.clientWidth;
+          h = hero.clientHeight;
+          canvas.width = w * dpr;
+          canvas.height = h * dpr;
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+          const qtd = w < 768 ? 34 : 68;
+          pontos = Array.from({ length: qtd }, () => ({
+            x: Math.random() * w,
+            y: Math.random() * h,
+            vx: (Math.random() - 0.5) * 0.55,
+            vy: (Math.random() - 0.5) * 0.55,
+            r: Math.random() * 1.9 + 1.1,
+          }));
+        }
+
+        hero.addEventListener('mousemove', (e) => {
+          const rect = hero.getBoundingClientRect();
+          mouse.x = e.clientX - rect.left;
+          mouse.y = e.clientY - rect.top;
+        });
+        hero.addEventListener('mouseleave', () => {
+          mouse.x = null;
+          mouse.y = null;
+        });
+
+        const obsHero = new IntersectionObserver((entries) => {
+          ativo = entries[0].isIntersecting;
+        }, { threshold: 0.05 });
+        obsHero.observe(hero);
+
+        function animar() {
+          if (ativo) {
+            ctx.clearRect(0, 0, w, h);
+            const distMax = w < 768 ? 115 : 140;
+
+            for (let i = 0; i < pontos.length; i++) {
+              const p = pontos[i];
+              p.x += p.vx;
+              p.y += p.vy;
+
+              if (p.x < 0 || p.x > w) p.vx *= -1;
+              if (p.y < 0 || p.y > h) p.vy *= -1;
+
+              // Atração suave + linha luminosa com o mouse
+              if (mouse.x !== null && mouse.y !== null) {
+                const dxm = mouse.x - p.x;
+                const dym = mouse.y - p.y;
+                const dm = Math.hypot(dxm, dym);
+                if (dm < mouse.raio && dm > 1) {
+                  p.x += (dxm / dm) * 0.25;
+                  p.y += (dym / dm) * 0.25;
+                  ctx.beginPath();
+                  ctx.strokeStyle = `rgba(45, 212, 191, ${(1 - dm / mouse.raio) * 0.55})`;
+                  ctx.lineWidth = 1.1;
+                  ctx.moveTo(p.x, p.y);
+                  ctx.lineTo(mouse.x, mouse.y);
+                  ctx.stroke();
+                }
+              }
+
+              // Conexões entre pontos próximos
+              for (let j = i + 1; j < pontos.length; j++) {
+                const p2 = pontos[j];
+                const d = Math.hypot(p.x - p2.x, p.y - p2.y);
+                if (d < distMax) {
+                  ctx.beginPath();
+                  ctx.strokeStyle = `rgba(52, 211, 153, ${(1 - d / distMax) * 0.32})`;
+                  ctx.lineWidth = 0.85;
+                  ctx.moveTo(p.x, p.y);
+                  ctx.lineTo(p2.x, p2.y);
+                  ctx.stroke();
+                }
+              }
+
+              // Ponto luminoso
+              ctx.beginPath();
+              ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+              ctx.fillStyle = 'rgba(110, 231, 183, 0.82)';
+              ctx.fill();
+            }
+          }
+          requestAnimationFrame(animar);
+        }
+
+        ajustarCanvas();
+        window.addEventListener('resize', ajustarCanvas);
+        animar();
+      }
+
+      // 2. EFEITO SPOTLIGHT (BRILHO QUE ACOMPANHA O MOUSE NOS CARDS)
+      document.querySelectorAll('.spotlight-card').forEach((card) => {
+        card.addEventListener('mousemove', (e) => {
+          const rect = card.getBoundingClientRect();
+          card.style.setProperty('--mx', (e.clientX - rect.left) + 'px');
+          card.style.setProperty('--my', (e.clientY - rect.top) + 'px');
+        });
+      });
+
+      // 3. SCROLL REVEAL SUAVE + BARRA DE PROGRESSO NO TOPO
+      const barra = document.getElementById('scrollProgress');
+      window.addEventListener('scroll', () => {
+        const doc = document.documentElement;
+        const pct = (doc.scrollTop / (doc.scrollHeight - doc.clientHeight)) * 100;
+        if (barra) barra.style.width = Math.min(100, Math.max(0, pct)) + '%';
+      }, { passive: true });
+
+      const obsReveal = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            obsReveal.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      document.querySelectorAll('.reveal').forEach((el) => obsReveal.observe(el));
+
+      // 4. ABAS INTERATIVAS "POR DENTRO DO SISTEMA"
       const tabBtns = document.querySelectorAll('.tab-btn');
       const tabPanels = document.querySelectorAll('.showcase-panel');
       tabBtns.forEach((btn) => {
@@ -1177,7 +1375,7 @@
         });
       });
 
-      // 2. Seletor Mensal / Semestral / Anual com cálculo diário e link WhatsApp dinâmico
+      // 5. SELETOR MENSAL / SEMESTRAL / ANUAL
       const cycleBtns = document.querySelectorAll('.cycle-btn');
       const amounts = document.querySelectorAll('.plan-price .amount');
       const dailies = document.querySelectorAll('.plan-daily');
