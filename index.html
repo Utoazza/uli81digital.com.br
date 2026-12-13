@@ -8,23 +8,16 @@
     <meta name="google-site-verification" content="u02YKvjbFv4zlAMQDbW-tTWWJY0f27abe6b9cCSvkw8" />
     <meta name="msvalidate.01" content="94BA92D87A7E56C95D6787D579D0088C" />
 
-    <!-- 2. GOOGLE TAG MANAGER (HEAD) -->
-    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-    j=d.getElementsByTagName(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-    })(window,document,'script','dataLayer','GTM-54DGWV8P');</script>
-
-    <!-- 3. GOOGLE ANALYTICS (GA4) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-BHC75MB5L9"></script>
+    <!-- 2. GOOGLE TAG UNIFICADA (GA4 OFICIAL: G-3WJEGR28YC) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-3WJEGR28YC"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-      gtag('config', 'G-BHC75MB5L9');
+      gtag('config', 'G-3WJEGR28YC');
     </script>
 
-    <!-- 4. SEO, FAVICON E OPEN GRAPH -->
+    <!-- 3. SEO, FAVICON E OPEN GRAPH -->
     <title>ULI81 Digital | Sites Profissionais, Marketing Digital, SEO e Sistemas Sob Medida</title>
     <meta name="description" content="Estrutura digital completa para autônomos, pequenas e grandes empresas em todo o Brasil: criação de sites profissionais, marketing digital, SEO, gestão de redes sociais e sistemas web sob medida. Conheça a ULI81 Digital.">
     <meta name="keywords" content="criação de sites profissionais, marketing digital de alto padrão, sistemas sob medida, desenvolvimento de software web, SEO Google, gestão de redes sociais, consultoria digital Erechim RS, ULI81 Digital, Uli81AmbiGuarda">
@@ -47,7 +40,7 @@
     <meta name="twitter:description" content="Tecnologia e marketing digital de alto padrão para negócios que querem crescer com segurança em todo o Brasil.">
     <meta name="twitter:image" content="https://uli81digital.com.br/assets/images/og-uli81.jpg">
 
-    <!-- 5. DADOS ESTRUTURADOS (SCHEMA.ORG JSON-LD PARA GOOGLE E BING) -->
+    <!-- 4. DADOS ESTRUTURADOS (SCHEMA.ORG JSON-LD PARA GOOGLE E BING) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -96,7 +89,7 @@
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
 
-    <!-- Fontes e Ícones (Otimizados) -->
+    <!-- Fontes e Ícones -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
@@ -104,34 +97,71 @@
 
     <!-- CSS Próprio -->
     <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- BLINDAGEM DE RESPONSIVIDADE UNIVERSAL (CELULAR 320px -> TABLET -> NOTEBOOK -> TV 4K) -->
+    <style>
+      html, body {
+        max-width: 100%;
+        overflow-x: clip;
+      }
+      img, svg, iframe {
+        max-width: 100%;
+      }
+      section, .card-dark-neon, .card-tech {
+        min-width: 0;
+      }
+      .hero-title-fluid {
+        font-size: clamp(1.85rem, 4.4vw, 3.4rem);
+        line-height: 1.12;
+        overflow-wrap: break-word;
+      }
+      .section-title-fluid {
+        font-size: clamp(1.55rem, 3vw, 2.35rem);
+        line-height: 1.18;
+      }
+      /* Ajuste fino para celulares pequenos */
+      @media (max-width: 640px) {
+        .whatsapp-float .tooltip { display: none !important; }
+        .whatsapp-float {
+          right: 14px !important;
+          bottom: 14px !important;
+          width: 54px !important;
+          height: 54px !important;
+        }
+        .nav-logo {
+          width: 38px !important;
+          height: 38px !important;
+        }
+      }
+      /* Ajuste para telas grandes / TV 4K */
+      @media (min-width: 1600px) {
+        .uli-container { max-width: 1380px !important; }
+      }
+    </style>
 </head>
 <body class="antialiased">
-
-    <!-- Google Tag Manager (noscript) -->
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-54DGWV8P"
-    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     <!-- BOTÃO FLUTUANTE WHATSAPP -->
     <a href="https://wa.me/5554991573831?text=Ol%C3%A1%20Ulisses!%20Vim%20pelo%20site%20da%20ULI81%20Digital%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto."
        target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp" class="whatsapp-float">
-        <i data-lucide="message-circle" class="w-8 h-8"></i>
+        <i data-lucide="message-circle" class="w-7 h-7 sm:w-8 sm:h-8"></i>
         <span class="tooltip">Pedir Diagnóstico</span>
     </a>
 
     <!-- BARRA DE NAVEGAÇÃO -->
     <nav class="navbar-glass sticky top-0 z-40 text-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-20">
-                <a href="#inicio" class="flex items-center gap-3">
-                    <img src="assets/images/logo-uli81.png" alt="Logo ULI81 Digital" width="46" height="46" class="nav-logo">
-                    <div>
-                        <span class="text-xl font-extrabold tracking-tight block leading-none">ULI81 <span class="text-[#00f0ff]">DIGITAL</span></span>
-                        <span class="text-[11px] text-slate-400 tracking-widest uppercase">Tecnologia &amp; Estratégia</span>
+        <div class="uli-container max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center min-h-[68px] sm:h-20 gap-2">
+                <a href="#inicio" class="flex items-center gap-2.5 sm:gap-3 min-w-0">
+                    <img src="assets/images/logo-uli81.png" alt="Logo ULI81 Digital" width="46" height="46" class="nav-logo shrink-0">
+                    <div class="min-w-0">
+                        <span class="text-base sm:text-xl font-extrabold tracking-tight block leading-none truncate">ULI81 <span class="text-[#00f0ff]">DIGITAL</span></span>
+                        <span class="text-[10px] sm:text-[11px] text-slate-400 tracking-widest uppercase block truncate">Tecnologia &amp; Estratégia</span>
                     </div>
                 </a>
 
                 <!-- Links Desktop -->
-                <div class="hidden md:flex space-x-7 text-sm font-medium text-slate-200">
+                <div class="hidden lg:flex space-x-7 text-sm font-medium text-slate-200">
                     <a href="#inicio" class="nav-link">Início</a>
                     <a href="#servicos" class="nav-link">Soluções</a>
                     <a href="#sistemas" class="nav-link">Sistemas</a>
@@ -142,7 +172,7 @@
                 </div>
 
                 <!-- Redes (SVGs nativos) + Botão Desktop -->
-                <div class="hidden md:flex items-center gap-4">
+                <div class="hidden lg:flex items-center gap-4 shrink-0">
                     <a href="https://www.instagram.com/uli81_consultoria_digital/" target="_blank" rel="noopener noreferrer" aria-label="Instagram ULI81 Digital" title="Instagram" class="text-slate-300 hover:text-[#00f0ff] transition">
                         <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
                     </a>
@@ -157,73 +187,73 @@
                     </a>
                 </div>
 
-                <!-- Botão Menu Mobile -->
-                <div class="md:hidden flex items-center gap-3">
+                <!-- Botão Menu Mobile / Tablet -->
+                <div class="lg:hidden flex items-center gap-2 shrink-0">
                     <a href="https://wa.me/5554991573831" target="_blank" rel="noopener noreferrer" class="btn-neon-yellow px-3 py-1.5 rounded-md text-xs font-bold">WhatsApp</a>
-                    <button id="mobile-menu-btn" aria-label="Abrir menu" class="text-slate-200 hover:text-[#00f0ff] p-1">
-                        <i data-lucide="menu" class="w-7 h-7"></i>
+                    <button id="mobile-menu-btn" aria-label="Abrir menu" class="text-slate-200 hover:text-[#00f0ff] p-1.5">
+                        <i data-lucide="menu" class="w-6 h-6 sm:w-7 sm:h-7"></i>
                     </button>
                 </div>
             </div>
         </div>
 
-        <!-- Menu Mobile Expansível -->
-        <div id="mobile-menu" class="hidden md:hidden bg-[#040d1f] border-t border-cyan-500/20 px-4 pt-3 pb-5 space-y-3 text-slate-200">
-            <a href="#inicio" class="block py-1.5 hover:text-[#00f0ff]">Início</a>
-            <a href="#servicos" class="block py-1.5 hover:text-[#00f0ff]">Soluções</a>
-            <a href="#sistemas" class="block py-1.5 hover:text-[#00f0ff]">Sistemas &amp; AmbiGuarda</a>
-            <a href="#sobre" class="block py-1.5 hover:text-[#00f0ff]">Quem Sou</a>
-            <a href="#clientes" class="block py-1.5 hover:text-[#00f0ff]">Cases</a>
-            <a href="#faq" class="block py-1.5 hover:text-[#00f0ff]">Dúvidas</a>
-            <a href="#contato" class="block py-1.5 hover:text-[#00f0ff]">Contato</a>
+        <!-- Menu Mobile / Tablet Expansível -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-[#040d1f] border-t border-cyan-500/20 px-4 pt-3 pb-5 space-y-2 text-slate-200 text-sm">
+            <a href="#inicio" class="block py-2 hover:text-[#00f0ff] border-b border-white/5">Início</a>
+            <a href="#servicos" class="block py-2 hover:text-[#00f0ff] border-b border-white/5">Soluções</a>
+            <a href="#sistemas" class="block py-2 hover:text-[#00f0ff] border-b border-white/5">Sistemas &amp; AmbiGuarda</a>
+            <a href="#sobre" class="block py-2 hover:text-[#00f0ff] border-b border-white/5">Quem Sou</a>
+            <a href="#clientes" class="block py-2 hover:text-[#00f0ff] border-b border-white/5">Cases</a>
+            <a href="#faq" class="block py-2 hover:text-[#00f0ff] border-b border-white/5">Dúvidas</a>
+            <a href="#contato" class="block py-2 hover:text-[#00f0ff]">Contato</a>
         </div>
     </nav>
 
-    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-24">
+    <main class="uli-container max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-5 sm:py-8 space-y-16 sm:space-y-24">
 
-        <!-- 1. HERO SECTION (DESKTOP: FUNDO FULL / CELULAR: IMAGEM INTEIRA SEM CORTES) -->
-        <section id="inicio" class="hero-section rounded-3xl overflow-hidden py-12 md:py-16 lg:py-24 px-6 md:px-14 text-white">
+        <!-- 1. HERO SECTION -->
+        <section id="inicio" class="hero-section rounded-2xl sm:rounded-3xl overflow-hidden py-8 sm:py-14 lg:py-24 px-5 sm:px-10 md:px-14 text-white">
             <div class="max-w-2xl relative z-10 text-left">
-                <span class="badge-neon px-4 py-1.5 rounded-full text-xs md:text-sm font-semibold uppercase tracking-wider mb-6 inline-flex items-center gap-2">
-                    <i data-lucide="zap" class="w-4 h-4"></i> Erechim/RS e Todo o Brasil
+                <span class="badge-neon px-3.5 py-1.5 rounded-full text-[11px] sm:text-xs md:text-sm font-semibold uppercase tracking-wider mb-5 inline-flex items-center gap-2">
+                    <i data-lucide="zap" class="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0"></i> Erechim/RS e Todo o Brasil
                 </span>
 
-                <h1 class="text-4xl sm:text-5xl md:text-[3.4rem] font-extrabold leading-tight mb-6">
+                <h1 class="hero-title-fluid font-extrabold mb-5">
                     Sites, Marketing Digital e <span class="uli-neon-text">Sistemas Sob Medida</span>
                 </h1>
 
-                <p class="text-base md:text-xl text-slate-200 mb-8 leading-relaxed">
+                <p class="text-sm sm:text-base md:text-xl text-slate-200 mb-7 leading-relaxed">
                     Estrutura digital completa para <strong class="text-white">quem está começando do zero</strong> e para <strong class="text-white">empresas consolidadas</strong> de qualquer porte que querem atrair clientes, profissionalizar a marca e crescer com honestidade e resultado.
                 </p>
 
-                <div class="flex flex-col sm:flex-row gap-4">
+                <div class="flex flex-col sm:flex-row gap-3 sm:gap-4">
                     <a href="https://wa.me/5554991573831?text=Ol%C3%A1%20Ulisses!%20Quero%20pedir%20um%20diagn%C3%B3stico%20digital%20para%20o%20meu%20neg%C3%B3cio."
                        target="_blank" rel="noopener noreferrer"
-                       class="btn-neon-yellow font-bold py-4 px-8 rounded-xl text-base md:text-lg flex items-center justify-center gap-2">
-                        <i data-lucide="message-circle" class="w-5 h-5"></i> Pedir Meu Diagnóstico
+                       class="btn-neon-yellow font-bold py-3.5 sm:py-4 px-6 sm:px-8 rounded-xl text-sm sm:text-base md:text-lg flex items-center justify-center gap-2 w-full sm:w-auto">
+                        <i data-lucide="message-circle" class="w-5 h-5 shrink-0"></i> Pedir Meu Diagnóstico
                     </a>
-                    <a href="#servicos" class="btn-neon-outline font-bold py-4 px-8 rounded-xl text-base md:text-lg flex items-center justify-center gap-2">
-                        Conhecer Soluções <i data-lucide="arrow-down" class="w-5 h-5"></i>
+                    <a href="#servicos" class="btn-neon-outline font-bold py-3.5 sm:py-4 px-6 sm:px-8 rounded-xl text-sm sm:text-base md:text-lg flex items-center justify-center gap-2 w-full sm:w-auto">
+                        Conhecer Soluções <i data-lucide="arrow-down" class="w-5 h-5 shrink-0"></i>
                     </a>
                 </div>
 
                 <!-- Imagem exclusiva para Celular e Tablet (aparece inteira, sem cortar) -->
-                <div class="mt-8 lg:hidden">
-                    <img src="assets/images/hero-tech.webp" alt="Ulisses Eduardo Toazza — Tecnologia e Estratégia Digital na ULI81" fetchpriority="high" width="1280" height="720" class="hero-mobile-img w-full h-auto object-cover">
+                <div class="mt-7 lg:hidden">
+                    <img src="assets/images/hero-tech.webp" alt="Ulisses Eduardo Toazza — Tecnologia e Estratégia Digital na ULI81" fetchpriority="high" width="1280" height="720" class="hero-mobile-img w-full h-auto object-cover rounded-xl">
                 </div>
 
                 <!-- Selos Rápidos de Autoridade -->
-                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-10 lg:mt-12 pt-7 border-t border-white/15 text-xs md:text-sm text-slate-200">
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4 mt-8 lg:mt-12 pt-6 border-t border-white/15 text-xs md:text-sm text-slate-200">
                     <div class="flex items-center gap-2">
-                        <i data-lucide="check-circle-2" class="w-5 h-5 text-[#00f0ff] shrink-0"></i>
+                        <i data-lucide="check-circle-2" class="w-4 h-4 sm:w-5 sm:h-5 text-[#00f0ff] shrink-0"></i>
                         <span>Engenharia + Gestão</span>
                     </div>
                     <div class="flex items-center gap-2">
-                        <i data-lucide="check-circle-2" class="w-5 h-5 text-[#00f0ff] shrink-0"></i>
+                        <i data-lucide="check-circle-2" class="w-4 h-4 sm:w-5 sm:h-5 text-[#00f0ff] shrink-0"></i>
                         <span>Do Autônomo à Grande Empresa</span>
                     </div>
                     <div class="flex items-center gap-2">
-                        <i data-lucide="check-circle-2" class="w-5 h-5 text-[#00f0ff] shrink-0"></i>
+                        <i data-lucide="check-circle-2" class="w-4 h-4 sm:w-5 sm:h-5 text-[#00f0ff] shrink-0"></i>
                         <span>Foco em Vendas &amp; Produtividade</span>
                     </div>
                 </div>
@@ -232,66 +262,60 @@
 
         <!-- 2. SEÇÃO DE SOLUÇÕES (6 PILARES OFICIAIS) -->
         <section id="servicos">
-            <div class="text-center max-w-3xl mx-auto mb-14">
-                <span class="text-sm font-bold uppercase tracking-widest uli-blue">Nossas Soluções</span>
-                <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mt-2 mb-4">
+            <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-14 px-2">
+                <span class="text-xs sm:text-sm font-bold uppercase tracking-widest uli-blue">Nossas Soluções</span>
+                <h2 class="section-title-fluid font-extrabold text-slate-900 mt-2 mb-3">
                     Marketing digital de alto padrão e tecnologia para todos os tamanhos de negócio
                 </h2>
-                <p class="text-lg text-slate-600">
+                <p class="text-sm sm:text-base md:text-lg text-slate-600">
                     Seja você um profissional autônomo dando o primeiro passo ou uma empresa estruturada buscando escala: unimos engenharia, design estratégico e SEO em 6 pilares sob medida.
                 </p>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                <!-- Pilar 1 -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
                 <div class="card-dark-neon">
                     <div class="icon-badge-neon"><i data-lucide="search-check" class="w-6 h-6"></i></div>
-                    <h3 class="text-xl font-bold mb-2">1. Diagnóstico Digital</h3>
+                    <h3 class="text-lg sm:text-xl font-bold mb-2">1. Diagnóstico Digital</h3>
                     <p class="text-slate-300 text-sm leading-relaxed">
                         Raio-X completo de como sua marca aparece hoje no Google, site e redes sociais — com um plano de ação honesto, direto e sem desperdício de verba.
                     </p>
                 </div>
 
-                <!-- Pilar 2 -->
                 <div class="card-dark-neon">
                     <div class="icon-badge-neon"><i data-lucide="globe" class="w-6 h-6"></i></div>
-                    <h3 class="text-xl font-bold mb-2">2. Criação de Sites Oficiais</h3>
+                    <h3 class="text-lg sm:text-xl font-bold mb-2">2. Criação de Sites Oficiais</h3>
                     <p class="text-slate-300 text-sm leading-relaxed">
                         Sites e landing pages de alta conversão, ultrarrápidos no celular, com domínio próprio, SSL, SEO técnico e botão estratégico para gerar contatos no WhatsApp.
                     </p>
                 </div>
 
-                <!-- Pilar 3 -->
                 <div class="card-dark-neon">
                     <div class="icon-badge-neon"><i data-lucide="layers" class="w-6 h-6"></i></div>
-                    <h3 class="text-xl font-bold mb-2">3. Organização de Redes Sociais</h3>
+                    <h3 class="text-lg sm:text-xl font-bold mb-2">3. Organização de Redes Sociais</h3>
                     <p class="text-slate-300 text-sm leading-relaxed">
                         Padronização visual e comercial de Instagram, Facebook e LinkedIn (bio, links, capas e destaques) para transmitir autoridade imediata a quem visita seu perfil.
                     </p>
                 </div>
 
-                <!-- Pilar 4 -->
                 <div class="card-dark-neon">
                     <div class="icon-badge-neon"><i data-lucide="calendar-check" class="w-6 h-6"></i></div>
-                    <h3 class="text-xl font-bold mb-2">4. Gestão Mensal de Redes</h3>
+                    <h3 class="text-lg sm:text-xl font-bold mb-2">4. Gestão Mensal de Redes</h3>
                     <p class="text-slate-300 text-sm leading-relaxed">
                         Planejamento, criação e agendamento contínuo de conteúdo estratégico para educar seu público, fortalecer sua marca e atrair clientes qualificados todos os meses.
                     </p>
                 </div>
 
-                <!-- Pilar 5 -->
                 <div class="card-dark-neon">
                     <div class="icon-badge-neon"><i data-lucide="trending-up" class="w-6 h-6"></i></div>
-                    <h3 class="text-xl font-bold mb-2">5. Estratégia Digital (SEO &amp; Ads)</h3>
+                    <h3 class="text-lg sm:text-xl font-bold mb-2">5. Estratégia Digital (SEO &amp; Ads)</h3>
                     <p class="text-slate-300 text-sm leading-relaxed">
-                        Posicionamento orgânico no Google e Microsoft Bing, métricas profissionais (GA4 e Tag Manager) e campanhas de tráfego pago pensadas para gerar retorno real.
+                        Posicionamento orgânico no Google e Microsoft Bing, métricas profissionais (GA4) e campanhas de tráfego pago pensadas para gerar retorno real.
                     </p>
                 </div>
 
-                <!-- Pilar 6 -->
                 <div class="card-dark-neon">
                     <div class="icon-badge-neon"><i data-lucide="code-2" class="w-6 h-6"></i></div>
-                    <h3 class="text-xl font-bold mb-2">6. Sistemas Personalizados &amp; SaaS</h3>
+                    <h3 class="text-lg sm:text-xl font-bold mb-2">6. Sistemas Personalizados &amp; SaaS</h3>
                     <p class="text-slate-300 text-sm leading-relaxed">
                         Desenvolvimento de sistemas web sob medida para a realidade do seu negócio: elimine planilhas soltas, automatize alertas e controle sua operação no PC e no celular.
                     </p>
@@ -299,29 +323,29 @@
             </div>
         </section>
 
-        <!-- 2.5. NOVA SEÇÃO: SISTEMAS SOB MEDIDA & SOFTWARE PRÓPRIO (NA IDENTIDADE ULI81) -->
-        <section id="sistemas" class="bg-[#040d1f] rounded-3xl p-8 md:p-14 text-white border border-cyan-500/20 shadow-2xl">
-            <div class="text-center max-w-3xl mx-auto mb-12">
-                <span class="text-sm font-bold uppercase tracking-widest text-[#00f0ff]">Engenharia de Software Aplicada</span>
-                <h2 class="text-3xl md:text-4xl font-extrabold mt-2 mb-3">
+        <!-- 2.5. SISTEMAS SOB MEDIDA & SOFTWARE PRÓPRIO (NA IDENTIDADE ULI81) -->
+        <section id="sistemas" class="bg-[#040d1f] rounded-2xl sm:rounded-3xl p-5 sm:p-8 md:p-14 text-white border border-cyan-500/20 shadow-2xl">
+            <div class="text-center max-w-3xl mx-auto mb-9 sm:mb-12">
+                <span class="text-xs sm:text-sm font-bold uppercase tracking-widest text-[#00f0ff]">Engenharia de Software Aplicada</span>
+                <h2 class="section-title-fluid font-extrabold mt-2 mb-3">
                     Sistemas Sob Medida &amp; Plataforma Própria no Ar
                 </h2>
-                <p class="text-slate-300 text-base md:text-lg">
+                <p class="text-slate-300 text-sm sm:text-base md:text-lg">
                     Além de estruturar sites e marketing, desenvolvemos sistemas web completos para resolver dores reais de gestão — seja um projeto exclusivo para sua empresa ou nossa plataforma pronta para consultorias ambientais.
                 </p>
             </div>
 
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-6 items-stretch">
                 <!-- Destaque 1: Plataforma Própria Uli81AmbiGuarda -->
-                <div class="card-dark-neon lg:col-span-7 !p-6 md:!p-8 flex flex-col justify-between">
+                <div class="card-dark-neon lg:col-span-7 !p-5 sm:!p-6 md:!p-8 flex flex-col justify-between">
                     <div>
-                        <div class="flex items-center gap-4 mb-5">
-                            <img src="/ambiguarda/logo-ambiguarda.png" alt="Logo Uli81AmbiGuarda" width="60" height="60" loading="lazy" class="w-14 h-14 object-contain rounded-xl bg-white/5 p-1.5 border border-cyan-500/30 shrink-0">
-                            <div>
-                                <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-[#00f0ff] bg-cyan-500/10 border border-cyan-500/30 px-2.5 py-0.5 rounded-full mb-1">
+                        <div class="flex items-center gap-3 sm:gap-4 mb-5">
+                            <img src="/ambiguarda/logo-ambiguarda.png" alt="Logo Uli81AmbiGuarda" width="60" height="60" loading="lazy" class="w-12 h-12 sm:w-14 sm:h-14 object-contain rounded-xl bg-white/5 p-1.5 border border-cyan-500/30 shrink-0">
+                            <div class="min-w-0">
+                                <span class="inline-block text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-[#00f0ff] bg-cyan-500/10 border border-cyan-500/30 px-2.5 py-0.5 rounded-full mb-1">
                                     Software SaaS Próprio • Em Produção
                                 </span>
-                                <h3 class="text-2xl font-extrabold text-white leading-tight">Uli81AmbiGuarda 360°</h3>
+                                <h3 class="text-xl sm:text-2xl font-extrabold text-white leading-tight">Uli81AmbiGuarda 360°</h3>
                             </div>
                         </div>
 
@@ -329,7 +353,7 @@
                             Plataforma SaaS desenvolvida pela ULI81 Digital para <strong class="text-white">consultorias e engenheiros ambientais</strong>. Centraliza licenças (Lei 15.190/2025), condicionantes lidas por Inteligência Artificial, vistorias GPS offline, Score ESG, Farol SBCE 2027 e alertas automáticos no WhatsApp.
                         </p>
 
-                        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm text-slate-300 mb-7">
+                        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm text-slate-300 mb-6">
                             <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-[#00f0ff] shrink-0"></i> Kanban de Licenças + IA para PDF</li>
                             <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-[#00f0ff] shrink-0"></i> Guardião de Prazos no WhatsApp</li>
                             <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-[#00f0ff] shrink-0"></i> Vistorias GPS Offline &amp; Laudo PDF</li>
@@ -338,27 +362,27 @@
                     </div>
 
                     <div class="flex flex-col sm:flex-row gap-3">
-                        <a href="/ambiguarda/" class="btn-neon-yellow font-bold py-3 px-6 rounded-xl inline-flex items-center justify-center gap-2 text-sm">
-                            Conhecer o Uli81AmbiGuarda <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        <a href="/ambiguarda/" class="btn-neon-yellow font-bold py-3 px-5 rounded-xl inline-flex items-center justify-center gap-2 text-sm w-full sm:w-auto">
+                            Conhecer o Uli81AmbiGuarda <i data-lucide="arrow-right" class="w-4 h-4 shrink-0"></i>
                         </a>
-                        <a href="https://ambiguarda.uli81digital.com.br" class="btn-neon-outline font-bold py-3 px-5 rounded-xl inline-flex items-center justify-center gap-2 text-sm">
-                            Acessar Sistema <i data-lucide="log-in" class="w-4 h-4"></i>
+                        <a href="https://ambiguarda.uli81digital.com.br" class="btn-neon-outline font-bold py-3 px-5 rounded-xl inline-flex items-center justify-center gap-2 text-sm w-full sm:w-auto">
+                            Acessar Sistema <i data-lucide="log-in" class="w-4 h-4 shrink-0"></i>
                         </a>
                     </div>
                 </div>
 
                 <!-- Destaque 2: Sistema Personalizado para Qualquer Negócio -->
-                <div class="card-dark-neon lg:col-span-5 !p-6 md:!p-8 flex flex-col justify-between">
+                <div class="card-dark-neon lg:col-span-5 !p-5 sm:!p-6 md:!p-8 flex flex-col justify-between">
                     <div>
                         <div class="icon-badge-neon"><i data-lucide="cpu" class="w-6 h-6"></i></div>
-                        <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-slate-300 bg-white/5 border border-white/15 px-2.5 py-0.5 rounded-full mb-3">
+                        <span class="inline-block text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-slate-300 bg-white/5 border border-white/15 px-2.5 py-0.5 rounded-full mb-3">
                             Sob Medida para o Seu Ramo
                         </span>
-                        <h3 class="text-2xl font-extrabold text-white mb-3">Precisa de um sistema exclusivo para sua empresa?</h3>
+                        <h3 class="text-xl sm:text-2xl font-extrabold text-white mb-3">Precisa de um sistema exclusivo para sua empresa?</h3>
                         <p class="text-slate-300 text-sm md:text-base leading-relaxed mb-5">
                             Do controle de ordens de serviço, agendas e compras até portais de clientes e dashboards gerenciais: criamos o sistema exatamente no formato em que sua equipe trabalha — sem você pagar por recursos que nunca usa.
                         </p>
-                        <ul class="space-y-2 text-sm text-slate-300 mb-7">
+                        <ul class="space-y-2 text-sm text-slate-300 mb-6">
                             <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-[#00f0ff] shrink-0"></i> Acesso seguro na nuvem (PC e Celular)</li>
                             <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-[#00f0ff] shrink-0"></i> Integração com WhatsApp, PDF e E-mail</li>
                             <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-[#00f0ff] shrink-0"></i> Evolução contínua conforme você cresce</li>
@@ -368,29 +392,29 @@
                     <a href="https://wa.me/5554991573831?text=Ol%C3%A1%20Ulisses!%20Tenho%20interesse%20em%20desenvolver%20um%20sistema%20personalizado%20para%20a%20minha%20empresa."
                        target="_blank" rel="noopener noreferrer"
                        class="btn-neon-outline font-bold py-3 px-5 rounded-xl inline-flex items-center justify-center gap-2 text-sm w-full">
-                        <i data-lucide="message-circle" class="w-4 h-4"></i> Orçar Meu Sistema Sob Medida
+                        <i data-lucide="message-circle" class="w-4 h-4 shrink-0"></i> Orçar Meu Sistema Sob Medida
                     </a>
                 </div>
             </div>
         </section>
 
         <!-- 3. SEÇÃO QUEM SOU -->
-        <section id="sobre" class="bg-white rounded-3xl shadow-xl overflow-hidden border border-slate-200">
+        <section id="sobre" class="bg-white rounded-2xl sm:rounded-3xl shadow-xl overflow-hidden border border-slate-200">
             <div class="grid grid-cols-1 lg:grid-cols-2 items-center">
-                <div class="bg-[#040d1f] p-10 md:p-14 flex items-center justify-center h-full">
-                    <img src="assets/images/ulisses-perfil.webp" alt="Ulisses Eduardo Toazza — Fundador da ULI81 Digital" loading="lazy" width="400" height="400" class="profile-img-neon w-full max-w-sm object-cover aspect-square">
+                <div class="bg-[#040d1f] p-6 sm:p-10 md:p-14 flex items-center justify-center h-full">
+                    <img src="assets/images/ulisses-perfil.webp" alt="Ulisses Eduardo Toazza — Fundador da ULI81 Digital" loading="lazy" width="400" height="400" class="profile-img-neon w-full max-w-[260px] sm:max-w-sm object-cover aspect-square">
                 </div>
 
-                <div class="p-8 md:p-14">
-                    <span class="text-sm font-bold uppercase tracking-widest uli-blue">Quem está por trás da ULI81</span>
-                    <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mt-2 mb-3">
+                <div class="p-6 sm:p-8 md:p-14">
+                    <span class="text-xs sm:text-sm font-bold uppercase tracking-widest uli-blue">Quem está por trás da ULI81</span>
+                    <h2 class="section-title-fluid font-extrabold text-slate-900 mt-2 mb-3">
                         Olá, sou Ulisses Eduardo Toazza.
                     </h2>
-                    <p class="text-[#0056b3] font-semibold text-lg mb-6">
+                    <p class="text-[#0056b3] font-semibold text-sm sm:text-base md:text-lg mb-5">
                         Engenheiro de Computação • Administrador • MBA em Logística
                     </p>
 
-                    <div class="space-y-4 text-slate-600 text-base md:text-lg leading-relaxed">
+                    <div class="space-y-4 text-slate-600 text-sm sm:text-base md:text-lg leading-relaxed">
                         <p>
                             Minha trajetória não começou em um escritório com ar-condicionado. Começou no <strong>chão de fábrica</strong>, passando pela logística, compras e gestão de equipes.
                         </p>
@@ -405,15 +429,15 @@
                         </p>
                     </div>
 
-                    <div class="mt-8 flex flex-wrap gap-4">
+                    <div class="mt-7 flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4">
                         <a href="https://wa.me/5554991573831?text=Ol%C3%A1%20Ulisses!%20Quero%20conversar%20sobre%20o%20meu%20projeto."
                            target="_blank" rel="noopener noreferrer"
-                           class="uli-bg-blue hover:bg-[#003a80] text-white font-bold px-6 py-3.5 rounded-xl transition inline-flex items-center gap-2 shadow-lg">
-                            Falar Direto Comigo <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                           class="uli-bg-blue hover:bg-[#003a80] text-white font-bold px-6 py-3.5 rounded-xl transition inline-flex items-center justify-center gap-2 shadow-lg w-full sm:w-auto">
+                            Falar Direto Comigo <i data-lucide="arrow-right" class="w-5 h-5 shrink-0"></i>
                         </a>
                         <a href="https://www.linkedin.com/in/utoazza/" target="_blank" rel="noopener noreferrer"
-                           class="border-2 border-slate-300 hover:border-[#0056b3] text-slate-700 hover:text-[#0056b3] font-bold px-6 py-3.5 rounded-xl transition inline-flex items-center gap-2">
-                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                           class="border-2 border-slate-300 hover:border-[#0056b3] text-slate-700 hover:text-[#0056b3] font-bold px-6 py-3.5 rounded-xl transition inline-flex items-center justify-center gap-2 w-full sm:w-auto">
+                            <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
                             LinkedIn (Ulisses)
                         </a>
                     </div>
@@ -422,15 +446,15 @@
         </section>
 
         <!-- 4. PROVA SOCIAL / CASE EM DESTAQUE (DRA. CRISTIANE BOHM — MANTIDO INTEGRALMENTE) -->
-        <section id="clientes" class="bg-[#040d1f] rounded-3xl p-8 md:p-14 text-white border border-cyan-500/20 shadow-2xl">
-            <div class="text-center max-w-2xl mx-auto mb-12">
-                <span class="text-sm font-bold uppercase tracking-widest text-[#00f0ff]">Projeto Real no Ar</span>
-                <h2 class="text-3xl md:text-4xl font-extrabold mt-2 mb-3">Case em Destaque</h2>
-                <p class="text-slate-400">Site oficial, posicionamento digital e estratégia de conversão entregues com foco em resultado.</p>
+        <section id="clientes" class="bg-[#040d1f] rounded-2xl sm:rounded-3xl p-5 sm:p-8 md:p-14 text-white border border-cyan-500/20 shadow-2xl">
+            <div class="text-center max-w-2xl mx-auto mb-9 sm:mb-12">
+                <span class="text-xs sm:text-sm font-bold uppercase tracking-widest text-[#00f0ff]">Projeto Real no Ar</span>
+                <h2 class="section-title-fluid font-extrabold mt-2 mb-3">Case em Destaque</h2>
+                <p class="text-slate-400 text-sm sm:text-base">Site oficial, posicionamento digital e estratégia de conversão entregues com foco em resultado.</p>
             </div>
 
             <!-- CASE DRA. CRISTIANE BOHM -->
-            <div class="card-dark-neon !p-6 md:!p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="card-dark-neon !p-5 sm:!p-6 md:!p-8 grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center">
                 <div class="lg:col-span-7">
                     <a href="https://crisfisioforense.com.br" target="_blank" rel="noopener noreferrer" class="block overflow-hidden rounded-xl">
                         <img src="assets/images/case-crisfisio.webp" alt="Mockup do site da Dra. Cristiane Bohm — Fisioterapia Forense" loading="lazy" width="1200" height="675" class="case-mockup-img w-full h-auto object-cover">
@@ -441,83 +465,83 @@
                         <span class="inline-block text-xs font-bold uppercase tracking-wider text-[#00f0ff] bg-cyan-500/10 border border-cyan-500/30 px-3 py-1 rounded-full mb-4">
                             Site Oficial + Marketing Digital
                         </span>
-                        <h3 class="text-2xl font-extrabold text-white mb-1">Dra. Cristiane Bohm</h3>
+                        <h3 class="text-xl sm:text-2xl font-extrabold text-white mb-1">Dra. Cristiane Bohm</h3>
                         <p class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-4">Fisioterapia Forense e Perícia Judicial</p>
-                        <div class="quote-box mb-5">
+                        <div class="quote-box mb-5 text-sm">
                             "A ULI81 estruturou meu site oficial e minha presença digital com alto padrão técnico. Hoje passo credibilidade imediata e recebo contatos qualificados direto no WhatsApp."
                         </div>
                         <ul class="space-y-2 text-sm text-slate-300 mb-6">
-                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-[#00f0ff]"></i> Site responsivo ultrarrápido (Desktop e Celular)</li>
-                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-[#00f0ff]"></i> Padronização visual e SEO no Google</li>
-                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-[#00f0ff]"></i> Conversão direta para atendimento no WhatsApp</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-[#00f0ff] shrink-0"></i> Site responsivo ultrarrápido (Desktop e Celular)</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-[#00f0ff] shrink-0"></i> Padronização visual e SEO no Google</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-[#00f0ff] shrink-0"></i> Conversão direta para atendimento no WhatsApp</li>
                         </ul>
                     </div>
-                    <a href="https://crisfisioforense.com.br" target="_blank" rel="noopener noreferrer" class="btn-neon-outline font-bold py-3 px-5 rounded-xl inline-flex items-center justify-center gap-2 text-sm">
-                        Visitar Site no Ar <i data-lucide="external-link" class="w-4 h-4"></i>
+                    <a href="https://crisfisioforense.com.br" target="_blank" rel="noopener noreferrer" class="btn-neon-outline font-bold py-3 px-5 rounded-xl inline-flex items-center justify-center gap-2 text-sm w-full sm:w-auto">
+                        Visitar Site no Ar <i data-lucide="external-link" class="w-4 h-4 shrink-0"></i>
                     </a>
                 </div>
             </div>
 
-            <div class="text-center mt-12">
+            <div class="text-center mt-9 sm:mt-12">
                 <a href="https://wa.me/5554991573831?text=Ol%C3%A1%20Ulisses!%20Vi%20o%20case%20no%20site%20e%20quero%20um%20or%C3%A7amento%20para%20o%20meu%20projeto."
                    target="_blank" rel="noopener noreferrer"
-                   class="btn-neon-yellow font-bold py-4 px-8 rounded-xl inline-flex items-center gap-2 text-base">
-                    Quero o Meu Projeto no Ar <i data-lucide="rocket" class="w-5 h-5"></i>
+                   class="btn-neon-yellow font-bold py-3.5 sm:py-4 px-6 sm:px-8 rounded-xl inline-flex items-center justify-center gap-2 text-sm sm:text-base w-full sm:w-auto">
+                    Quero o Meu Projeto no Ar <i data-lucide="rocket" class="w-5 h-5 shrink-0"></i>
                 </a>
             </div>
         </section>
 
         <!-- 5. FAQ INTERATIVA -->
         <section id="faq" class="max-w-3xl mx-auto">
-            <div class="text-center mb-10">
-                <span class="text-sm font-bold uppercase tracking-widest uli-blue">Perguntas Frequentes</span>
-                <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mt-2">Tire Suas Dúvidas</h2>
+            <div class="text-center mb-8 sm:mb-10">
+                <span class="text-xs sm:text-sm font-bold uppercase tracking-widest uli-blue">Perguntas Frequentes</span>
+                <h2 class="section-title-fluid font-extrabold text-slate-900 mt-2">Tire Suas Dúvidas</h2>
             </div>
 
-            <div class="space-y-4">
-                <div class="card-tech !p-5">
-                    <button type="button" class="flex justify-between items-center w-full text-left font-bold text-slate-800 hover:text-[#0056b3] transition" onclick="toggleAccordion('faq1', this)">
+            <div class="space-y-3 sm:space-y-4">
+                <div class="card-tech !p-4 sm:!p-5">
+                    <button type="button" class="flex justify-between items-center gap-3 w-full text-left font-bold text-sm sm:text-base text-slate-800 hover:text-[#0056b3] transition" onclick="toggleAccordion('faq1', this)">
                         <span>Estou começando agora e tenho orçamento enxuto. A ULI81 me atende?</span>
-                        <span class="icon-wrapper"><i data-lucide="chevron-down" class="w-5 h-5 text-[#0056b3]"></i></span>
+                        <span class="icon-wrapper shrink-0"><i data-lucide="chevron-down" class="w-5 h-5 text-[#0056b3]"></i></span>
                     </button>
                     <div id="faq1" class="accordion-content">
-                        <p class="text-slate-600 leading-relaxed">
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
                             Sim! Atendemos desde profissionais autônomos e pequenos negócios dando o primeiro passo até empresas consolidadas. Fazemos um diagnóstico inicial para montar um plano transparente que cabe na sua realidade e traz retorno rápido.
                         </p>
                     </div>
                 </div>
 
-                <div class="card-tech !p-5">
-                    <button type="button" class="flex justify-between items-center w-full text-left font-bold text-slate-800 hover:text-[#0056b3] transition" onclick="toggleAccordion('faq2', this)">
+                <div class="card-tech !p-4 sm:!p-5">
+                    <button type="button" class="flex justify-between items-center gap-3 w-full text-left font-bold text-sm sm:text-base text-slate-800 hover:text-[#0056b3] transition" onclick="toggleAccordion('faq2', this)">
                         <span>Vocês cuidam também do domínio (.com.br) e da hospedagem do site?</span>
-                        <span class="icon-wrapper"><i data-lucide="chevron-down" class="w-5 h-5 text-[#0056b3]"></i></span>
+                        <span class="icon-wrapper shrink-0"><i data-lucide="chevron-down" class="w-5 h-5 text-[#0056b3]"></i></span>
                     </button>
                     <div id="faq2" class="accordion-content">
-                        <p class="text-slate-600 leading-relaxed">
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
                             Cuidamos de toda a configuração técnica passo a passo — registro do domínio oficial no seu nome/CNPJ, certificado de segurança SSL (cadeado verde), velocidade otimizada e integração com Google e WhatsApp.
                         </p>
                     </div>
                 </div>
 
-                <div class="card-tech !p-5">
-                    <button type="button" class="flex justify-between items-center w-full text-left font-bold text-slate-800 hover:text-[#0056b3] transition" onclick="toggleAccordion('faq3', this)">
+                <div class="card-tech !p-4 sm:!p-5">
+                    <button type="button" class="flex justify-between items-center gap-3 w-full text-left font-bold text-sm sm:text-base text-slate-800 hover:text-[#0056b3] transition" onclick="toggleAccordion('faq3', this)">
                         <span>Não sou de Erechim/RS. Posso contratar a ULI81 Digital?</span>
-                        <span class="icon-wrapper"><i data-lucide="chevron-down" class="w-5 h-5 text-[#0056b3]"></i></span>
+                        <span class="icon-wrapper shrink-0"><i data-lucide="chevron-down" class="w-5 h-5 text-[#0056b3]"></i></span>
                     </button>
                     <div id="faq3" class="accordion-content">
-                        <p class="text-slate-600 leading-relaxed">
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
                             Com certeza! 100% dos nossos serviços — sites, organização e gestão de redes sociais, SEO, tráfego e sistemas sob medida — são entregues online para clientes em todo o Brasil, com reuniões rápidas por vídeo ou WhatsApp.
                         </p>
                     </div>
                 </div>
 
-                <div class="card-tech !p-5">
-                    <button type="button" class="flex justify-between items-center w-full text-left font-bold text-slate-800 hover:text-[#0056b3] transition" onclick="toggleAccordion('faq4', this)">
+                <div class="card-tech !p-4 sm:!p-5">
+                    <button type="button" class="flex justify-between items-center gap-3 w-full text-left font-bold text-sm sm:text-base text-slate-800 hover:text-[#0056b3] transition" onclick="toggleAccordion('faq4', this)">
                         <span>Como funciona para criar um sistema personalizado para minha empresa?</span>
-                        <span class="icon-wrapper"><i data-lucide="chevron-down" class="w-5 h-5 text-[#0056b3]"></i></span>
+                        <span class="icon-wrapper shrink-0"><i data-lucide="chevron-down" class="w-5 h-5 text-[#0056b3]"></i></span>
                     </button>
                     <div id="faq4" class="accordion-content">
-                        <p class="text-slate-600 leading-relaxed">
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
                             Primeiro entendemos a rotina real da sua equipe e onde estão os gargalos (planilhas manuais, controle de clientes, prazos ou relatórios). Depois desenhamos uma solução web sob medida, simples de usar no computador ou celular — seguindo o mesmo padrão de engenharia do nosso SaaS Uli81AmbiGuarda.
                         </p>
                     </div>
@@ -527,25 +551,25 @@
 
     </main>
 
-    <!-- RODAPÉ (COM ÍCONES SVG VISÍVEIS + NOME DE CADA REDE — MANTIDO INTEGRALMENTE) -->
-    <footer id="contato" class="bg-[#040d1f] text-white pt-16 pb-8 mt-20 border-t border-cyan-500/20">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
-                <div class="md:col-span-2">
+    <!-- RODAPÉ (REDES SOCIAIS MANTIDAS INTEGRALMENTE) -->
+    <footer id="contato" class="bg-[#040d1f] text-white pt-14 pb-24 sm:pb-8 mt-16 sm:mt-20 border-t border-cyan-500/20">
+        <div class="uli-container max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10 mb-10">
+                <div class="sm:col-span-2">
                     <div class="flex items-center gap-3 mb-4">
-                        <img src="assets/images/logo-uli81.png" alt="Logo ULI81 Digital" width="46" height="46" class="nav-logo">
-                        <span class="text-2xl font-extrabold tracking-tight">ULI81 <span class="text-[#00f0ff]">DIGITAL</span></span>
+                        <img src="assets/images/logo-uli81.png" alt="Logo ULI81 Digital" width="46" height="46" class="nav-logo shrink-0">
+                        <span class="text-xl sm:text-2xl font-extrabold tracking-tight">ULI81 <span class="text-[#00f0ff]">DIGITAL</span></span>
                     </div>
-                    <p class="text-slate-400 text-base max-w-md leading-relaxed mb-4">
+                    <p class="text-slate-400 text-sm sm:text-base max-w-md leading-relaxed mb-4">
                         Sites profissionais, marketing digital de alto padrão, SEO e sistemas sob medida para transformar a presença online de autônomos e empresas em resultados reais.
                     </p>
-                    <a href="/ambiguarda/" class="inline-flex items-center gap-2 text-xs font-semibold text-[#00f0ff] hover:underline">
-                        <i data-lucide="sparkles" class="w-4 h-4"></i> Conheça nosso SaaS: Uli81AmbiGuarda 360° →
+                    <a href="/ambiguarda/" class="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[#00f0ff] hover:underline">
+                        <i data-lucide="sparkles" class="w-4 h-4 shrink-0"></i> Conheça nosso SaaS: Uli81AmbiGuarda 360° →
                     </a>
                 </div>
 
-                <div>
-                    <h4 class="text-lg font-bold mb-5 text-[#00f0ff]">Contato Direto</h4>
+                <div class="min-w-0">
+                    <h4 class="text-base sm:text-lg font-bold mb-4 text-[#00f0ff]">Contato Direto</h4>
                     <ul class="space-y-3 text-slate-300 text-sm">
                         <li>
                             <a href="https://wa.me/5554991573831" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 hover:text-[#00f0ff] transition">
@@ -553,7 +577,7 @@
                             </a>
                         </li>
                         <li>
-                            <a href="mailto:uli81consultoria@gmail.com" class="flex items-center gap-3 hover:text-[#00f0ff] transition">
+                            <a href="mailto:uli81consultoria@gmail.com" class="flex items-center gap-3 hover:text-[#00f0ff] transition break-all">
                                 <i data-lucide="mail" class="w-4 h-4 text-[#00f0ff] shrink-0"></i> uli81consultoria@gmail.com
                             </a>
                         </li>
@@ -563,11 +587,11 @@
                     </ul>
                 </div>
 
-                <div>
-                    <h4 class="text-lg font-bold mb-5 text-[#00f0ff]">Redes Oficiais</h4>
+                <div class="min-w-0">
+                    <h4 class="text-base sm:text-lg font-bold mb-4 text-[#00f0ff]">Redes Oficiais</h4>
                     <ul class="space-y-3 text-slate-300 text-sm">
                         <li>
-                            <a href="https://www.instagram.com/uli81_consultoria_digital/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 hover:text-[#00f0ff] transition">
+                            <a href="https://www.instagram.com/uli81_consultoria_digital/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 hover:text-[#00f0ff] transition break-words">
                                 <svg class="w-5 h-5 text-[#00f0ff] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
                                 <span>Instagram (@uli81_consultoria_digital)</span>
                             </a>
