@@ -17,7 +17,25 @@
       gtag('config', 'G-3WJEGR28YC');
     </script>
 
-    <!-- 3. SEO, FAVICON E OPEN GRAPH -->
+    <!-- 3. META PIXEL CODE (ULI81 DIGITAL: 1470131618634970) -->
+    <script>
+      !function(f,b,e,v,n,t,s)
+      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t,s)}(window, document,'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init', '1470131618634970');
+      fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1470131618634970&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- FIM META PIXEL CODE -->
+
+    <!-- 4. SEO, FAVICON E OPEN GRAPH -->
     <title>ULI81 Digital | Sites Profissionais, Marketing Digital, SEO e Sistemas Sob Medida</title>
     <meta name="description" content="Estrutura digital completa para autônomos, pequenas e grandes empresas em todo o Brasil: criação de sites profissionais, marketing digital, SEO, gestão de redes sociais e sistemas web sob medida. Conheça a ULI81 Digital.">
     <meta name="keywords" content="criação de sites profissionais, marketing digital de alto padrão, sistemas sob medida, desenvolvimento de software web, SEO Google, gestão de redes sociais, consultoria digital Erechim RS, ULI81 Digital, Uli81AmbiGuarda">
@@ -40,7 +58,7 @@
     <meta name="twitter:description" content="Tecnologia e marketing digital de alto padrão para negócios que querem crescer com segurança em todo o Brasil.">
     <meta name="twitter:image" content="https://uli81digital.com.br/assets/images/og-uli81.jpg">
 
-    <!-- 4. DADOS ESTRUTURADOS (SCHEMA.ORG JSON-LD PARA GOOGLE E BING) -->
+    <!-- 5. DADOS ESTRUTURADOS (SCHEMA.ORG JSON-LD PARA GOOGLE E BING) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -641,6 +659,14 @@
                     link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
                 });
             }
+
+            // META PIXEL — RASTREAMENTO AUTOMÁTICO DE CLIQUES NO WHATSAPP (HOME)
+            document.addEventListener('click', (e) => {
+                const link = e.target.closest('a[href*="wa.me"]');
+                if (link && typeof fbq === 'function') {
+                    fbq('track', 'Contact', { content_name: 'WhatsApp ULI81 Home' });
+                }
+            });
         });
 
         function toggleAccordion(id, button) {
