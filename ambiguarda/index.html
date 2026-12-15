@@ -13,6 +13,24 @@
     gtag('config', 'G-3WJEGR28YC');
   </script>
 
+  <!-- Meta Pixel Code (ULI81 Digital: 1470131618634970) -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1470131618634970');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1470131618634970&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
+
   <title>Uli81AmbiGuarda — Software de Gestão Ambiental 360° com IA (2026/2027)</title>
   <meta name="description" content="Plataforma SaaS futurista para consultorias e engenheiros ambientais: licenças (Lei 15.190/2025), IA leitor de PDF, vistorias GPS offline, Score ESG, Farol SBCE 2027, Link Mágico e alertas no seu WhatsApp. Teste 7 dias grátis.">
   <meta name="keywords" content="software gestão ambiental, sistema para consultoria ambiental, controle de condicionantes ambientais, licenciamento ambiental, Lei 15.190/2025, SBCE 2027, inventário GEE, vistoria ambiental GPS, MTR CDF SINIR, laudo ambiental PDF">
@@ -46,6 +64,7 @@
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": "Uli81AmbiGuarda",
+    "alternateName": ["Uli81 AmbiGuarda", "ULI81 AmbiGuarda", "AmbiGuarda"],
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "Web, Android, iOS (PWA)",
     "url": "https://uli81digital.com.br/ambiguarda/",
@@ -426,7 +445,6 @@
     /* ==================== EFEITO SPOTLIGHT (SEM CORTAR SELOS!) ==================== */
     .spotlight-card {
       position: relative;
-      /* overflow: visible garante que o selo MAIS ESCOLHIDO nunca seja cortado */
       overflow: visible;
     }
     .spotlight-card::after {
@@ -1605,6 +1623,14 @@
             link.href = `https://wa.me/5554991573831?text=${msg}`;
           });
         });
+      });
+
+      // 7. META PIXEL — RASTREAMENTO AUTOMÁTICO DE CLIQUES NO WHATSAPP
+      document.addEventListener('click', function (e) {
+        const link = e.target.closest('a[href*="wa.me"]');
+        if (link && typeof fbq === 'function') {
+          fbq('track', 'Contact', { content_name: 'WhatsApp Uli81AmbiGuarda' });
+        }
       });
     })();
   </script>
