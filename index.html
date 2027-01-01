@@ -36,8 +36,8 @@
     <!-- FIM META PIXEL CODE -->
 
     <!-- 4. SEO, FAVICON E OPEN GRAPH -->
-    <title>ULI81 Digital | Sites Profissionais, Marketing Digital, SEO e Sistemas Sob Medida</title>
-    <meta name="description" content="Estrutura digital completa para autônomos, pequenas e grandes empresas em todo o Brasil: criação de sites profissionais, marketing digital, SEO, gestão de redes sociais e sistemas web sob medida. Conheça a ULI81 Digital, Uli81 Imob e Uli81AmbiGuarda.">
+    <title>ULI81 Digital | Sites de Alta Conversão, Marketing Digital, SEO e Sistemas SaaS</title>
+    <meta name="description" content="Transforme sua presença digital em máquina de vendas: criação de sites profissionais, marketing digital, SEO, sistemas web sob medida e plataformas SaaS prontas (Uli81 Imob e Uli81AmbiGuarda). Erechim/RS e todo o Brasil.">
     <meta name="keywords" content="criação de sites profissionais, marketing digital de alto padrão, sistemas sob medida, desenvolvimento de software web, SEO Google, gestão de redes sociais, consultoria digital Erechim RS, ULI81 Digital, Uli81AmbiGuarda, Uli81 Imob, sistema para imobiliárias, CRM imobiliário">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://uli81digital.com.br/" />
@@ -48,14 +48,14 @@
     <meta property="og:locale" content="pt_BR">
     <meta property="og:url" content="https://uli81digital.com.br/">
     <meta property="og:site_name" content="ULI81 Digital">
-    <meta property="og:title" content="ULI81 Digital | Sites, Marketing Digital e Sistemas Sob Medida">
-    <meta property="og:description" content="Estrutura digital completa para quem está começando do zero e para empresas consolidadas em todo o Brasil. Sites, Marketing Digital, SEO e Sistemas Personalizados.">
+    <meta property="og:title" content="ULI81 Digital | Sites, Marketing Digital e Sistemas SaaS que Vendem">
+    <meta property="og:description" content="Estrutura digital completa para autônomos e empresas em todo o Brasil: sites de alta conversão, SEO, gestão de redes e sistemas SaaS prontos para testar grátis.">
     <meta property="og:image" content="https://uli81digital.com.br/assets/images/og-uli81.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="ULI81 Digital | Sites, Marketing Digital e Sistemas Sob Medida">
-    <meta name="twitter:description" content="Tecnologia e marketing digital de alto padrão para negócios que querem crescer com segurança em todo o Brasil.">
+    <meta name="twitter:description" content="Tecnologia e marketing digital de alto padrão para negócios que querem vender mais em todo o Brasil.">
     <meta name="twitter:image" content="https://uli81digital.com.br/assets/images/og-uli81.jpg">
 
     <!-- 5. DADOS ESTRUTURADOS (SCHEMA.ORG JSON-LD PARA GOOGLE E BING) -->
@@ -67,7 +67,7 @@
       "url": "https://uli81digital.com.br",
       "logo": "https://uli81digital.com.br/assets/images/logo-uli81.png",
       "image": "https://uli81digital.com.br/assets/images/og-uli81.jpg",
-      "description": "Criação de sites profissionais, marketing digital, gestão de redes sociais, SEO e desenvolvimento de sistemas web sob medida em Erechim/RS e todo o Brasil.",
+      "description": "Criação de sites profissionais, marketing digital, gestão de redes sociais, SEO e desenvolvimento de sistemas web e SaaS em Erechim/RS e todo o Brasil.",
       "telephone": "+55-54-99157-3831",
       "email": "uli81consultoria@gmail.com",
       "founder": {
@@ -90,7 +90,7 @@
         "@type": "OfferCatalog",
         "name": "Soluções Digitais e Sistemas ULI81",
         "itemListElement": [
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Criação de Sites Profissionais e Landing Pages" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Criação de Sites Profissionais e Landing Pages de Alta Conversão" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Marketing Digital, SEO e Gestão de Redes Sociais" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Desenvolvimento de Sistemas Web e SaaS Sob Medida" } },
           { "@type": "Offer", "itemOffered": { "@type": "SoftwareApplication", "name": "Uli81 Imob — Site Boutique + CRM Imobiliário 5.0", "url": "https://imob.uli81digital.com.br/" } },
@@ -117,39 +117,56 @@
     <!-- CSS Próprio -->
     <link rel="stylesheet" href="assets/css/style.css">
 
-    <!-- BLINDAGEM DE RESPONSIVIDADE UNIVERSAL (CELULAR 320px -> TABLET -> NOTEBOOK -> TV 4K) -->
+    <!-- RESPONSIVIDADE UNIVERSAL + EFEITOS INTERATIVOS -->
     <style>
       html, body {
         max-width: 100%;
         overflow-x: clip;
+        scroll-behavior: smooth;
       }
-      img, svg, iframe {
-        max-width: 100%;
-      }
-      section, .card-dark-neon, .card-tech {
-        min-width: 0;
-      }
+      img, svg, iframe { max-width: 100%; }
+      section, .card-dark-neon, .card-tech { min-width: 0; }
       .hero-title-fluid {
-        font-size: clamp(1.85rem, 4.4vw, 3.4rem);
-        line-height: 1.12;
+        font-size: clamp(1.9rem, 4.4vw, 3.45rem);
+        line-height: 1.1;
         overflow-wrap: break-word;
       }
       .section-title-fluid {
         font-size: clamp(1.55rem, 3vw, 2.35rem);
         line-height: 1.18;
       }
+      /* Camada interativa no Hero */
+      .hero-interactive-wrap { position: relative; isolation: isolate; }
+      .hero-spotlight {
+        position: absolute; inset: 0; z-index: 1; pointer-events: none;
+        background: radial-gradient(460px circle at var(--mx, 28%) var(--my, 40%), rgba(0, 240, 255, 0.22), rgba(250, 204, 21, 0.08) 38%, transparent 72%);
+        transition: background 0.08s linear;
+      }
+      #uliHeroCanvas {
+        position: absolute; inset: 0; width: 100%; height: 100%; z-index: 2; pointer-events: none;
+      }
+      .hero-inner-z { position: relative; z-index: 5; }
+      /* Botões do Funil Interativo */
+      .funnel-opt {
+        border: 1px solid rgba(148, 163, 184, 0.28);
+        background: rgba(255, 255, 255, 0.04);
+        transition: all .2s ease;
+        cursor: pointer;
+      }
+      .funnel-opt:hover {
+        border-color: #00f0ff;
+        background: rgba(0, 240, 255, 0.09);
+        transform: translateY(-2px);
+      }
+      .funnel-opt.active {
+        border-color: #facc15;
+        background: rgba(250, 204, 21, 0.14);
+        box-shadow: 0 0 24px rgba(250, 204, 21, 0.18);
+      }
       @media (max-width: 640px) {
         .whatsapp-float .tooltip { display: none !important; }
-        .whatsapp-float {
-          right: 14px !important;
-          bottom: 14px !important;
-          width: 54px !important;
-          height: 54px !important;
-        }
-        .nav-logo {
-          width: 38px !important;
-          height: 38px !important;
-        }
+        .whatsapp-float { right: 14px !important; bottom: 14px !important; width: 54px !important; height: 54px !important; }
+        .nav-logo { width: 38px !important; height: 38px !important; }
       }
       @media (min-width: 1600px) {
         .uli-container { max-width: 1380px !important; }
@@ -159,10 +176,10 @@
 <body class="antialiased">
 
     <!-- BOTÃO FLUTUANTE WHATSAPP -->
-    <a href="https://wa.me/5554991573831?text=Ol%C3%A1%20Ulisses!%20Vim%20pelo%20site%20da%20ULI81%20Digital%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto."
+    <a href="https://wa.me/5554991573831?text=Ol%C3%A1%20Ulisses!%20Vim%20pelo%20site%20da%20ULI81%20Digital%20e%20quero%20um%20diagn%C3%B3stico%20para%20o%20meu%20neg%C3%B3cio."
        target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp" class="whatsapp-float">
         <i data-lucide="message-circle" class="w-7 h-7 sm:w-8 sm:h-8"></i>
-        <span class="tooltip">Pedir Diagnóstico</span>
+        <span class="tooltip">Diagnóstico Grátis</span>
     </a>
 
     <!-- BARRA DE NAVEGAÇÃO -->
@@ -178,17 +195,17 @@
                 </a>
 
                 <!-- Links Desktop -->
-                <div class="hidden lg:flex space-x-7 text-sm font-medium text-slate-200">
+                <div class="hidden lg:flex space-x-6 text-sm font-medium text-slate-200">
                     <a href="#inicio" class="nav-link">Início</a>
+                    <a href="#funil" class="nav-link text-[#facc15] font-semibold">Simulador</a>
+                    <a href="#sistemas" class="nav-link">Sistemas SaaS</a>
                     <a href="#servicos" class="nav-link">Soluções</a>
-                    <a href="#sistemas" class="nav-link">Sistemas</a>
                     <a href="#sobre" class="nav-link">Quem Sou</a>
                     <a href="#clientes" class="nav-link">Cases</a>
                     <a href="#faq" class="nav-link">Dúvidas</a>
-                    <a href="#contato" class="nav-link">Contato</a>
                 </div>
 
-                <!-- Redes (SVGs nativos) + Botão Desktop -->
+                <!-- Redes + Botão Desktop -->
                 <div class="hidden lg:flex items-center gap-4 shrink-0">
                     <a href="https://www.instagram.com/uli81_consultoria_digital/" target="_blank" rel="noopener noreferrer" aria-label="Instagram ULI81 Digital" title="Instagram" class="text-slate-300 hover:text-[#00f0ff] transition">
                         <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
@@ -199,14 +216,14 @@
                     <a href="https://www.linkedin.com/company/uli81digital" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn da Empresa ULI81 Digital" title="LinkedIn da Empresa" class="text-slate-300 hover:text-[#00f0ff] transition">
                         <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
                     </a>
-                    <a href="https://wa.me/5554991573831?text=Ol%C3%A1%20Ulisses!%20Gostaria%20de%20um%20diagn%C3%B3stico%20digital." target="_blank" rel="noopener noreferrer" class="btn-neon-yellow font-bold px-4 py-2 rounded-lg text-sm">
-                        WhatsApp
+                    <a href="https://wa.me/5554991573831?text=Ol%C3%A1%20Ulisses!%20Gostaria%20de%20um%20diagn%C3%B3stico%20digital%20gratuito." target="_blank" rel="noopener noreferrer" class="btn-neon-yellow font-bold px-4 py-2 rounded-full text-sm">
+                        💬 Falar Agora
                     </a>
                 </div>
 
                 <!-- Botão Menu Mobile / Tablet -->
                 <div class="lg:hidden flex items-center gap-2 shrink-0">
-                    <a href="https://wa.me/5554991573831" target="_blank" rel="noopener noreferrer" class="btn-neon-yellow px-3 py-1.5 rounded-md text-xs font-bold">WhatsApp</a>
+                    <a href="https://wa.me/5554991573831" target="_blank" rel="noopener noreferrer" class="btn-neon-yellow px-3 py-1.5 rounded-full text-xs font-bold">WhatsApp</a>
                     <button id="mobile-menu-btn" aria-label="Abrir menu" class="text-slate-200 hover:text-[#00f0ff] p-1.5">
                         <i data-lucide="menu" class="w-6 h-6 sm:w-7 sm:h-7"></i>
                     </button>
@@ -217,40 +234,43 @@
         <!-- Menu Mobile / Tablet Expansível -->
         <div id="mobile-menu" class="hidden lg:hidden bg-[#040d1f] border-t border-cyan-500/20 px-4 pt-3 pb-5 space-y-2 text-slate-200 text-sm">
             <a href="#inicio" class="block py-2 hover:text-[#00f0ff] border-b border-white/5">Início</a>
-            <a href="#servicos" class="block py-2 hover:text-[#00f0ff] border-b border-white/5">Soluções</a>
-            <a href="#sistemas" class="block py-2 hover:text-[#00f0ff] border-b border-white/5">Sistemas (Imob &amp; AmbiGuarda)</a>
+            <a href="#funil" class="block py-2 text-[#facc15] font-semibold border-b border-white/5">⚡ Simulador Rápido de Projeto</a>
+            <a href="#sistemas" class="block py-2 hover:text-[#00f0ff] border-b border-white/5">🚀 Sistemas SaaS (Imob &amp; AmbiGuarda)</a>
+            <a href="#servicos" class="block py-2 hover:text-[#00f0ff] border-b border-white/5">Soluções Digitais</a>
             <a href="#sobre" class="block py-2 hover:text-[#00f0ff] border-b border-white/5">Quem Sou</a>
             <a href="#clientes" class="block py-2 hover:text-[#00f0ff] border-b border-white/5">Cases</a>
             <a href="#faq" class="block py-2 hover:text-[#00f0ff] border-b border-white/5">Dúvidas</a>
-            <a href="#contato" class="block py-2 hover:text-[#00f0ff]">Contato</a>
+            <a href="/bio/" class="block py-2 text-[#00f0ff] font-semibold">📱 Cartão Digital (Links)</a>
         </div>
     </nav>
 
     <main class="uli-container max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-5 sm:py-8 space-y-16 sm:space-y-24">
 
-        <!-- 1. HERO SECTION -->
-        <section id="inicio" class="hero-section rounded-2xl sm:rounded-3xl overflow-hidden py-8 sm:py-14 lg:py-24 px-5 sm:px-10 md:px-14 text-white">
-            <div class="max-w-2xl relative z-10 text-left">
+        <!-- 1. HERO INTERATIVO DE AUTO-VENDAS -->
+        <section id="inicio" class="hero-section hero-interactive-wrap rounded-2xl sm:rounded-3xl overflow-hidden py-9 sm:py-16 lg:py-24 px-5 sm:px-10 md:px-14 text-white">
+            <div class="hero-spotlight" id="uliHeroSpot"></div>
+            <canvas id="uliHeroCanvas"></canvas>
+
+            <div class="max-w-2xl hero-inner-z text-left">
                 <span class="badge-neon px-3.5 py-1.5 rounded-full text-[11px] sm:text-xs md:text-sm font-semibold uppercase tracking-wider mb-5 inline-flex items-center gap-2">
-                    <i data-lucide="zap" class="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0"></i> Erechim/RS e Todo o Brasil
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> Erechim/RS • Atendimento em Todo o Brasil
                 </span>
 
                 <h1 class="hero-title-fluid font-extrabold mb-5">
-                    Sites, Marketing Digital e <span class="uli-neon-text">Sistemas Sob Medida</span>
+                    Transforme sua empresa em uma <span class="uli-neon-text">máquina de vendas</span> no digital
                 </h1>
 
                 <p class="text-sm sm:text-base md:text-xl text-slate-200 mb-7 leading-relaxed">
-                    Estrutura digital completa para <strong class="text-white">quem está começando do zero</strong> e para <strong class="text-white">empresas consolidadas</strong> de qualquer porte que querem atrair clientes, profissionalizar a marca e crescer com honestidade e resultado.
+                    Unimos <strong class="text-white">Engenharia de Software + Marketing de Alto Padrão</strong> para entregar sites que convertem, posicionamento no Google, gestão de redes e <strong class="text-[#00f0ff]">sistemas SaaS prontos para usar</strong> — do autônomo à grande empresa.
                 </p>
 
                 <div class="flex flex-col sm:flex-row gap-3 sm:gap-4">
-                    <a href="https://wa.me/5554991573831?text=Ol%C3%A1%20Ulisses!%20Quero%20pedir%20um%20diagn%C3%B3stico%20digital%20para%20o%20meu%20neg%C3%B3cio."
-                       target="_blank" rel="noopener noreferrer"
-                       class="btn-neon-yellow font-bold py-3.5 sm:py-4 px-6 sm:px-8 rounded-xl text-sm sm:text-base md:text-lg flex items-center justify-center gap-2 w-full sm:w-auto">
-                        <i data-lucide="message-circle" class="w-5 h-5 shrink-0"></i> Pedir Meu Diagnóstico
+                    <a href="#funil"
+                       class="btn-neon-yellow font-bold py-3.5 sm:py-4 px-6 sm:px-8 rounded-full text-sm sm:text-base md:text-lg flex items-center justify-center gap-2 w-full sm:w-auto">
+                        🚀 Montar Meu Plano Agora <i data-lucide="arrow-right" class="w-5 h-5 shrink-0"></i>
                     </a>
-                    <a href="#servicos" class="btn-neon-outline font-bold py-3.5 sm:py-4 px-6 sm:px-8 rounded-xl text-sm sm:text-base md:text-lg flex items-center justify-center gap-2 w-full sm:w-auto">
-                        Conhecer Soluções <i data-lucide="arrow-down" class="w-5 h-5 shrink-0"></i>
+                    <a href="#sistemas" class="btn-neon-outline font-bold py-3.5 sm:py-4 px-6 sm:px-8 rounded-full text-sm sm:text-base md:text-lg flex items-center justify-center gap-2 w-full sm:w-auto">
+                        💎 Testar Sistemas Grátis
                     </a>
                 </div>
 
@@ -263,128 +283,121 @@
                 <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4 mt-8 lg:mt-12 pt-6 border-t border-white/15 text-xs md:text-sm text-slate-200">
                     <div class="flex items-center gap-2">
                         <i data-lucide="check-circle-2" class="w-4 h-4 sm:w-5 sm:h-5 text-[#00f0ff] shrink-0"></i>
-                        <span>Engenharia + Gestão</span>
+                        <span>Sites Rápidos + SEO Google</span>
                     </div>
                     <div class="flex items-center gap-2">
                         <i data-lucide="check-circle-2" class="w-4 h-4 sm:w-5 sm:h-5 text-[#00f0ff] shrink-0"></i>
-                        <span>Do Autônomo à Grande Empresa</span>
+                        <span>2 Sistemas SaaS Online</span>
                     </div>
                     <div class="flex items-center gap-2">
                         <i data-lucide="check-circle-2" class="w-4 h-4 sm:w-5 sm:h-5 text-[#00f0ff] shrink-0"></i>
-                        <span>Foco em Vendas &amp; Produtividade</span>
+                        <span>Atendimento Direto c/ Engenheiro</span>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- 2. SEÇÃO DE SOLUÇÕES (6 PILARES OFICIAIS) -->
-        <section id="servicos">
-            <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-14 px-2">
-                <span class="text-xs sm:text-sm font-bold uppercase tracking-widest uli-blue">Nossas Soluções</span>
-                <h2 class="section-title-fluid font-extrabold text-slate-900 mt-2 mb-3">
-                    Marketing digital de alto padrão e tecnologia para todos os tamanhos de negócio
+        <!-- 1.5. FUNIL INTERATIVO DE AUTO-VENDAS (ESCOLHA O QUE PRECISA EM 10 SEGUNDOS) -->
+        <section id="funil" class="bg-[#040d1f] rounded-2xl sm:rounded-3xl p-5 sm:p-8 md:p-12 text-white border border-cyan-500/25 shadow-2xl">
+            <div class="text-center max-w-3xl mx-auto mb-8">
+                <span class="text-xs sm:text-sm font-bold uppercase tracking-widest text-[#facc15]">⚡ Simulador de Solução em 1 Clique</span>
+                <h2 class="section-title-fluid font-extrabold mt-2 mb-2">
+                    O que você quer resolver hoje para vender mais?
                 </h2>
-                <p class="text-sm sm:text-base md:text-lg text-slate-600">
-                    Seja você um profissional autônomo dando o primeiro passo ou uma empresa estruturada buscando escala: unimos engenharia, design estratégico e SEO em 6 pilares sob medida.
+                <p class="text-slate-300 text-sm sm:text-base">
+                    Clique na opção que mais combina com o seu momento e receba o caminho exato (ou já comece seu teste grátis de 7 dias).
                 </p>
             </div>
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
-                <div class="card-dark-neon">
-                    <div class="icon-badge-neon"><i data-lucide="search-check" class="w-6 h-6"></i></div>
-                    <h3 class="text-lg sm:text-xl font-bold mb-2">1. Diagnóstico Digital</h3>
-                    <p class="text-slate-300 text-sm leading-relaxed">
-                        Raio-X completo de como sua marca aparece hoje no Google, site e redes sociais — com um plano de ação honesto, direto e sem desperdício de verba.
-                    </p>
-                </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 mb-7" id="funnelOptions">
+                <button type="button" class="funnel-opt active rounded-2xl p-4 text-left" data-key="site">
+                    <div class="text-2xl mb-2">🌐</div>
+                    <div class="font-bold text-sm text-white">Quero um Site Profissional</div>
+                    <div class="text-xs text-slate-400 mt-1">Site oficial + Google + WhatsApp</div>
+                </button>
+                <button type="button" class="funnel-opt rounded-2xl p-4 text-left" data-key="marketing">
+                    <div class="text-2xl mb-2">📈</div>
+                    <div class="font-bold text-sm text-white">Marketing, Redes &amp; SEO</div>
+                    <div class="text-xs text-slate-400 mt-1">Atrair clientes todos os meses</div>
+                </button>
+                <button type="button" class="funnel-opt rounded-2xl p-4 text-left" data-key="sistema">
+                    <div class="text-2xl mb-2">⚙️</div>
+                    <div class="font-bold text-sm text-white">Sistema Sob Medida</div>
+                    <div class="text-xs text-slate-400 mt-1">Eliminar planilhas e automatizar</div>
+                </button>
+                <button type="button" class="funnel-opt rounded-2xl p-4 text-left" data-key="imob">
+                    <div class="text-2xl mb-2">🏡</div>
+                    <div class="font-bold text-sm text-white">Sou Imobiliária / Corretor</div>
+                    <div class="text-xs text-slate-400 mt-1">Conhecer o Uli81 Imob 5.0</div>
+                </button>
+                <button type="button" class="funnel-opt rounded-2xl p-4 text-left" data-key="ambi">
+                    <div class="text-2xl mb-2">🌿</div>
+                    <div class="font-bold text-sm text-white">Consultoria Ambiental</div>
+                    <div class="text-xs text-slate-400 mt-1">Conhecer o Uli81AmbiGuarda</div>
+                </button>
+            </div>
 
-                <div class="card-dark-neon">
-                    <div class="icon-badge-neon"><i data-lucide="globe" class="w-6 h-6"></i></div>
-                    <h3 class="text-lg sm:text-xl font-bold mb-2">2. Criação de Sites Oficiais</h3>
-                    <p class="text-slate-300 text-sm leading-relaxed">
-                        Sites e landing pages de alta conversão, ultrarrápidos no celular, com domínio próprio, SSL, SEO técnico e botão estratégico para gerar contatos no WhatsApp.
-                    </p>
+            <div class="bg-white/5 border border-cyan-500/25 rounded-2xl p-5 sm:p-6 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-5">
+                <div class="max-w-2xl">
+                    <span id="funnelTag" class="inline-block text-[11px] font-bold uppercase tracking-wider text-[#00f0ff] bg-cyan-500/10 border border-cyan-500/30 px-3 py-1 rounded-full mb-2">Recomendação ULI81</span>
+                    <h3 id="funnelTitle" class="text-lg sm:text-xl font-extrabold text-white mb-1">Site Oficial de Alta Conversão + SEO no Google</h3>
+                    <p id="funnelDesc" class="text-sm text-slate-300 leading-relaxed">Entregamos seu site ultrarrápido no celular, domínio próprio, cadeado SSL, estrutura pronta para aparecer no Google e botão direto para o seu WhatsApp fechar negócios.</p>
                 </div>
-
-                <div class="card-dark-neon">
-                    <div class="icon-badge-neon"><i data-lucide="layers" class="w-6 h-6"></i></div>
-                    <h3 class="text-lg sm:text-xl font-bold mb-2">3. Organização de Redes Sociais</h3>
-                    <p class="text-slate-300 text-sm leading-relaxed">
-                        Padronização visual e comercial de Instagram, Facebook e LinkedIn (bio, links, capas e destaques) para transmitir autoridade imediata a quem visita seu perfil.
-                    </p>
-                </div>
-
-                <div class="card-dark-neon">
-                    <div class="icon-badge-neon"><i data-lucide="calendar-check" class="w-6 h-6"></i></div>
-                    <h3 class="text-lg sm:text-xl font-bold mb-2">4. Gestão Mensal de Redes</h3>
-                    <p class="text-slate-300 text-sm leading-relaxed">
-                        Planejamento, criação e agendamento contínuo de conteúdo estratégico para educar seu público, fortalecer sua marca e atrair clientes qualificados todos os meses.
-                    </p>
-                </div>
-
-                <div class="card-dark-neon">
-                    <div class="icon-badge-neon"><i data-lucide="trending-up" class="w-6 h-6"></i></div>
-                    <h3 class="text-lg sm:text-xl font-bold mb-2">5. Estratégia Digital (SEO &amp; Ads)</h3>
-                    <p class="text-slate-300 text-sm leading-relaxed">
-                        Posicionamento orgânico no Google e Microsoft Bing, métricas profissionais (GA4) e campanhas de tráfego pago pensadas para gerar retorno real.
-                    </p>
-                </div>
-
-                <div class="card-dark-neon">
-                    <div class="icon-badge-neon"><i data-lucide="code-2" class="w-6 h-6"></i></div>
-                    <h3 class="text-lg sm:text-xl font-bold mb-2">6. Sistemas Personalizados &amp; SaaS</h3>
-                    <p class="text-slate-300 text-sm leading-relaxed">
-                        Desenvolvimento de sistemas web sob medida para a realidade do seu negócio: elimine planilhas soltas, automatize alertas e controle sua operação no PC e no celular.
-                    </p>
+                <div class="flex flex-col sm:flex-row gap-3 w-full lg:w-auto shrink-0">
+                    <a id="funnelPrimaryBtn" href="https://wa.me/5554991573831?text=Ol%C3%A1%20Ulisses!%20Quero%20criar%20um%20Site%20Profissional%20de%20alta%20convers%C3%A3o%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener noreferrer" class="btn-neon-yellow font-bold py-3.5 px-6 rounded-full inline-flex items-center justify-center gap-2 text-sm">
+                        💬 Pedir Orçamento no WhatsApp
+                    </a>
+                    <a id="funnelSecondaryBtn" href="#servicos" class="hidden btn-neon-outline font-bold py-3.5 px-6 rounded-full inline-flex items-center justify-center gap-2 text-sm">
+                        Ver Detalhes →
+                    </a>
                 </div>
             </div>
         </section>
 
-        <!-- 2.5. SISTEMAS SOB MEDIDA & PLATAFORMAS SAAS PRÓPRIAS NO AR -->
+        <!-- 2. PLATAFORMAS SAAS PRÓPRIAS ONLINE (AUTO-VENDAS COM TESTE GRÁTIS 7 DIAS) -->
         <section id="sistemas" class="bg-[#040d1f] rounded-2xl sm:rounded-3xl p-5 sm:p-8 md:p-14 text-white border border-cyan-500/20 shadow-2xl">
             <div class="text-center max-w-3xl mx-auto mb-9 sm:mb-12">
-                <span class="text-xs sm:text-sm font-bold uppercase tracking-widest text-[#00f0ff]">Engenharia de Software Aplicada</span>
+                <span class="text-xs sm:text-sm font-bold uppercase tracking-widest text-[#00f0ff]">Engenharia de Software Própria</span>
                 <h2 class="section-title-fluid font-extrabold mt-2 mb-3">
-                    Sistemas Sob Medida &amp; Plataformas Próprias no Ar
+                    Sistemas SaaS Online &amp; Prontos para Testar Grátis
                 </h2>
                 <p class="text-slate-300 text-sm sm:text-base md:text-lg">
-                    Além de estruturar sites e marketing, desenvolvemos plataformas SaaS próprias em produção para o mercado brasileiro e sistemas web exclusivos sob medida para sua empresa.
+                    Nossos sistemas já estão no ar, com acesso imediato em 30 segundos, sem cartão de crédito e zero taxa de implantação — além de projetos exclusivos sob medida para qualquer ramo.
                 </p>
             </div>
 
-            <!-- PLATAFORMAS SAAS PRÓPRIAS (LADO A LADO) -->
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 sm:gap-6 items-stretch mb-6">
                 <!-- SaaS 1: Uli81 Imob -->
-                <div class="card-dark-neon !p-5 sm:!p-6 md:!p-8 flex flex-col justify-between border border-cyan-400/35">
+                <div class="card-dark-neon !p-5 sm:!p-6 md:!p-8 flex flex-col justify-between border border-cyan-400/40">
                     <div>
                         <div class="flex items-center gap-3 sm:gap-4 mb-5">
                             <img src="https://imob.uli81digital.com.br/img/Logo.png" alt="Logo Uli81 Imob" width="60" height="60" loading="lazy" class="w-12 h-12 sm:w-14 sm:h-14 object-contain rounded-xl bg-white p-1.5 border border-cyan-500/30 shrink-0">
                             <div class="min-w-0">
-                                <span class="inline-block text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-[#00f0ff] bg-cyan-500/10 border border-cyan-500/30 px-2.5 py-0.5 rounded-full mb-1">
-                                    Lançamento SaaS • Imobiliário 5.0
+                                <span class="inline-block text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-emerald-300 bg-emerald-500/15 border border-emerald-400/40 px-2.5 py-0.5 rounded-full mb-1">
+                                    ✅ Online • Pronto para Uso (7 Dias Grátis)
                                 </span>
-                                <h3 class="text-xl sm:text-2xl font-extrabold text-white leading-tight">Uli81 Imob</h3>
+                                <h3 class="text-xl sm:text-2xl font-extrabold text-white leading-tight">Uli81 Imob 5.0</h3>
                             </div>
                         </div>
 
                         <p class="text-slate-300 text-sm md:text-base leading-relaxed mb-5">
-                            Plataforma completa para <strong class="text-white">imobiliárias e corretores de imóveis</strong>. Site boutique ultrarrápido com domínio próprio (mantendo seus e-mails intactos), CRM Kanban integrado ao WhatsApp, importação em 1 clique, portais XML, auditoria por segundo e Backup .ZIP (LGPD).
+                            O site boutique e CRM inteligente para <strong class="text-white">imobiliárias e corretores</strong> que querem vender mais. Domínio próprio mantendo seu e-mail intacto, cadastro de imóveis por <strong class="text-[#00f0ff]">IA (texto ou voz)</strong>, gerador de artes para Instagram, CRM Kanban, portais XML e Backup .ZIP (LGPD).
                         </p>
 
                         <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm text-slate-300 mb-6">
                             <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-[#00f0ff] shrink-0"></i> Vitrine Boutique + Domínio Próprio</li>
-                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-[#00f0ff] shrink-0"></i> CRM Kanban + Alerta WhatsApp</li>
-                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-[#00f0ff] shrink-0"></i> Portais XML (ZAP, Viva Real, OLX)</li>
-                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-[#00f0ff] shrink-0"></i> Teste 7 Dias Grátis + App PWA</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-[#00f0ff] shrink-0"></i> Cadastro por IA + Post Instagram</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-[#00f0ff] shrink-0"></i> CRM Kanban + Portais XML</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-[#00f0ff] shrink-0"></i> Backup .ZIP LGPD + App PWA</li>
                         </ul>
                     </div>
 
                     <div class="flex flex-col sm:flex-row gap-3">
-                        <a href="https://imob.uli81digital.com.br/" target="_blank" rel="noopener noreferrer" class="btn-neon-yellow font-bold py-3 px-5 rounded-xl inline-flex items-center justify-center gap-2 text-sm w-full sm:w-auto">
-                            Conhecer o Uli81 Imob <i data-lucide="arrow-right" class="w-4 h-4 shrink-0"></i>
+                        <a href="https://imob.uli81digital.com.br/" target="_blank" rel="noopener noreferrer" class="btn-neon-yellow font-bold py-3 px-5 rounded-full inline-flex items-center justify-center gap-2 text-sm w-full sm:w-auto">
+                            🚀 Conhecer e Testar Grátis <i data-lucide="arrow-right" class="w-4 h-4 shrink-0"></i>
                         </a>
-                        <a href="https://imob.uli81digital.com.br/login" target="_blank" rel="noopener noreferrer" class="btn-neon-outline font-bold py-3 px-5 rounded-xl inline-flex items-center justify-center gap-2 text-sm w-full sm:w-auto">
-                            Acessar Sistema <i data-lucide="log-in" class="w-4 h-4 shrink-0"></i>
+                        <a href="https://imob.uli81digital.com.br/login" target="_blank" rel="noopener noreferrer" class="btn-neon-outline font-bold py-3 px-5 rounded-full inline-flex items-center justify-center gap-2 text-sm w-full sm:w-auto">
+                            Acessar Painel <i data-lucide="log-in" class="w-4 h-4 shrink-0"></i>
                         </a>
                     </div>
                 </div>
@@ -395,15 +408,15 @@
                         <div class="flex items-center gap-3 sm:gap-4 mb-5">
                             <img src="/ambiguarda/logo-ambiguarda.png" alt="Logo Uli81AmbiGuarda" width="60" height="60" loading="lazy" class="w-12 h-12 sm:w-14 sm:h-14 object-contain rounded-xl bg-white/5 p-1.5 border border-cyan-500/30 shrink-0">
                             <div class="min-w-0">
-                                <span class="inline-block text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-[#00f0ff] bg-cyan-500/10 border border-cyan-500/30 px-2.5 py-0.5 rounded-full mb-1">
-                                    Software SaaS Próprio • Em Produção
+                                <span class="inline-block text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-emerald-300 bg-emerald-500/15 border border-emerald-400/40 px-2.5 py-0.5 rounded-full mb-1">
+                                    ✅ Online • Pronto para Uso (7 Dias Grátis)
                                 </span>
                                 <h3 class="text-xl sm:text-2xl font-extrabold text-white leading-tight">Uli81AmbiGuarda 360°</h3>
                             </div>
                         </div>
 
                         <p class="text-slate-300 text-sm md:text-base leading-relaxed mb-5">
-                            Plataforma SaaS desenvolvida pela ULI81 Digital para <strong class="text-white">consultorias e engenheiros ambientais</strong>. Centraliza licenças (Lei 15.190/2025), condicionantes lidas por Inteligência Artificial, vistorias GPS offline, Score ESG, Farol SBCE 2027 e alertas automáticos no WhatsApp.
+                            Plataforma SaaS completa para <strong class="text-white">consultorias e engenheiros ambientais</strong>. Centraliza licenças (Lei 15.190/2025), condicionantes lidas por Inteligência Artificial, vistorias GPS offline com laudo A4, Score ESG, Farol SBCE 2027 e alertas automáticos no WhatsApp.
                         </p>
 
                         <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm text-slate-300 mb-6">
@@ -415,11 +428,11 @@
                     </div>
 
                     <div class="flex flex-col sm:flex-row gap-3">
-                        <a href="/ambiguarda/" class="btn-neon-yellow font-bold py-3 px-5 rounded-xl inline-flex items-center justify-center gap-2 text-sm w-full sm:w-auto">
-                            Conhecer o AmbiGuarda <i data-lucide="arrow-right" class="w-4 h-4 shrink-0"></i>
+                        <a href="/ambiguarda/" class="btn-neon-yellow font-bold py-3 px-5 rounded-full inline-flex items-center justify-center gap-2 text-sm w-full sm:w-auto">
+                            🚀 Conhecer e Testar Grátis <i data-lucide="arrow-right" class="w-4 h-4 shrink-0"></i>
                         </a>
-                        <a href="https://ambiguarda.uli81digital.com.br" class="btn-neon-outline font-bold py-3 px-5 rounded-xl inline-flex items-center justify-center gap-2 text-sm w-full sm:w-auto">
-                            Acessar Sistema <i data-lucide="log-in" class="w-4 h-4 shrink-0"></i>
+                        <a href="https://ambiguarda.uli81digital.com.br" class="btn-neon-outline font-bold py-3 px-5 rounded-full inline-flex items-center justify-center gap-2 text-sm w-full sm:w-auto">
+                            Acessar Painel <i data-lucide="log-in" class="w-4 h-4 shrink-0"></i>
                         </a>
                     </div>
                 </div>
@@ -431,31 +444,112 @@
                     <div class="flex items-center gap-3 mb-3">
                         <div class="icon-badge-neon !mb-0"><i data-lucide="cpu" class="w-6 h-6"></i></div>
                         <span class="inline-block text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-slate-300 bg-white/5 border border-white/15 px-2.5 py-1 rounded-full">
-                            Sob Medida para o Seu Ramo
+                            Desenvolvimento Exclusivo para o Seu Ramo
                         </span>
                     </div>
                     <h3 class="text-xl sm:text-2xl font-extrabold text-white mb-2">Precisa de um sistema exclusivo para sua empresa?</h3>
                     <p class="text-slate-300 text-sm md:text-base leading-relaxed mb-4">
-                        Do controle de ordens de serviço, agendas e compras até portais de clientes e dashboards gerenciais: criamos o sistema exatamente no formato em que sua equipe trabalha — na nuvem, no PC e no celular, sem você pagar por recursos que nunca usa.
+                        Do controle de ordens de serviço, agendas e compras até portais de clientes, dashboards gerenciais e automações com IA: criamos o sistema exatamente no formato em que sua equipe trabalha — sem você pagar por recursos que nunca usa.
                     </p>
                     <div class="flex flex-wrap gap-x-6 gap-y-2 text-sm text-slate-300">
-                        <span class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-[#00f0ff] shrink-0"></i> Acesso seguro na nuvem (PC e Celular)</span>
-                        <span class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-[#00f0ff] shrink-0"></i> Integração com WhatsApp, PDF e E-mail</span>
+                        <span class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-[#00f0ff] shrink-0"></i> Nuvem Segura (PC, Android e iOS)</span>
+                        <span class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-[#00f0ff] shrink-0"></i> WhatsApp, PDF, IA e Pagamento Asaas</span>
                         <span class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-[#00f0ff] shrink-0"></i> Evolução contínua conforme você cresce</span>
                     </div>
                 </div>
 
                 <div class="shrink-0">
-                    <a href="https://wa.me/5554991573831?text=Ol%C3%A1%20Ulisses!%20Tenho%20interesse%20em%20desenvolver%20um%20sistema%20personalizado%20para%20a%20minha%20empresa."
+                    <a href="https://wa.me/5554991573831?text=Ol%C3%A1%20Ulisses!%20Quero%20or%C3%A7ar%20um%20sistema%20web%20personalizado%20para%20a%20minha%20empresa."
                        target="_blank" rel="noopener noreferrer"
-                       class="btn-neon-outline font-bold py-3.5 px-6 rounded-xl inline-flex items-center justify-center gap-2 text-sm w-full lg:w-auto">
+                       class="btn-neon-outline font-bold py-3.5 px-6 rounded-full inline-flex items-center justify-center gap-2 text-sm w-full lg:w-auto">
                         <i data-lucide="message-circle" class="w-4 h-4 shrink-0"></i> Orçar Meu Sistema Sob Medida
                     </a>
                 </div>
             </div>
         </section>
 
-        <!-- 3. SEÇÃO QUEM SOU -->
+        <!-- 3. SEÇÃO DE SOLUÇÕES (6 PILARES COM FOCO EM RESULTADO) -->
+        <section id="servicos">
+            <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-14 px-2">
+                <span class="text-xs sm:text-sm font-bold uppercase tracking-widest uli-blue">Nossas Soluções de Marketing &amp; Tecnologia</span>
+                <h2 class="section-title-fluid font-extrabold text-slate-900 mt-2 mb-3">
+                    Estrutura digital completa para atrair clientes todos os dias
+                </h2>
+                <p class="text-sm sm:text-base md:text-lg text-slate-600">
+                    Chega de investir em posts soltos sem estratégia ou sites lentos que não geram um único orçamento. Entregamos engenharia, design e SEO trabalhando juntos pelo seu faturamento.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+                <div class="card-dark-neon flex flex-col justify-between">
+                    <div>
+                        <div class="icon-badge-neon"><i data-lucide="search-check" class="w-6 h-6"></i></div>
+                        <h3 class="text-lg sm:text-xl font-bold mb-2">1. Diagnóstico Digital</h3>
+                        <p class="text-slate-300 text-sm leading-relaxed mb-4">
+                            Raio-X completo de como sua marca aparece hoje no Google, site e redes sociais — com um plano de ação honesto, direto e sem desperdício de verba.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/5554991573831?text=Ol%C3%A1%20Ulisses!%20Quero%20pedir%20um%20Diagn%C3%B3stico%20Digital." target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-[#00f0ff] hover:underline">Pedir meu diagnóstico →</a>
+                </div>
+
+                <div class="card-dark-neon flex flex-col justify-between">
+                    <div>
+                        <div class="icon-badge-neon"><i data-lucide="globe" class="w-6 h-6"></i></div>
+                        <h3 class="text-lg sm:text-xl font-bold mb-2">2. Sites &amp; Páginas de Auto-Vendas</h3>
+                        <p class="text-slate-300 text-sm leading-relaxed mb-4">
+                            Sites oficiais e landing pages de alta conversão, ultrarrápidos no celular, com domínio próprio, SSL, SEO técnico e funil direto para o WhatsApp.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/5554991573831?text=Ol%C3%A1%20Ulisses!%20Quero%20or%C3%A7ar%20um%20Site%20Profissional." target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-[#00f0ff] hover:underline">Quero meu site profissional →</a>
+                </div>
+
+                <div class="card-dark-neon flex flex-col justify-between">
+                    <div>
+                        <div class="icon-badge-neon"><i data-lucide="layers" class="w-6 h-6"></i></div>
+                        <h3 class="text-lg sm:text-xl font-bold mb-2">3. Organização de Redes Sociais</h3>
+                        <p class="text-slate-300 text-sm leading-relaxed mb-4">
+                            Padronização visual e comercial de Instagram, Facebook e LinkedIn (bio, cartão digital, capas e destaques) para passar autoridade imediata.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/5554991573831?text=Ol%C3%A1%20Ulisses!%20Quero%20organizar%20minhas%20redes%20sociais." target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-[#00f0ff] hover:underline">Profissionalizar minhas redes →</a>
+                </div>
+
+                <div class="card-dark-neon flex flex-col justify-between">
+                    <div>
+                        <div class="icon-badge-neon"><i data-lucide="calendar-check" class="w-6 h-6"></i></div>
+                        <h3 class="text-lg sm:text-xl font-bold mb-2">4. Gestão Mensal de Conteúdo</h3>
+                        <p class="text-slate-300 text-sm leading-relaxed mb-4">
+                            Planejamento, criação e agendamento contínuo de conteúdo estratégico para educar seu público, fortalecer sua marca e atrair clientes qualificados.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/5554991573831?text=Ol%C3%A1%20Ulisses!%20Quero%20saber%20sobre%20Gest%C3%A3o%20Mensal%20de%20Redes." target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-[#00f0ff] hover:underline">Ver planos mensais →</a>
+                </div>
+
+                <div class="card-dark-neon flex flex-col justify-between">
+                    <div>
+                        <div class="icon-badge-neon"><i data-lucide="trending-up" class="w-6 h-6"></i></div>
+                        <h3 class="text-lg sm:text-xl font-bold mb-2">5. SEO Google &amp; Tráfego Pago</h3>
+                        <p class="text-slate-300 text-sm leading-relaxed mb-4">
+                            Posicionamento orgânico no Google e Bing, métricas reais (GA4 + Meta Pixel) e campanhas de anúncios focadas em gerar contatos qualificados.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/5554991573831?text=Ol%C3%A1%20Ulisses!%20Quero%20aparecer%20no%20Google%20e%20atrair%20clientes." target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-[#00f0ff] hover:underline">Aparecer no Google →</a>
+                </div>
+
+                <div class="card-dark-neon flex flex-col justify-between">
+                    <div>
+                        <div class="icon-badge-neon"><i data-lucide="code-2" class="w-6 h-6"></i></div>
+                        <h3 class="text-lg sm:text-xl font-bold mb-2">6. Sistemas Personalizados &amp; IA</h3>
+                        <p class="text-slate-300 text-sm leading-relaxed mb-4">
+                            Sistemas web sob medida com Inteligência Artificial, alertas no WhatsApp e controle total da sua operação no PC e no celular.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/5554991573831?text=Ol%C3%A1%20Ulisses!%20Tenho%20uma%20ideia%20de%20sistema%20sob%20medida." target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-[#00f0ff] hover:underline">Orçar meu sistema →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. SEÇÃO QUEM SOU -->
         <section id="sobre" class="bg-white rounded-2xl sm:rounded-3xl shadow-xl overflow-hidden border border-slate-200">
             <div class="grid grid-cols-1 lg:grid-cols-2 items-center">
                 <div class="bg-[#040d1f] p-6 sm:p-10 md:p-14 flex items-center justify-center h-full">
@@ -489,11 +583,11 @@
                     <div class="mt-7 flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4">
                         <a href="https://wa.me/5554991573831?text=Ol%C3%A1%20Ulisses!%20Quero%20conversar%20sobre%20o%20meu%20projeto."
                            target="_blank" rel="noopener noreferrer"
-                           class="uli-bg-blue hover:bg-[#003a80] text-white font-bold px-6 py-3.5 rounded-xl transition inline-flex items-center justify-center gap-2 shadow-lg w-full sm:w-auto">
+                           class="uli-bg-blue hover:bg-[#003a80] text-white font-bold px-6 py-3.5 rounded-full transition inline-flex items-center justify-center gap-2 shadow-lg w-full sm:w-auto">
                             Falar Direto Comigo <i data-lucide="arrow-right" class="w-5 h-5 shrink-0"></i>
                         </a>
                         <a href="https://www.linkedin.com/in/utoazza/" target="_blank" rel="noopener noreferrer"
-                           class="border-2 border-slate-300 hover:border-[#0056b3] text-slate-700 hover:text-[#0056b3] font-bold px-6 py-3.5 rounded-xl transition inline-flex items-center justify-center gap-2 w-full sm:w-auto">
+                           class="border-2 border-slate-300 hover:border-[#0056b3] text-slate-700 hover:text-[#0056b3] font-bold px-6 py-3.5 rounded-full transition inline-flex items-center justify-center gap-2 w-full sm:w-auto">
                             <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
                             LinkedIn (Ulisses)
                         </a>
@@ -502,7 +596,7 @@
             </div>
         </section>
 
-        <!-- 4. PROVA SOCIAL / CASE EM DESTAQUE (DRA. CRISTIANE BOHM — MANTIDO INTEGRALMENTE) -->
+        <!-- 5. PROVA SOCIAL / CASE EM DESTAQUE (DRA. CRISTIANE BOHM — MANTIDO INTEGRALMENTE) -->
         <section id="clientes" class="bg-[#040d1f] rounded-2xl sm:rounded-3xl p-5 sm:p-8 md:p-14 text-white border border-cyan-500/20 shadow-2xl">
             <div class="text-center max-w-2xl mx-auto mb-9 sm:mb-12">
                 <span class="text-xs sm:text-sm font-bold uppercase tracking-widest text-[#00f0ff]">Projeto Real no Ar</span>
@@ -510,7 +604,6 @@
                 <p class="text-slate-400 text-sm sm:text-base">Site oficial, posicionamento digital e estratégia de conversão entregues com foco em resultado.</p>
             </div>
 
-            <!-- CASE DRA. CRISTIANE BOHM -->
             <div class="card-dark-neon !p-5 sm:!p-6 md:!p-8 grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center">
                 <div class="lg:col-span-7">
                     <a href="https://crisfisioforense.com.br" target="_blank" rel="noopener noreferrer" class="block overflow-hidden rounded-xl">
@@ -533,7 +626,7 @@
                             <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-[#00f0ff] shrink-0"></i> Conversão direta para atendimento no WhatsApp</li>
                         </ul>
                     </div>
-                    <a href="https://crisfisioforense.com.br" target="_blank" rel="noopener noreferrer" class="btn-neon-outline font-bold py-3 px-5 rounded-xl inline-flex items-center justify-center gap-2 text-sm w-full sm:w-auto">
+                    <a href="https://crisfisioforense.com.br" target="_blank" rel="noopener noreferrer" class="btn-neon-outline font-bold py-3 px-5 rounded-full inline-flex items-center justify-center gap-2 text-sm w-full sm:w-auto">
                         Visitar Site no Ar <i data-lucide="external-link" class="w-4 h-4 shrink-0"></i>
                     </a>
                 </div>
@@ -542,13 +635,13 @@
             <div class="text-center mt-9 sm:mt-12">
                 <a href="https://wa.me/5554991573831?text=Ol%C3%A1%20Ulisses!%20Vi%20o%20case%20no%20site%20e%20quero%20um%20or%C3%A7amento%20para%20o%20meu%20projeto."
                    target="_blank" rel="noopener noreferrer"
-                   class="btn-neon-yellow font-bold py-3.5 sm:py-4 px-6 sm:px-8 rounded-xl inline-flex items-center justify-center gap-2 text-sm sm:text-base w-full sm:w-auto">
+                   class="btn-neon-yellow font-bold py-3.5 sm:py-4 px-6 sm:px-8 rounded-full inline-flex items-center justify-center gap-2 text-sm sm:text-base w-full sm:w-auto">
                     Quero o Meu Projeto no Ar <i data-lucide="rocket" class="w-5 h-5 shrink-0"></i>
                 </a>
             </div>
         </section>
 
-        <!-- 5. FAQ INTERATIVA -->
+        <!-- 6. FAQ INTERATIVA -->
         <section id="faq" class="max-w-3xl mx-auto">
             <div class="text-center mb-8 sm:mb-10">
                 <span class="text-xs sm:text-sm font-bold uppercase tracking-widest uli-blue">Perguntas Frequentes</span>
@@ -575,7 +668,7 @@
                     </button>
                     <div id="faq2" class="accordion-content">
                         <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
-                            Cuidamos de toda a configuração técnica passo a passo — registro do domínio oficial no seu nome/CNPJ, certificado de segurança SSL (cadeado verde), velocidade otimizada e integração com Google e WhatsApp.
+                            Cuidamos de toda a configuração técnica passo a passo — registro do domínio oficial no seu nome/CNPJ, certificado de segurança SSL (cadeado verde), preservação dos seus e-mails atuais, velocidade otimizada e integração com Google e WhatsApp.
                         </p>
                     </div>
                 </div>
@@ -587,22 +680,39 @@
                     </button>
                     <div id="faq3" class="accordion-content">
                         <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
-                            Com certeza! 100% dos nossos serviços — sites, organização e gestão de redes sociais, SEO, tráfego e sistemas sob medida — são entregues online para clientes em todo o Brasil, com reuniões rápidas por vídeo ou WhatsApp.
+                            Com certeza! 100% dos nossos serviços — sites, organização e gestão de redes sociais, SEO, tráfego e sistemas SaaS/sob medida — são entregues online para clientes em todo o Brasil, com atendimento ágil por WhatsApp ou vídeo.
                         </p>
                     </div>
                 </div>
 
                 <div class="card-tech !p-4 sm:!p-5">
                     <button type="button" class="flex justify-between items-center gap-3 w-full text-left font-bold text-sm sm:text-base text-slate-800 hover:text-[#0056b3] transition" onclick="toggleAccordion('faq4', this)">
-                        <span>Como funciona para criar um sistema personalizado para minha empresa?</span>
+                        <span>Posso testar o Uli81 Imob ou o Uli81AmbiGuarda antes de pagar?</span>
                         <span class="icon-wrapper shrink-0"><i data-lucide="chevron-down" class="w-5 h-5 text-[#0056b3]"></i></span>
                     </button>
                     <div id="faq4" class="accordion-content">
                         <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
-                            Primeiro entendemos a rotina real da sua equipe e onde estão os gargalos (planilhas manuais, controle de clientes, prazos ou relatórios). Depois desenhamos uma solução web sob medida, simples de usar no computador ou celular — seguindo o mesmo padrão de engenharia dos nossos SaaS Uli81 Imob e Uli81AmbiGuarda.
+                            Sim! Ambos os sistemas oferecem <strong>7 dias de teste grátis sem cartão de crédito</strong> e zero taxa de implantação. Você cria sua conta em 30 segundos e já usa todos os módulos no PC e no celular.
                         </p>
                     </div>
                 </div>
+            </div>
+        </section>
+
+        <!-- 7. CTA FINAL DE FECHAMENTO -->
+        <section class="bg-gradient-to-br from-[#040d1f] via-[#0a2348] to-[#0056b3] rounded-2xl sm:rounded-3xl p-7 sm:p-12 text-center text-white border border-cyan-400/30 shadow-2xl">
+            <span class="inline-block text-xs font-bold uppercase tracking-widest text-[#facc15] mb-3">🚀 Próximo Passo</span>
+            <h2 class="section-title-fluid font-extrabold mb-3">Pronto para profissionalizar sua marca e vender mais?</h2>
+            <p class="text-slate-200 text-sm sm:text-base md:text-lg max-w-2xl mx-auto mb-7">
+                Chame agora no WhatsApp para um diagnóstico gratuito do seu negócio ou teste hoje mesmo uma de nossas plataformas SaaS.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-3 sm:gap-4">
+                <a href="https://wa.me/5554991573831?text=Ol%C3%A1%20Ulisses!%20Quero%20profissionalizar%20meu%20neg%C3%B3cio%20com%20a%20ULI81%20Digital." target="_blank" rel="noopener noreferrer" class="btn-neon-yellow font-bold py-4 px-8 rounded-full text-sm sm:text-base inline-flex items-center justify-center gap-2">
+                    💬 Falar com Ulisses no WhatsApp
+                </a>
+                <a href="https://imob.uli81digital.com.br/" target="_blank" rel="noopener noreferrer" class="btn-neon-outline font-bold py-4 px-8 rounded-full text-sm sm:text-base inline-flex items-center justify-center gap-2">
+                    🏡 Testar Uli81 Imob Grátis
+                </a>
             </div>
         </section>
 
@@ -618,14 +728,17 @@
                         <span class="text-xl sm:text-2xl font-extrabold tracking-tight">ULI81 <span class="text-[#00f0ff]">DIGITAL</span></span>
                     </div>
                     <p class="text-slate-400 text-sm sm:text-base max-w-md leading-relaxed mb-4">
-                        Sites profissionais, marketing digital de alto padrão, SEO e sistemas sob medida para transformar a presença online de autônomos e empresas em resultados reais.
+                        Sites profissionais, marketing digital de alto padrão, SEO e sistemas SaaS sob medida para transformar a presença online de autônomos e empresas em resultados reais.
                     </p>
                     <div class="flex flex-col gap-2">
                         <a href="https://imob.uli81digital.com.br/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[#00f0ff] hover:underline">
-                            <i data-lucide="building-2" class="w-4 h-4 shrink-0"></i> Conheça nosso SaaS Imobiliário: Uli81 Imob 5.0 →
+                            <i data-lucide="building-2" class="w-4 h-4 shrink-0"></i> SaaS Imobiliário: Uli81 Imob 5.0 →
                         </a>
                         <a href="/ambiguarda/" class="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[#00f0ff] hover:underline">
-                            <i data-lucide="sparkles" class="w-4 h-4 shrink-0"></i> Conheça nosso SaaS Ambiental: Uli81AmbiGuarda 360° →
+                            <i data-lucide="sparkles" class="w-4 h-4 shrink-0"></i> SaaS Ambiental: Uli81AmbiGuarda 360° →
+                        </a>
+                        <a href="/bio/" class="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[#facc15] hover:underline">
+                            <i data-lucide="smartphone" class="w-4 h-4 shrink-0"></i> Cartão Digital Oficial (Link na Bio) →
                         </a>
                     </div>
                 </div>
@@ -689,38 +802,167 @@
     <!-- SCRIPTS -->
     <script>
         document.addEventListener('DOMContentLoaded', () => {
-            if (window.lucide) {
-                lucide.createIcons();
-            }
+            if (window.lucide) lucide.createIcons();
 
+            // Menu mobile
             const menuBtn = document.getElementById('mobile-menu-btn');
             const mobileMenu = document.getElementById('mobile-menu');
             if (menuBtn && mobileMenu) {
-                menuBtn.addEventListener('click', () => {
-                    mobileMenu.classList.toggle('hidden');
-                });
+                menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
                 mobileMenu.querySelectorAll('a').forEach(link => {
                     link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
                 });
             }
 
-            // META PIXEL — RASTREAMENTO AUTOMÁTICO DE CLIQUES NO WHATSAPP (HOME)
+            // Rastreamento automático Meta Pixel nos cliques de WhatsApp
             document.addEventListener('click', (e) => {
                 const link = e.target.closest('a[href*="wa.me"]');
                 if (link && typeof fbq === 'function') {
                     fbq('track', 'Contact', { content_name: 'WhatsApp ULI81 Home' });
                 }
             });
+
+            // FUNIL INTERATIVO DE AUTO-VENDAS
+            const FUNNEL_DATA = {
+                site: {
+                    tag: '🌐 Site Profissional & Auto-Vendas',
+                    title: 'Site Oficial de Alta Conversão + SEO no Google',
+                    desc: 'Entregamos seu site ultrarrápido no celular, domínio próprio, cadeado SSL, estrutura pronta para ranquear no Google e botão direto para o seu WhatsApp fechar negócios.',
+                    primaryText: '💬 Pedir Orçamento no WhatsApp',
+                    primaryUrl: 'https://wa.me/5554991573831?text=Ol%C3%A1%20Ulisses!%20Quero%20criar%20um%20Site%20Profissional%20de%20alta%20convers%C3%A3o%20para%20o%20meu%20neg%C3%B3cio.',
+                    secondaryText: '', secondaryUrl: ''
+                },
+                marketing: {
+                    tag: '📈 Marketing Digital, Redes & Google',
+                    title: 'Organização de Redes Sociais, Gestão Mensal e SEO',
+                    desc: 'Padronizamos seu Instagram, Facebook e LinkedIn, criamos conteúdo estratégico e posicionamos sua empresa nas buscas do Google para gerar clientes qualificados todos os meses.',
+                    primaryText: '💬 Quero Atrair Mais Clientes',
+                    primaryUrl: 'https://wa.me/5554991573831?text=Ol%C3%A1%20Ulisses!%20Quero%20organizar%20meu%20Marketing%20Digital%20e%20Redes%20Sociais%20para%20vender%20mais.',
+                    secondaryText: '', secondaryUrl: ''
+                },
+                sistema: {
+                    tag: '⚙️ Engenharia de Software Sob Medida',
+                    title: 'Sistema Web Exclusivo no Formato da Sua Empresa',
+                    desc: 'Elimine planilhas soltas e retrabalho. Criamos painéis sob medida com acesso seguro no PC e celular, alertas automáticos no WhatsApp, relatórios em PDF e Inteligência Artificial.',
+                    primaryText: '💬 Orçar Meu Sistema Exclusivo',
+                    primaryUrl: 'https://wa.me/5554991573831?text=Ol%C3%A1%20Ulisses!%20Quero%20desenvolver%20um%20sistema%20web%20sob%20medida%20para%20a%20minha%20empresa.',
+                    secondaryText: '', secondaryUrl: ''
+                },
+                imob: {
+                    tag: '🏡 SaaS Pronto • Teste 7 Dias Grátis',
+                    title: 'Uli81 Imob 5.0 — Site Boutique + CRM com IA',
+                    desc: 'Site imobiliário de alto padrão no seu domínio próprio (mantendo seu e-mail intacto), cadastro de imóveis por IA (texto ou voz), gerador de posts Instagram, CRM Kanban, portais XML e Backup .ZIP LGPD.',
+                    primaryText: '🚀 Testar Uli81 Imob Grátis (7 Dias)',
+                    primaryUrl: 'https://imob.uli81digital.com.br/',
+                    secondaryText: '💬 Tirar Dúvida no WhatsApp',
+                    secondaryUrl: 'https://wa.me/5554991573831?text=Ol%C3%A1%20Ulisses!%20Quero%20conhecer%20o%20sistema%20Uli81%20Imob.'
+                },
+                ambi: {
+                    tag: '🌿 SaaS Pronto • Teste 7 Dias Grátis',
+                    title: 'Uli81AmbiGuarda 360° — Gestão Ambiental de Precisão',
+                    desc: 'Kanban de licenças (Lei 15.190/2025), leitura de condicionantes por IA, vistorias GPS offline com laudo A4, Score ESG, Farol SBCE 2027 e Guardião de prazos no WhatsApp.',
+                    primaryText: '🚀 Conhecer o Uli81AmbiGuarda',
+                    primaryUrl: '/ambiguarda/',
+                    secondaryText: '💬 Tirar Dúvida no WhatsApp',
+                    secondaryUrl: 'https://wa.me/5554991573831?text=Ol%C3%A1%20Ulisses!%20Quero%20conhecer%20o%20Uli81AmbiGuarda.'
+                }
+            };
+
+            document.querySelectorAll('#funnelOptions .funnel-opt').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    document.querySelectorAll('#funnelOptions .funnel-opt').forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+                    const d = FUNNEL_DATA[btn.dataset.key];
+                    if (!d) return;
+                    document.getElementById('funnelTag').textContent = d.tag;
+                    document.getElementById('funnelTitle').textContent = d.title;
+                    document.getElementById('funnelDesc').textContent = d.desc;
+                    const pBtn = document.getElementById('funnelPrimaryBtn');
+                    pBtn.textContent = d.primaryText;
+                    pBtn.href = d.primaryUrl;
+                    const sBtn = document.getElementById('funnelSecondaryBtn');
+                    if (d.secondaryText) {
+                        sBtn.textContent = d.secondaryText;
+                        sBtn.href = d.secondaryUrl;
+                        sBtn.classList.remove('hidden');
+                    } else {
+                        sBtn.classList.add('hidden');
+                    }
+                });
+            });
+
+            // FUNDO INTERATIVO NO HERO (LUZ + REDE DIGITAL)
+            const hero = document.getElementById('inicio');
+            const spot = document.getElementById('uliHeroSpot');
+            const canvas = document.getElementById('uliHeroCanvas');
+            if (hero && canvas) {
+                const ctx = canvas.getContext('2d');
+                let mouse = { x: -999, y: -999 };
+                let pts = [];
+                function resize() {
+                    canvas.width = hero.offsetWidth;
+                    canvas.height = hero.offsetHeight;
+                    const n = window.innerWidth < 768 ? 20 : 42;
+                    pts = Array.from({ length: n }, () => ({
+                        x: Math.random() * canvas.width,
+                        y: Math.random() * canvas.height,
+                        vx: (Math.random() - 0.5) * 0.4,
+                        vy: (Math.random() - 0.5) * 0.4,
+                        r: Math.random() * 1.8 + 1
+                    }));
+                }
+                resize();
+                window.addEventListener('resize', resize);
+                hero.addEventListener('mousemove', (e) => {
+                    const r = hero.getBoundingClientRect();
+                    mouse.x = e.clientX - r.left;
+                    mouse.y = e.clientY - r.top;
+                    if (spot) {
+                        spot.style.setProperty('--mx', `${(mouse.x / r.width) * 100}%`);
+                        spot.style.setProperty('--my', `${(mouse.y / r.height) * 100}%`);
+                    }
+                });
+                hero.addEventListener('mouseleave', () => { mouse.x = -999; mouse.y = -999; });
+                function tick() {
+                    ctx.clearRect(0, 0, canvas.width, canvas.height);
+                    for (let i = 0; i < pts.length; i++) {
+                        const p = pts[i];
+                        p.x += p.vx; p.y += p.vy;
+                        if (p.x < 0 || p.x > canvas.width) p.vx *= -1;
+                        if (p.y < 0 || p.y > canvas.height) p.vy *= -1;
+                        ctx.beginPath();
+                        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+                        ctx.fillStyle = 'rgba(0, 240, 255, 0.45)';
+                        ctx.fill();
+                        for (let j = i + 1; j < pts.length; j++) {
+                            const d = Math.hypot(p.x - pts[j].x, p.y - pts[j].y);
+                            if (d < 120) {
+                                ctx.beginPath();
+                                ctx.moveTo(p.x, p.y); ctx.lineTo(pts[j].x, pts[j].y);
+                                ctx.strokeStyle = `rgba(0, 240, 255, ${(1 - d / 120) * 0.18})`;
+                                ctx.stroke();
+                            }
+                        }
+                        const dm = Math.hypot(p.x - mouse.x, p.y - mouse.y);
+                        if (dm < 160) {
+                            ctx.beginPath();
+                            ctx.moveTo(p.x, p.y); ctx.lineTo(mouse.x, mouse.y);
+                            ctx.strokeStyle = `rgba(250, 204, 21, ${(1 - dm / 160) * 0.45})`;
+                            ctx.stroke();
+                        }
+                    }
+                    requestAnimationFrame(tick);
+                }
+                tick();
+            }
         });
 
         function toggleAccordion(id, button) {
             const content = document.getElementById(id);
             const iconWrapper = button.querySelector('.icon-wrapper');
             const isOpen = content.classList.contains('open');
-
             document.querySelectorAll('.accordion-content').forEach(el => el.classList.remove('open'));
             document.querySelectorAll('.icon-wrapper').forEach(el => el.style.transform = 'rotate(0deg)');
-
             if (!isOpen) {
                 content.classList.add('open');
                 iconWrapper.style.transform = 'rotate(180deg)';
